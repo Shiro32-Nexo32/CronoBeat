@@ -67,12 +67,50 @@ export function CronoBeatLogo({ size = 'hero' }: { size?: 'hero' | 'compact' }) 
   );
 }
 
+function describeArc(
+  cx: number,
+  cy: number,
+  r: number,
+  startDeg: number,
+  endDeg: number
+): string {
+  const rad = (d: number) => ((d - 90) * Math.PI) / 180;
+  const x1 = cx + r * Math.cos(rad(startDeg));
+  const y1 = cy + r * Math.sin(rad(startDeg));
+  const x2 = cx + r * Math.cos(rad(endDeg));
+  const y2 = cy + r * Math.sin(rad(endDeg));
+  const large = endDeg - startDeg > 180 ? 1 : 0;
+  return `M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)}`;
+}
+
 /**
- * Vinilo de trazos neón con ondas de sonido radiales y laterales para la Home.
+ * Vinilo orgánico con surcos asimétricos y ondas exteriores animadas expandiéndose hacia afuera.
  */
 export function HomeHeroVinyl() {
-  // Generamos barras laterales simétricas para las ondas de audio
-  const bars = [10, 18, 12, 26, 36, 22, 42, 30, 18, 14, 9];
+  const leftBars = [8, 21, 13, 31, 19, 39, 25, 14, 28, 11];
+  const rightBars = [14, 29, 17, 36, 22, 12, 33, 24, 15, 9];
+
+  // Surcos internos asimétricos (distintos ángulos, longitudes, colores y grosores)
+  const grooves: {
+    r: number;
+    from: number;
+    to: number;
+    color: string;
+    w: number;
+    op: number;
+  }[] = [
+    { r: 46, from: 218, to: 332, color: '#00f0ff', w: 2.3, op: 0.9 },
+    { r: 46, from: 18, to: 72, color: '#a855f7', w: 1.5, op: 0.55 },
+    { r: 40, from: 248, to: 348, color: '#00f0ff', w: 1.8, op: 0.78 },
+    { r: 40, from: 98, to: 184, color: '#ff2e93', w: 2.2, op: 0.88 },
+    { r: 34, from: 112, to: 205, color: '#ff2e93', w: 1.7, op: 0.72 },
+    { r: 34, from: 280, to: 318, color: '#38bdf8', w: 1.4, op: 0.65 },
+    { r: 28, from: 204, to: 266, color: '#00f0ff', w: 1.6, op: 0.68 },
+    { r: 28, from: 32, to: 128, color: '#f472b6', w: 1.9, op: 0.8 },
+  ];
+
+  // 4 ondas que nacen cerca del disco y se expanden hacia afuera desvaneciéndose
+  const ripples = [0, 1, 2, 3];
 
   return (
     <div className="hero-vinyl-wrap">
@@ -82,21 +120,21 @@ export function HomeHeroVinyl() {
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="hv-ring-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <linearGradient id="hv-ring-grad" x1="12%" y1="0%" x2="88%" y2="100%">
             <stop offset="0%" stopColor="#00f0ff" />
-            <stop offset="52%" stopColor="#a855f7" />
+            <stop offset="56%" stopColor="#a855f7" />
             <stop offset="100%" stopColor="#ff2e93" />
           </linearGradient>
           <linearGradient id="hv-left-wave" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#00f0ff" stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#00f0ff" stopOpacity="0.65" />
+            <stop offset="0%" stopColor="#00f0ff" stopOpacity="0.06" />
+            <stop offset="100%" stopColor="#00f0ff" stopOpacity="0.58" />
           </linearGradient>
           <linearGradient id="hv-right-wave" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ff2e93" stopOpacity="0.65" />
-            <stop offset="100%" stopColor="#ff2e93" stopOpacity="0.08" />
+            <stop offset="0%" stopColor="#ff2e93" stopOpacity="0.58" />
+            <stop offset="100%" stopColor="#ff2e93" stopOpacity="0.06" />
           </linearGradient>
           <filter id="hv-glow" x="-25%" y="-25%" width="150%" height="150%">
-            <feGaussianBlur stdDeviation="3" result="blur" />
+            <feGaussianBlur stdDeviation="2.8" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
               <feMergeNode in="SourceGraphic" />
@@ -104,79 +142,108 @@ export function HomeHeroVinyl() {
           </filter>
         </defs>
 
-        {/* Arcos de ondas concéntricas */}
-        {[66, 78, 92, 106].map((r, i) => (
-          <g key={r} opacity={0.42 - i * 0.08}>
+        {/* Ondas exteriores que viajan hacia afuera y se desvanecen */}
+        {ripples.map((idx) => (
+          <g
+            key={idx}
+            className="sound-ripple-out"
+            style={{ animationDelay: `${-idx * 0.85}s` }}
+          >
             <path
-              d={`M ${180 - r * 0.72} ${78 - r * 0.69} A ${r} ${r} 0 0 0 ${180 - r * 0.72} ${78 + r * 0.69}`}
+              d={describeArc(180, 78, 60, 224, 316)}
               fill="none"
               stroke="#00f0ff"
-              strokeWidth="1.6"
+              strokeWidth="2"
               strokeLinecap="round"
             />
             <path
-              d={`M ${180 + r * 0.72} ${78 - r * 0.69} A ${r} ${r} 0 0 1 ${180 + r * 0.72} ${78 + r * 0.69}`}
+              d={describeArc(180, 78, 60, 44, 136)}
               fill="none"
               stroke="#ff2e93"
-              strokeWidth="1.6"
+              strokeWidth="2"
               strokeLinecap="round"
             />
           </g>
         ))}
 
-        {/* Barras de ecualizador laterales */}
-        {bars.map((h, i) => {
-          const lx = 18 + i * 7.5;
-          const rx = 342 - i * 7.5;
+        {/* Barras laterales asimétricas */}
+        {leftBars.map((h, i) => {
+          const lx = 18 + i * 7.8;
           return (
-            <g key={i}>
-              <line
-                x1={lx}
-                y1={78 - h / 2}
-                x2={lx}
-                y2={78 + h / 2}
-                stroke="url(#hv-left-wave)"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-              />
-              <line
-                x1={rx}
-                y1={78 - h / 2}
-                x2={rx}
-                y2={78 + h / 2}
-                stroke="url(#hv-right-wave)"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-              />
-            </g>
+            <line
+              key={`l-${i}`}
+              x1={lx}
+              y1={78 - h / 2}
+              x2={lx}
+              y2={78 + h / 2}
+              stroke="url(#hv-left-wave)"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+            />
+          );
+        })}
+        {rightBars.map((h, i) => {
+          const rx = 342 - i * 7.8;
+          return (
+            <line
+              key={`r-${i}`}
+              x1={rx}
+              y1={78 - h / 2}
+              x2={rx}
+              y2={78 + h / 2}
+              stroke="url(#hv-right-wave)"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+            />
           );
         })}
 
-        {/* Vinilo principal de trazos neón */}
+        {/* Vinilo principal con surcos orgánicos asimétricos */}
         <g filter="url(#hv-glow)" className="hero-vinyl-spin">
-          <circle cx="180" cy="78" r="54" fill="rgba(8, 10, 26, 0.78)" stroke="url(#hv-ring-grad)" strokeWidth="3" />
-          {[46, 40, 34, 28].map((r) => (
-            <g key={r}>
-              <path
-                d={`M ${180 - r * 0.7} ${78 - r * 0.71} A ${r} ${r} 0 0 0 ${180 - r * 0.7} ${78 + r * 0.71}`}
-                fill="none"
-                stroke="#00f0ff"
-                strokeWidth="2.1"
-                strokeLinecap="round"
-                opacity="0.82"
-              />
-              <path
-                d={`M ${180 + r * 0.7} ${78 - r * 0.71} A ${r} ${r} 0 0 1 ${180 + r * 0.7} ${78 + r * 0.71}`}
-                fill="none"
-                stroke="#ff2e93"
-                strokeWidth="2.1"
-                strokeLinecap="round"
-                opacity="0.82"
-              />
-            </g>
+          <circle
+            cx="180"
+            cy="78"
+            r="53"
+            fill="rgba(7, 9, 24, 0.86)"
+            stroke="url(#hv-ring-grad)"
+            strokeWidth="2.8"
+          />
+          {grooves.map((g, i) => (
+            <path
+              key={i}
+              d={describeArc(180, 78, g.r, g.from, g.to)}
+              fill="none"
+              stroke={g.color}
+              strokeWidth={g.w}
+              strokeLinecap="round"
+              opacity={g.op}
+            />
           ))}
-          <circle cx="180" cy="78" r="19" fill="rgba(12, 12, 28, 0.9)" stroke="#fbbf24" strokeWidth="3" />
-          <circle cx="180" cy="78" r="7.5" fill="#060612" stroke="#ff2e93" strokeWidth="2.2" />
+          {/* Etiqueta central con acento dorado asimétrico */}
+          <circle
+            cx="180"
+            cy="78"
+            r="18.5"
+            fill="rgba(10, 11, 26, 0.94)"
+            stroke="#fbbf24"
+            strokeWidth="2.6"
+          />
+          <path
+            d={describeArc(180, 78, 13.5, 290, 42)}
+            fill="none"
+            stroke="#fde68a"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            opacity="0.7"
+          />
+          <circle
+            cx="180"
+            cy="78"
+            r="6.8"
+            fill="#060612"
+            stroke="#ff2e93"
+            strokeWidth="2.1"
+          />
         </g>
       </svg>
     </div>

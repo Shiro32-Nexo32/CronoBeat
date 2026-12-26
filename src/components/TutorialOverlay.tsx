@@ -34,7 +34,7 @@ const STEPS: TutorialStep[] = [
     badge: 'PASO 2 DE 6 · PERFILES Y EQUIPOS',
     title: 'Algoritmo 70/30 adaptado a todos',
     speech:
-      'Antes de empezar puedes crear perfiles con las décadas y estilos de cada persona, desde los peques hasta los abuelos. El algoritmo elige un setenta por ciento de música afín y un treinta por ciento sorpresa, y si jugáis en equipos rota estilos para que todos participen.',
+      'Antes de empezar puedes crear perfiles con las décadas y estilos de cada persona, desde los peques hasta los abuelos. El algoritmo elige un setenta por ciento de música afín y un treinta por ciento sorpresa. Si jugáis en equipos, rota estilos para que todos participen.',
   },
   {
     id: 'listening',
@@ -66,6 +66,13 @@ const STEPS: TutorialStep[] = [
   },
 ];
 
+function splitIntoSentences(text: string): string[] {
+  return text
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
 interface TutorialOverlayProps {
   onClose: () => void;
 }
@@ -75,11 +82,11 @@ export function TutorialOverlay({ onClose }: TutorialOverlayProps) {
   const [paused, setPaused] = useState(false);
   const [voiceName, setVoiceName] = useState<string>('Voz TTS Español');
   const pickedVoiceRef = useRef<SpeechSynthesisVoice | null>(null);
-  const fallbackTimerRef = useRef<number | null>(null);
+  const activeUtterRef = useRef<SpeechSynthesisUtterance | null>(null);
+  const timerRef = useRef<number | null>(null);
 
   const step = STEPS[stepIdx];
 
-  // Elegir una voz española aleatoria disponible en el dispositivo
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
 
@@ -104,21 +111,25 @@ export function TutorialOverlay({ onClose }: TutorialOverlayProps) {
     };
   }, []);
 
-  // Reproducir voz TTS y avanzar automáticamente sin tocar nada
+  // Reproducir frase a frase para evitar el corte de 15s de Chrome y nunca saltar antes de terminar
   useEffect(() => {
-    if (fallbackTimerRef.current) {
-      window.clearTimeout(fallbackTimerRef.current);
-      fallbackTimerRef.current = null;
+    if (timerRef.current !== null) {
+      globalThis.clearTimeout(timerRef.current);
+      timerRef.current = null;
     }
+
+    let cancelled = false;
 
     if (paused) {
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
+      activeUtterRef.current = null;
       return;
     }
 
-    const advance = () => {
+    const advanceToNext = () => {
+      if (cancelled) return;
       setStepIdx((prev) => {
         if (prev + 1 < STEPS.length) return prev + 1;
         onClose();
@@ -128,43 +139,69 @@ export function TutorialOverlay({ onClose }: TutorialOverlayProps) {
 
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(step.speech);
-      utter.lang = pickedVoiceRef.current?.lang || 'es-ES';
-      if (pickedVoiceRef.current) {
-        utter.voice = pickedVoiceRef.current;
-      }
-      utter.rate = 1.02;
-      utter.pitch = 1.0;
+      const sentences = splitIntoSentences(step.speech);
 
-      let finished = false;
-      utter.onend = () => {
-        if (finished) return;
-        finished = true;
-        fallbackTimerRef.current = window.setTimeout(advance, 900);
-      };
-      utter.onerror = () => {
-        if (finished) return;
-        finished = true;
-        fallbackTimerRef.current = window.setTimeout(advance, 6500);
-      };
-
-      window.speechSynthesis.speak(utter);
-
-      // Seguro anti-bloqueo por si el navegador bloquea speechSynthesis
-      fallbackTimerRef.current = window.setTimeout(() => {
-        if (!finished && !window.speechSynthesis.speaking) {
-          finished = true;
-          advance();
+      const speakSentence = (idx: number) => {
+        if (cancelled) return;
+        if (idx >= sentences.length) {
+          timerRef.current = globalThis.setTimeout(
+            advanceToNext,
+            1100
+          ) as unknown as number;
+          return;
         }
-      }, 15000);
+
+        const utter = new SpeechSynthesisUtterance(sentences[idx]);
+        activeUtterRef.current = utter;
+        utter.lang = pickedVoiceRef.current?.lang || 'es-ES';
+        if (pickedVoiceRef.current) {
+          utter.voice = pickedVoiceRef.current;
+        }
+        utter.rate = 1.0;
+        utter.pitch = 1.0;
+
+        utter.onend = () => {
+          if (cancelled) return;
+          speakSentence(idx + 1);
+        };
+
+        utter.onerror = (ev) => {
+          if (cancelled) return;
+          // Si fue cancelación manual (al pausar o salir), no avanzar
+          if (ev.error === 'canceled' || ev.error === 'interrupted') return;
+          timerRef.current = globalThis.setTimeout(
+            () => speakSentence(idx + 1),
+            4500
+          ) as unknown as number;
+        };
+
+        window.speechSynthesis.speak(utter);
+      };
+
+      // Pequeña pausa tras cancel() para que Chrome no trague la primera frase
+      timerRef.current = globalThis.setTimeout(
+        () => speakSentence(0),
+        120
+      ) as unknown as number;
     } else {
-      fallbackTimerRef.current = globalThis.setTimeout(advance, 7000) as unknown as number;
+      // Fallback generoso si el dispositivo no tiene speechSynthesis
+      const readMs = Math.max(9000, step.speech.length * 75);
+      timerRef.current = globalThis.setTimeout(
+        advanceToNext,
+        readMs
+      ) as unknown as number;
     }
 
     return () => {
-      if (fallbackTimerRef.current) {
-        window.clearTimeout(fallbackTimerRef.current);
+      cancelled = true;
+      if (timerRef.current !== null) {
+        globalThis.clearTimeout(timerRef.current);
+        timerRef.current = null;
       }
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      activeUtterRef.current = null;
     };
   }, [stepIdx, paused, step.speech, onClose]);
 
@@ -288,7 +325,6 @@ export function TutorialOverlay({ onClose }: TutorialOverlayProps) {
           </button>
         </div>
 
-        {/* Barra de progreso */}
         <div className="tut-progress">
           {STEPS.map((s, i) => (
             <span

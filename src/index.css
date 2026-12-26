@@ -366,7 +366,26 @@ label {
 
 .hero-vinyl-spin {
   transform-origin: 180px 78px;
-  animation: slowSpin 16s linear infinite;
+  animation: slowSpin 18s linear infinite;
+}
+
+@keyframes soundRippleOut {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: scale(1.92);
+    opacity: 0;
+  }
+}
+
+.sound-ripple-out {
+  transform-origin: 180px 78px;
+  animation: soundRippleOut 3.4s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
 }
 
 .cronobeat-svg-logo {
