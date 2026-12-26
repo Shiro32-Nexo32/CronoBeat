@@ -174,7 +174,7 @@ export function GamePage({
     setAudioError(null);
     try {
       await playSongWithSettings(state.currentSong, settings, {
-        restart: state.listensUsed > 0,
+        restart: true,
         onError: (msg) => {
           setAudioError(msg);
           setIsPlaying(false);

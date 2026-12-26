@@ -5,6 +5,8 @@ interface YTPlayer {
   pauseVideo(): void;
   stopVideo(): void;
   seekTo(seconds: number, allowSeekAhead?: boolean): void;
+  getCurrentTime(): number;
+  getDuration(): number;
 }
 
 declare global {
@@ -18,6 +20,7 @@ declare global {
           playerVars?: Record<string, number | string>;
           events?: {
             onReady?: () => void;
+            onStateChange?: (e: { data: number }) => void;
             onError?: (e: { data: number }) => void;
           };
         }
@@ -31,6 +34,7 @@ let playerInstance: YTPlayer | null = null;
 let readyPromise: Promise<YTPlayer> | null = null;
 let cuedVideoId: string | null = null;
 let cuedStartSec = 58;
+let pendingChorusSeek = false;
 let lastErrorHandler: ((msg: string) => void) | null = null;
 
 /**
@@ -84,8 +88,28 @@ export function loadYouTubePlayer(): Promise<YTPlayer> {
             playerInstance = player;
             resolve(player);
           },
+          onStateChange: (e) => {
+            // 1 = PLAYING. Forzamos el salto al estribillo si YouTube ignoró startSeconds
+            if (e.data === 1 && pendingChorusSeek) {
+              pendingChorusSeek = false;
+              try {
+                const dur = player.getDuration?.() ?? 0;
+                const target =
+                  dur > 20 && cuedStartSec > dur * 0.65
+                    ? Math.round(dur * 0.35)
+                    : cuedStartSec;
+                const current = player.getCurrentTime?.() ?? 0;
+                if (Math.abs(current - target) > 4) {
+                  player.seekTo(target, true);
+                }
+              } catch {
+                // ignorar
+              }
+            }
+          },
           onError: (e) => {
             cuedVideoId = null;
+            pendingChorusSeek = false;
             if (e.data === 101 || e.data === 150) {
               lastErrorHandler?.(
                 'Este vídeo de YouTube tiene bloqueada la reproducción embebida. Usa "Cambiar" o prueba otra canción.'
@@ -152,12 +176,16 @@ export async function playYouTubeAudio(
 
   if (cuedVideoId === youtubeId) {
     if (options?.restart) {
+      pendingChorusSeek = true;
       player.seekTo(cuedStartSec, true);
+    } else {
+      pendingChorusSeek = false;
     }
     player.playVideo();
   } else {
     cuedVideoId = youtubeId;
     cuedStartSec = sampleChorusStartSecond();
+    pendingChorusSeek = true;
     player.loadVideoById({ videoId: youtubeId, startSeconds: cuedStartSec });
     player.playVideo();
   }
@@ -173,6 +201,7 @@ export function pauseYouTubeAudio(): void {
 
 export function resetYouTubeCue(): void {
   cuedVideoId = null;
+  pendingChorusSeek = false;
   try {
     playerInstance?.stopVideo();
   } catch {
