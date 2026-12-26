@@ -32,7 +32,6 @@ const mockCatalog: Song[] = [
 const manolo: PlayerProfile = {
   id: 'm1',
   name: 'Manolo',
-  ageGroup: 'veterano',
   favoriteTags: ['hippies'],
   favoriteDecades: [1960, 1970],
 };
@@ -40,7 +39,6 @@ const manolo: PlayerProfile = {
 const joven: PlayerProfile = {
   id: 'j1',
   name: 'Laura',
-  ageGroup: 'joven',
   favoriteTags: ['moderna'],
   favoriteDecades: [2020],
 };
@@ -48,7 +46,6 @@ const joven: PlayerProfile = {
 const rockero: PlayerProfile = {
   id: 'r1',
   name: 'Alex',
-  ageGroup: 'adulto',
   favoriteTags: ['rock'],
   favoriteDecades: [1980, 1990],
 };

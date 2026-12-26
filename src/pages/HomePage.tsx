@@ -45,10 +45,28 @@ export function HomePage({
 
       <button
         className="home-cta-btn"
-        onClick={() => onNavigate('setup')}
+        onClick={() =>
+          onNavigate(profilesCount === 0 ? 'profiles' : 'setup')
+        }
       >
-        <Play size={22} fill="currentColor" /> NUEVA PARTIDA
+        <Play size={22} fill="currentColor" />{' '}
+        {profilesCount === 0 ? 'CREAR PERFILES PARA JUGAR' : 'NUEVA PARTIDA'}
       </button>
+
+      {profilesCount === 0 && (
+        <div
+          className="card-subtle"
+          style={{
+            borderColor: 'rgba(0, 240, 255, 0.55)',
+            textAlign: 'center',
+            color: '#cffafe',
+            fontSize: '0.88rem',
+          }}
+        >
+          Antes de comenzar, crea los perfiles de quienes jugarán en{' '}
+          <strong>Perfiles</strong>.
+        </div>
+      )}
 
       <div className="grid-2">
         <button

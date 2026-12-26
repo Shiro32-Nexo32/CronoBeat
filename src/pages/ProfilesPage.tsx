@@ -20,7 +20,6 @@ export function ProfilesPage({
   onBack,
 }: ProfilesPageProps) {
   const [name, setName] = useState('');
-  const [ageGroup, setAgeGroup] = useState<PlayerProfile['ageGroup']>('adulto');
   const [favoriteTags, setFavoriteTags] = useState<MusicTag[]>(['rock']);
   const [favoriteDecades, setFavoriteDecades] = useState<number[]>([1990, 2000]);
 
@@ -41,7 +40,6 @@ export function ProfilesPage({
     const newProfile: PlayerProfile = {
       id: `prof-${Date.now()}`,
       name: name.trim(),
-      ageGroup,
       favoriteTags: favoriteTags.length > 0 ? favoriteTags : ['internacional'],
       favoriteDecades,
     };
@@ -63,31 +61,32 @@ export function ProfilesPage({
         <span className="badge">{profiles.length}</span>
       </div>
 
+      {profiles.length === 0 && (
+        <div
+          className="card-subtle"
+          style={{
+            borderColor: 'rgba(0, 240, 255, 0.55)',
+            textAlign: 'center',
+            color: '#cffafe',
+          }}
+        >
+          <strong>Antes de comenzar, crea los perfiles de quienes jugarán.</strong>
+          <div className="muted" style={{ marginTop: 4 }}>
+            Se quedarán guardados en el móvil para todas las partidas.
+          </div>
+        </div>
+      )}
+
       <div className="card">
         <h3>Crear nuevo perfil</h3>
         <label>
-          Nombre (ej. Manolo, Tía Rosa, Peque)
+          Nombre del jugador
           <input
             type="text"
-            placeholder="Nombre del jugador..."
+            placeholder="Ej. Manolo, Laura, Leo..."
             value={name}
             onChange={(e) => setName(e.target.value)}
           />
-        </label>
-
-        <label>
-          Franja de edad
-          <select
-            value={ageGroup}
-            onChange={(e) =>
-              setAgeGroup(e.target.value as PlayerProfile['ageGroup'])
-            }
-          >
-            <option value="peque">Peque (infantil / Disney)</option>
-            <option value="joven">Joven (15-30)</option>
-            <option value="adulto">Adulto (30-60)</option>
-            <option value="veterano">Veterano (60+)</option>
-          </select>
         </label>
 
         <div className="col">
@@ -122,44 +121,49 @@ export function ProfilesPage({
           </div>
         </div>
 
-        <button className="btn-primary" onClick={handleAdd} disabled={!name.trim()}>
+        <button
+          className="btn-primary btn-pill"
+          onClick={handleAdd}
+          disabled={!name.trim()}
+        >
           <Plus size={18} /> Guardar perfil
         </button>
       </div>
 
-      <div className="col">
-        <h3>Perfiles de familia y amigos</h3>
-        {profiles.map((p) => (
-          <div key={p.id} className="card">
-            <div className="row-between">
-              <div className="row">
-                <User size={18} color="#38bdf8" />
-                <strong>{p.name}</strong>
-                <span className="badge">{p.ageGroup}</span>
+      {profiles.length > 0 && (
+        <div className="col">
+          <h3>Perfiles creados</h3>
+          {profiles.map((p) => (
+            <div key={p.id} className="card">
+              <div className="row-between">
+                <div className="row">
+                  <User size={18} color="#00f0ff" />
+                  <strong>{p.name}</strong>
+                </div>
+                <button
+                  className="btn-danger btn-sm"
+                  onClick={() => handleDelete(p.id)}
+                  title="Eliminar perfil"
+                >
+                  <Trash2 size={14} />
+                </button>
               </div>
-              <button
-                className="btn-danger btn-sm"
-                onClick={() => handleDelete(p.id)}
-                title="Eliminar perfil"
-              >
-                <Trash2 size={14} />
-              </button>
+              <div className="row">
+                {p.favoriteTags.map((t) => (
+                  <span key={t} className="badge">
+                    {MUSIC_TAG_LABELS[t]}
+                  </span>
+                ))}
+                {p.favoriteDecades.map((d) => (
+                  <span key={d} className="badge badge-gold">
+                    {d}s
+                  </span>
+                ))}
+              </div>
             </div>
-            <div className="row">
-              {p.favoriteTags.map((t) => (
-                <span key={t} className="badge">
-                  {MUSIC_TAG_LABELS[t]}
-                </span>
-              ))}
-              {p.favoriteDecades.map((d) => (
-                <span key={d} className="badge badge-gold">
-                  {d}s
-                </span>
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

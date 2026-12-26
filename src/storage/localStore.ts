@@ -2,42 +2,13 @@ import { AppSettings, DEFAULT_SETTINGS, PlayerProfile, Song } from '../types/gam
 import { STARTER_CATALOG } from '../data/starterCatalog';
 
 const KEYS = {
-  PROFILES: 'hitster_familiar_profiles_v1',
+  PROFILES: 'cronobeat_profiles_v2',
   CATALOG: 'cronobeat_catalog_v3',
   SETTINGS: 'hitster_familiar_settings_v1',
   SPOTIFY_AUTH: 'hitster_familiar_spotify_auth_v1',
 };
 
-const DEFAULT_PROFILES: PlayerProfile[] = [
-  {
-    id: 'prof-manolo',
-    name: 'Manolo (72)',
-    ageGroup: 'veterano',
-    favoriteTags: ['hippies', 'clasicos_70_80', 'espanolitos'],
-    favoriteDecades: [1960, 1970, 1980],
-  },
-  {
-    id: 'prof-rock',
-    name: 'Alex (Rock)',
-    ageGroup: 'adulto',
-    favoriteTags: ['rock', 'rac105', 'pop_90_00'],
-    favoriteDecades: [1980, 1990, 2000],
-  },
-  {
-    id: 'prof-moderna',
-    name: 'Laura (Moderna)',
-    ageGroup: 'joven',
-    favoriteTags: ['moderna', 'melendi', 'pop_90_00'],
-    favoriteDecades: [2000, 2010, 2020],
-  },
-  {
-    id: 'prof-peque',
-    name: 'Leo (Peque)',
-    ageGroup: 'peque',
-    favoriteTags: ['peques', 'moderna'],
-    favoriteDecades: [2010, 2020],
-  },
-];
+const DEFAULT_PROFILES: PlayerProfile[] = [];
 
 function safeRead<T>(key: string, fallback: T): T {
   try {

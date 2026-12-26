@@ -40,7 +40,6 @@ export interface Song {
 export interface PlayerProfile {
   id: string;
   name: string;
-  ageGroup: 'peque' | 'joven' | 'adulto' | 'veterano';
   favoriteTags: MusicTag[];
   favoriteDecades: number[];
 }
