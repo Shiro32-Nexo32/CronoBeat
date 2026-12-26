@@ -1,0 +1,91 @@
+import { GraduationCap, Library, Play, Settings, Users } from 'lucide-react';
+import { AppSettings } from '../types/game';
+import { CronoBeatLogo, HomeHeroVinyl } from '../components/NeonArtwork';
+
+interface HomePageProps {
+  profilesCount: number;
+  catalogCount: number;
+  settings: AppSettings;
+  onNavigate: (page: 'setup' | 'profiles' | 'catalog' | 'settings') => void;
+  onStartTutorial: () => void;
+}
+
+export function HomePage({
+  profilesCount,
+  catalogCount,
+  settings,
+  onNavigate,
+  onStartTutorial,
+}: HomePageProps) {
+  const engineLabel =
+    settings.audioEngine === 'spotify'
+      ? 'Spotify (2º plano)'
+      : settings.audioEngine === 'youtube'
+        ? 'YouTube (Audio oculto)'
+        : 'Modo Demo';
+
+  return (
+    <div className="home-screen">
+      <div className="home-hero">
+        <HomeHeroVinyl />
+        <CronoBeatLogo size="hero" />
+        <p className="home-subtitle">Música en familia · 1 solo móvil</p>
+      </div>
+
+      <div className="home-status-row">
+        <span className="home-status-pill">
+          <span className="status-dot status-dot-cyan" />
+          {engineLabel}
+        </span>
+        <span className="home-status-pill">
+          <span className="status-dot status-dot-violet" />
+          Sensor: {settings.useFaceDownSensor ? 'Boca abajo ON' : 'Manual'}
+        </span>
+      </div>
+
+      <button
+        className="home-cta-btn"
+        onClick={() => onNavigate('setup')}
+      >
+        <Play size={22} fill="currentColor" /> NUEVA PARTIDA
+      </button>
+
+      <div className="grid-2">
+        <button
+          className="home-tile home-tile-cyan"
+          onClick={() => onNavigate('profiles')}
+        >
+          <Users size={30} color="#00f0ff" strokeWidth={1.8} />
+          <span>Perfiles ({profilesCount})</span>
+        </button>
+
+        <button
+          className="home-tile home-tile-pink"
+          onClick={() => onNavigate('catalog')}
+        >
+          <Library size={30} color="#ff2e93" strokeWidth={1.8} />
+          <span>Catálogo ({catalogCount})</span>
+        </button>
+      </div>
+
+      <div className="grid-2">
+        <button
+          className="home-settings-bar"
+          style={{ borderColor: 'rgba(0, 240, 255, 0.5)' }}
+          onClick={onStartTutorial}
+        >
+          <GraduationCap size={20} color="#00f0ff" />
+          <span>Tutorial (Voz)</span>
+        </button>
+
+        <button
+          className="home-settings-bar"
+          onClick={() => onNavigate('settings')}
+        >
+          <Settings size={20} color="#fbbf24" />
+          <span>Ajustes</span>
+        </button>
+      </div>
+    </div>
+  );
+}

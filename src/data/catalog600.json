@@ -1,0 +1,7068 @@
+[
+  {
+    "id": "cb-001",
+    "title": "Here Comes The Sun",
+    "artist": "The Beatles",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "6dGnYIeXmHdcikdzNNDMm2",
+    "youtubeId": "KQetemT1sWc"
+  },
+  {
+    "id": "cb-002",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "year": 1971,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "7pKfPomDEeI4TPT6EOYjn9",
+    "youtubeId": "YkgkThdzX-8"
+  },
+  {
+    "id": "cb-003",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "year": 1975,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "7tFiyTwD0nx5a1eklYtX2J",
+    "youtubeId": "fJ9rUzIMcZQ"
+  },
+  {
+    "id": "cb-004",
+    "title": "(I Can't Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "year": 1965,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "nrIPxlFzDi0"
+  },
+  {
+    "id": "cb-005",
+    "title": "Twist and Shout",
+    "artist": "The Beatles",
+    "year": 1963,
+    "tags": [
+      "hippies",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "2RicaUqd9Hg"
+  },
+  {
+    "id": "cb-006",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "year": 1968,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "A_MjCqQoLLA"
+  },
+  {
+    "id": "cb-007",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "year": 1978,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "MHi9mKq0slA"
+  },
+  {
+    "id": "cb-008",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "year": 1976,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "spotifyId": "40riOy7x9W7GXjyGp4pjAv",
+    "youtubeId": "09839DpTctU"
+  },
+  {
+    "id": "cb-009",
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "year": 1976,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "0GjEhVFGZW8afUYGChu3Rr",
+    "youtubeId": "xFrGuyw1V8s"
+  },
+  {
+    "id": "cb-010",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "year": 1966,
+    "tags": [
+      "hippies",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "O4irXQhgMqg"
+  },
+  {
+    "id": "cb-011",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "year": 1965,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "NrgmdOz227I"
+  },
+  {
+    "id": "cb-012",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "year": 1970,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "CGj85pVzRJs"
+  },
+  {
+    "id": "cb-013",
+    "title": "Start Me Up",
+    "artist": "The Rolling Stones",
+    "year": 1981,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "7JR10AThY8M"
+  },
+  {
+    "id": "cb-014",
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "year": 1977,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "-tJYN-eG1zk"
+  },
+  {
+    "id": "cb-015",
+    "title": "We Are The Champions",
+    "artist": "Queen",
+    "year": 1977,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "04854XqcfCY"
+  },
+  {
+    "id": "cb-016",
+    "title": "California Dreamin'",
+    "artist": "The Mamas & The Papas",
+    "year": 1965,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "spotifyId": "4s6LhHAV5SEsOV0lC2tjvJ",
+    "youtubeId": "N-aK6JnyFmk"
+  },
+  {
+    "id": "cb-017",
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "spotifyId": "4BP3uh0hFLFRb5cjsgLqDh",
+    "youtubeId": "ec0XKhAHR5I"
+  },
+  {
+    "id": "cb-018",
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "year": 1974,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "Sj_9CiNkkn4"
+  },
+  {
+    "id": "cb-019",
+    "title": "Gimme! Gimme! Gimme!",
+    "artist": "ABBA",
+    "year": 1979,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "XEjLoHdbVeE"
+  },
+  {
+    "id": "cb-020",
+    "title": "Somebody to Love",
+    "artist": "Queen",
+    "year": 1976,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "kijpcUv-b8M"
+  },
+  {
+    "id": "cb-021",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "fNFzfwLM72c"
+  },
+  {
+    "id": "cb-022",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "year": 1975,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "unfzfe8f9NI"
+  },
+  {
+    "id": "cb-023",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "Lc8uj8eId7E"
+  },
+  {
+    "id": "cb-024",
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "XpqqjU7u5Yc"
+  },
+  {
+    "id": "cb-025",
+    "title": "Mrs. Robinson",
+    "artist": "Simon & Garfunkel",
+    "year": 1968,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "9C1BCAgu2I8"
+  },
+  {
+    "id": "cb-026",
+    "title": "Have You Ever Seen The Rain",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1971,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "bO28lB1uwp4"
+  },
+  {
+    "id": "cb-027",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "year": 1964,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "6ukmjBSQY-c"
+  },
+  {
+    "id": "cb-028",
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "zUQiUFZ5RDw"
+  },
+  {
+    "id": "cb-029",
+    "title": "No Woman, No Cry",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1974,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "IT8XvzIfi4U"
+  },
+  {
+    "id": "cb-030",
+    "title": "Could You Be Loved",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "1ti2YCFgCoI"
+  },
+  {
+    "id": "cb-031",
+    "title": "Three Little Birds",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "HNBCVM4KbUM"
+  },
+  {
+    "id": "cb-032",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "year": 1972,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "GuyGoiQkWAo"
+  },
+  {
+    "id": "cb-033",
+    "title": "Your Song",
+    "artist": "Elton John",
+    "year": 1970,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "FT3D1Cu6g10"
+  },
+  {
+    "id": "cb-034",
+    "title": "Superstition",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "0CFuCYNx-1g"
+  },
+  {
+    "id": "cb-035",
+    "title": "I'm Still Standing",
+    "artist": "Elton John",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "ZHwVBirqD2s"
+  },
+  {
+    "id": "cb-036",
+    "title": "Isn't She Lovely",
+    "artist": "Stevie Wonder",
+    "year": 1976,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "oE56g61mW44"
+  },
+  {
+    "id": "cb-037",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "iYYRH4apXDo"
+  },
+  {
+    "id": "cb-038",
+    "title": "Starman",
+    "artist": "David Bowie",
+    "year": 1972,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "t365MuktYQs"
+  },
+  {
+    "id": "cb-039",
+    "title": "Heroes",
+    "artist": "David Bowie",
+    "year": 1977,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "lXgkuM2NhYI"
+  },
+  {
+    "id": "cb-040",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "PgagPdVM7bk"
+  },
+  {
+    "id": "cb-041",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "oiosqtFLBBA"
+  },
+  {
+    "id": "cb-042",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "QkF3oxziUI4"
+  },
+  {
+    "id": "cb-043",
+    "title": "Whole Lotta Love",
+    "artist": "Led Zeppelin",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "HibBnC6SVk8"
+  },
+  {
+    "id": "cb-044",
+    "title": "Another Brick in the Wall",
+    "artist": "Pink Floyd",
+    "year": 1979,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "iYT2Vu5ofiE"
+  },
+  {
+    "id": "cb-045",
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "year": 1975,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "4pBgdq0NvOI"
+  },
+  {
+    "id": "cb-046",
+    "title": "Light My Fire",
+    "artist": "The Doors",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "qoX6AKuYWL8"
+  },
+  {
+    "id": "cb-047",
+    "title": "Riders on the Storm",
+    "artist": "The Doors",
+    "year": 1971,
+    "tags": [
+      "hippies",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "7G2-FPlvY58"
+  },
+  {
+    "id": "cb-048",
+    "title": "Purple Haze",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "WGoDaYjdfSg"
+  },
+  {
+    "id": "cb-049",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1974,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "-p8GXZcdrIk"
+  },
+  {
+    "id": "cb-050",
+    "title": "All Along the Watchtower",
+    "artist": "Jimi Hendrix",
+    "year": 1968,
+    "tags": [
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "TLV4_xaYynY"
+  },
+  {
+    "id": "cb-051",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
+    "year": 1972,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "Q2FzZSBD5LE"
+  },
+  {
+    "id": "cb-052",
+    "title": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "year": 1978,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "89Qg_gYqkys"
+  },
+  {
+    "id": "cb-053",
+    "title": "Piano Man",
+    "artist": "Billy Joel",
+    "year": 1973,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "QwVjTlTdIDQ"
+  },
+  {
+    "id": "cb-054",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "year": 1978,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "6dYWe1c3OyU"
+  },
+  {
+    "id": "cb-055",
+    "title": "Y.M.C.A.",
+    "artist": "Village People",
+    "year": 1978,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "CS9OO0S5w2k"
+  },
+  {
+    "id": "cb-056",
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "year": 1978,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "Gs069dndIYk"
+  },
+  {
+    "id": "cb-057",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "year": 1975,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "Wu4_zVxmufY"
+  },
+  {
+    "id": "cb-058",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "MMFj8uDubsE"
+  },
+  {
+    "id": "cb-059",
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "year": 1977,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "wuJIqmha2Hk"
+  },
+  {
+    "id": "cb-060",
+    "title": "Stand By Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "hwZNL7QVJjE"
+  },
+  {
+    "id": "cb-061",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "tags": [
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "IwOfCgkyEj0"
+  },
+  {
+    "id": "cb-062",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "A134hShx_gw"
+  },
+  {
+    "id": "cb-063",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "rBrd_3VMC3c"
+  },
+  {
+    "id": "cb-064",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "year": 1961,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "vGJTaP6anOU"
+  },
+  {
+    "id": "cb-065",
+    "title": "Suspicious Minds",
+    "artist": "Elvis Presley",
+    "year": 1969,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rock"
+    ],
+    "youtubeId": "WrMGGouem3c"
+  },
+  {
+    "id": "cb-066",
+    "title": "My Way",
+    "artist": "Frank Sinatra",
+    "year": 1969,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "qQzdAsjWGPg"
+  },
+  {
+    "id": "cb-067",
+    "title": "Fly Me to the Moon",
+    "artist": "Frank Sinatra",
+    "year": 1964,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "JYuyWrkwpok"
+  },
+  {
+    "id": "cb-068",
+    "title": "Wouldn't It Be Nice",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "dmcNbsLCpBQ"
+  },
+  {
+    "id": "cb-069",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "apBWI6xrbLY"
+  },
+  {
+    "id": "cb-070",
+    "title": "Ain't No Mountain High Enough",
+    "artist": "Marvin Gaye & Tammi Terrell",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "ABfQuZqq8wg"
+  },
+  {
+    "id": "cb-071",
+    "title": "Libre",
+    "artist": "Nino Bravo",
+    "year": 1972,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "hippies"
+    ],
+    "spotifyId": "0jF3z7Q3P4B8g8Y6B0mE2r",
+    "youtubeId": "IpPVOFk4i6Q"
+  },
+  {
+    "id": "cb-072",
+    "title": "Brown Eyed Girl",
+    "artist": "Van Morrison",
+    "year": 1967,
+    "tags": [
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "UfmkgQRmmeE"
+  },
+  {
+    "id": "cb-073",
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "fOZ-MySzAac"
+  },
+  {
+    "id": "cb-074",
+    "title": "Mediterráneo",
+    "artist": "Joan Manuel Serrat",
+    "year": 1971,
+    "tags": [
+      "espanolitos",
+      "hippies",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "spotifyId": "62LHRv9sN0L6K3w4W6P2dI",
+    "youtubeId": "Cx5ENAFTLZg"
+  },
+  {
+    "id": "cb-075",
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "year": 1971,
+    "tags": [
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "XXx6RDzR6eM"
+  },
+  {
+    "id": "cb-076",
+    "title": "Lovely Day",
+    "artist": "Bill Withers",
+    "year": 1977,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "bEeaS6fuUoA"
+  },
+  {
+    "id": "cb-077",
+    "title": "Heart of Glass",
+    "artist": "Blondie",
+    "year": 1979,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "WGU_4-5RaxU"
+  },
+  {
+    "id": "cb-078",
+    "title": "My Sharona",
+    "artist": "The Knack",
+    "year": 1979,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "uRLuIm2Bjgk"
+  },
+  {
+    "id": "cb-079",
+    "title": "Roxanne",
+    "artist": "The Police",
+    "year": 1978,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "3T1c7GkzRQQ"
+  },
+  {
+    "id": "cb-080",
+    "title": "Un beso y una flor",
+    "artist": "Nino Bravo",
+    "year": 1972,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "hippies"
+    ],
+    "youtubeId": "d65A4aD2hmg"
+  },
+  {
+    "id": "cb-081",
+    "title": "Noelia",
+    "artist": "Nino Bravo",
+    "year": 1972,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "q9LQXBJXw4Y"
+  },
+  {
+    "id": "cb-082",
+    "title": "Vivir así es morir de amor",
+    "artist": "Camilo Sesto",
+    "year": 1978,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "nZShzrtpq6A"
+  },
+  {
+    "id": "cb-083",
+    "title": "Perdóname",
+    "artist": "Camilo Sesto",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "4jsyKVTJg5g"
+  },
+  {
+    "id": "cb-084",
+    "title": "Algo de mí",
+    "artist": "Camilo Sesto",
+    "year": 1971,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "_sTeDba7eHA"
+  },
+  {
+    "id": "cb-085",
+    "title": "Escándalo",
+    "artist": "Raphael",
+    "year": 1992,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Vw1dwoJDwzo"
+  },
+  {
+    "id": "cb-086",
+    "title": "Como una ola",
+    "artist": "Rocío Jurado",
+    "year": 1981,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "6XB_7CvEQ38"
+  },
+  {
+    "id": "cb-087",
+    "title": "Mi gran noche",
+    "artist": "Raphael",
+    "year": 1967,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "lJNtNOC81oA"
+  },
+  {
+    "id": "cb-088",
+    "title": "Soy un truhán, soy un señor",
+    "artist": "Julio Iglesias",
+    "year": 1977,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "aA0Yg192J3g"
+  },
+  {
+    "id": "cb-089",
+    "title": "Me olvidé de vivir",
+    "artist": "Julio Iglesias",
+    "year": 1978,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "xkxcYXfS8Tk"
+  },
+  {
+    "id": "cb-090",
+    "title": "La fiesta de Blas",
+    "artist": "Fórmula V",
+    "year": 1974,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "Eenkpj0aOjc"
+  },
+  {
+    "id": "cb-091",
+    "title": "Cuéntame",
+    "artist": "Fórmula V",
+    "year": 1969,
+    "tags": [
+      "espanolitos",
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "j9cuTIPNMbY"
+  },
+  {
+    "id": "cb-092",
+    "title": "Black Is Black",
+    "artist": "Los Bravos",
+    "year": 1966,
+    "tags": [
+      "espanolitos",
+      "hippies",
+      "rock"
+    ],
+    "youtubeId": "LkgyV_tTQfQ"
+  },
+  {
+    "id": "cb-093",
+    "title": "Eva María",
+    "artist": "Fórmula V",
+    "year": 1973,
+    "tags": [
+      "espanolitos",
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "SbQ68Bl6phU"
+  },
+  {
+    "id": "cb-094",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "5ChkMS8OtdzJeqyybCc9R5",
+    "youtubeId": "Zi_XLOBDo_Y"
+  },
+  {
+    "id": "cb-095",
+    "title": "Eres tú",
+    "artist": "Mocedades",
+    "year": 1973,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "A5vaIjBQnmk"
+  },
+  {
+    "id": "cb-096",
+    "title": "El lago",
+    "artist": "Triana",
+    "year": 1975,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "hippies"
+    ],
+    "youtubeId": "CxmUcT86hw8"
+  },
+  {
+    "id": "cb-097",
+    "title": "No dudaría",
+    "artist": "Antonio Flores",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "fZ5v43ucA3I"
+  },
+  {
+    "id": "cb-098",
+    "title": "Aquellas pequeñas cosas",
+    "artist": "Joan Manuel Serrat",
+    "year": 1971,
+    "tags": [
+      "espanolitos",
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "vo1ceeYqQsk"
+  },
+  {
+    "id": "cb-099",
+    "title": "Borriquito",
+    "artist": "Peret",
+    "year": 1971,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "5nchCNteFm0"
+  },
+  {
+    "id": "cb-100",
+    "title": "No sé qué hacer",
+    "artist": "Rumba Tres",
+    "year": 1974,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "vWF9dsTeHeI"
+  },
+  {
+    "id": "cb-101",
+    "title": "El muerto vivo",
+    "artist": "Peret",
+    "year": 1966,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "_iTEs-G7pB0"
+  },
+  {
+    "id": "cb-102",
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "kOn-HdEg6AQ"
+  },
+  {
+    "id": "cb-103",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "sO4vI8P88NM"
+  },
+  {
+    "id": "cb-104",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "_mMyPJSx8RU"
+  },
+  {
+    "id": "cb-105",
+    "title": "Africa",
+    "artist": "Toto",
+    "year": 1982,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "rock",
+      "internacional"
+    ],
+    "spotifyId": "2374M0fQpWi3dLnB54qaLX",
+    "youtubeId": "FTQbiNvZqaY"
+  },
+  {
+    "id": "cb-106",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "s__rX_WL100"
+  },
+  {
+    "id": "cb-107",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "2WfaOiMkCvy7F5fcp2zZ8L",
+    "youtubeId": "djV11Xbc914"
+  },
+  {
+    "id": "cb-108",
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "9tteAAghrR4"
+  },
+  {
+    "id": "cb-109",
+    "title": "La Isla Bonita",
+    "artist": "Madonna",
+    "year": 1986,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "zpzdgmqIHOQ"
+  },
+  {
+    "id": "cb-110",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "year": 1989,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "79fzeNUqQbQ"
+  },
+  {
+    "id": "cb-111",
+    "title": "Kiss",
+    "artist": "Prince",
+    "year": 1986,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "H9tEvfIsDyo"
+  },
+  {
+    "id": "cb-112",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "TvnYmWpD_T8"
+  },
+  {
+    "id": "cb-113",
+    "title": "I Wanna Dance with Somebody",
+    "artist": "Whitney Houston",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "id2-K3daNRQ"
+  },
+  {
+    "id": "cb-114",
+    "title": "Hold the Line",
+    "artist": "Toto",
+    "year": 1978,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "htgr3pvBr-I"
+  },
+  {
+    "id": "cb-115",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "OMOGaugKpzs"
+  },
+  {
+    "id": "cb-116",
+    "title": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rock"
+    ],
+    "youtubeId": "zhMD7nt1LIg"
+  },
+  {
+    "id": "cb-117",
+    "title": "Message in a Bottle",
+    "artist": "The Police",
+    "year": 1979,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "MbXWrmQW-OE"
+  },
+  {
+    "id": "cb-118",
+    "title": "With or Without You",
+    "artist": "U2",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "ujNeHIo7oTE"
+  },
+  {
+    "id": "cb-119",
+    "title": "Where the Streets Have No Name",
+    "artist": "U2",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "GzZWSrr5wFI"
+  },
+  {
+    "id": "cb-120",
+    "title": "In the Air Tonight",
+    "artist": "Phil Collins",
+    "year": 1981,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "YkADj0TPrJA"
+  },
+  {
+    "id": "cb-121",
+    "title": "Another Day in Paradise",
+    "artist": "Phil Collins",
+    "year": 1989,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "eaFlJQGtBeM"
+  },
+  {
+    "id": "cb-122",
+    "title": "Money for Nothing",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "wTP2RUD_cL0"
+  },
+  {
+    "id": "cb-123",
+    "title": "Walk of Life",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "h2a20YL5mvg"
+  },
+  {
+    "id": "cb-124",
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "jRr5EasAq84"
+  },
+  {
+    "id": "cb-125",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "year": 1981,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "1k8craCGpgs"
+  },
+  {
+    "id": "cb-126",
+    "title": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "F1mqrCTFoz4"
+  },
+  {
+    "id": "cb-127",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "year": 1982,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "btPJPFnesV4"
+  },
+  {
+    "id": "cb-128",
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "qeMFqkcPYcg"
+  },
+  {
+    "id": "cb-129",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "year": 1986,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "9jK-NcRmVcw"
+  },
+  {
+    "id": "cb-130",
+    "title": "Never Gonna Give You Up",
+    "artist": "Rick Astley",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "3BFTio5296w"
+  },
+  {
+    "id": "cb-131",
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "pIgZ7gMze7A"
+  },
+  {
+    "id": "cb-132",
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "izGwDsrQ1eQ"
+  },
+  {
+    "id": "cb-133",
+    "title": "Faith",
+    "artist": "George Michael",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "N61LHFFfiik"
+  },
+  {
+    "id": "cb-134",
+    "title": "Karma Chameleon",
+    "artist": "Culture Club",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "JmcA9LIIXWw"
+  },
+  {
+    "id": "cb-135",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "XZVpR3Pk-r8"
+  },
+  {
+    "id": "cb-136",
+    "title": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "aGCdLKXNF3w"
+  },
+  {
+    "id": "cb-137",
+    "title": "Shout",
+    "artist": "Tears for Fears",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "Ye7FKc1JQe4"
+  },
+  {
+    "id": "cb-138",
+    "title": "Enjoy the Silence",
+    "artist": "Depeche Mode",
+    "year": 1990,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "aGSKrC7dGcY"
+  },
+  {
+    "id": "cb-139",
+    "title": "Just Can't Get Enough",
+    "artist": "Depeche Mode",
+    "year": 1981,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "_6FBfAQ-NDE"
+  },
+  {
+    "id": "cb-140",
+    "title": "Personal Jesus",
+    "artist": "Depeche Mode",
+    "year": 1989,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "u1xrNaTO1bI"
+  },
+  {
+    "id": "cb-141",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "LSYGIljR6sQ"
+  },
+  {
+    "id": "cb-142",
+    "title": "Holding Out for a Hero",
+    "artist": "Bonnie Tyler",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "bWcASV2sey0"
+  },
+  {
+    "id": "cb-143",
+    "title": "Footloose",
+    "artist": "Kenny Loggins",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "ltrMfT4Qz5Y"
+  },
+  {
+    "id": "cb-144",
+    "title": "Flashdance... What a Feeling",
+    "artist": "Irene Cara",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "ILWSp0m9G2U"
+  },
+  {
+    "id": "cb-145",
+    "title": "(I've Had) The Time of My Life",
+    "artist": "Bill Medley & Jennifer Warnes",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "4BQLE_RrTSU"
+  },
+  {
+    "id": "cb-146",
+    "title": "Maniac",
+    "artist": "Michael Sembello",
+    "year": 1983,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "wh4ktk93lEQ"
+  },
+  {
+    "id": "cb-147",
+    "title": "Big in Japan",
+    "artist": "Alphaville",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "tl6u2NASUzU"
+  },
+  {
+    "id": "cb-148",
+    "title": "Boys Don't Cry",
+    "artist": "The Cure",
+    "year": 1979,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "4LX0FodL-kI"
+  },
+  {
+    "id": "cb-149",
+    "title": "Don't You (Forget About Me)",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "JID24EfXE7o"
+  },
+  {
+    "id": "cb-150",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "oNjQXmoxiQ8"
+  },
+  {
+    "id": "cb-151",
+    "title": "Friday I'm in Love",
+    "artist": "The Cure",
+    "year": 1992,
+    "tags": [
+      "pop_90_00",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "FkfvZ8ixiHc"
+  },
+  {
+    "id": "cb-152",
+    "title": "Just Like Heaven",
+    "artist": "The Cure",
+    "year": 1987,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "n3nPiBai66M"
+  },
+  {
+    "id": "cb-153",
+    "title": "Running Up That Hill",
+    "artist": "Kate Bush",
+    "year": 1985,
+    "tags": [
+      "clasicos_70_80",
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "wp43OdtAAkM"
+  },
+  {
+    "id": "cb-154",
+    "title": "Walk Like an Egyptian",
+    "artist": "The Bangles",
+    "year": 1986,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "Cv6tuzHUuuk"
+  },
+  {
+    "id": "cb-155",
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "azdwsXLmrHE"
+  },
+  {
+    "id": "cb-156",
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "f4Mc-NYPHaQ"
+  },
+  {
+    "id": "cb-157",
+    "title": "Eternal Flame",
+    "artist": "The Bangles",
+    "year": 1989,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "PSoOFn3wQV4"
+  },
+  {
+    "id": "cb-158",
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "year": 1980,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "rY0WxgSXdEE"
+  },
+  {
+    "id": "cb-159",
+    "title": "Hijo de la Luna",
+    "artist": "Mecano",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "spotifyId": "6m8AgJonvLBWMW5kgjM46c",
+    "youtubeId": "OwGG5fX7bxY"
+  },
+  {
+    "id": "cb-160",
+    "title": "Under Pressure",
+    "artist": "Queen & David Bowie",
+    "year": 1981,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "a01QQZyl-_I"
+  },
+  {
+    "id": "cb-161",
+    "title": "Summer of '69",
+    "artist": "Bryan Adams",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "9f06QZCVUHg"
+  },
+  {
+    "id": "cb-162",
+    "title": "Born in the U.S.A.",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "EPhWR4d3FJQ"
+  },
+  {
+    "id": "cb-163",
+    "title": "Dancing in the Dark",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rock",
+      "rac105"
+    ],
+    "youtubeId": "129kuDCQtHs"
+  },
+  {
+    "id": "cb-164",
+    "title": "What's Love Got to Do with It",
+    "artist": "Tina Turner",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "oGpFcHTxjZs"
+  },
+  {
+    "id": "cb-165",
+    "title": "Hoy no me puedo levantar",
+    "artist": "Mecano",
+    "year": 1981,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "zStE005_IwQ"
+  },
+  {
+    "id": "cb-166",
+    "title": "Devuélveme a mi chica",
+    "artist": "Hombres G",
+    "year": 1985,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "spotifyId": "1W1s3e9sF42H1j1Z8nS2xK",
+    "youtubeId": "sHQ9BdvZPco"
+  },
+  {
+    "id": "cb-167",
+    "title": "Heaven",
+    "artist": "Bryan Adams",
+    "year": 1984,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "3eT464L1YRA"
+  },
+  {
+    "id": "cb-168",
+    "title": "The Best",
+    "artist": "Tina Turner",
+    "year": 1989,
+    "tags": [
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "GC5E8ie2pdM"
+  },
+  {
+    "id": "cb-169",
+    "title": "Me cuesta tanto olvidarte",
+    "artist": "Mecano",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "8f2Vyb014D0"
+  },
+  {
+    "id": "cb-170",
+    "title": "Cruz de navajas",
+    "artist": "Mecano",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "QXVu4piSNoQ"
+  },
+  {
+    "id": "cb-171",
+    "title": "Mujer contra mujer",
+    "artist": "Mecano",
+    "year": 1988,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "uu1n_Vf431U"
+  },
+  {
+    "id": "cb-172",
+    "title": "Maquillaje",
+    "artist": "Mecano",
+    "year": 1982,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "a0OseoS3rBE"
+  },
+  {
+    "id": "cb-173",
+    "title": "Barco a Venus",
+    "artist": "Mecano",
+    "year": 1983,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "bhPsg2lRr5Y"
+  },
+  {
+    "id": "cb-174",
+    "title": "Venezia",
+    "artist": "Hombres G",
+    "year": 1985,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "jvWP6JR1saE"
+  },
+  {
+    "id": "cb-175",
+    "title": "Voy a pasármelo bien",
+    "artist": "Hombres G",
+    "year": 1989,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "tBc8fsIf2Mk"
+  },
+  {
+    "id": "cb-176",
+    "title": "Marta tiene un marcapasos",
+    "artist": "Hombres G",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "yu3bERefTVU"
+  },
+  {
+    "id": "cb-177",
+    "title": "Ni tú ni nadie",
+    "artist": "Alaska y Dinarama",
+    "year": 1984,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "sr6YQOh-tvg"
+  },
+  {
+    "id": "cb-178",
+    "title": "La chica de ayer",
+    "artist": "Nacha Pop",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "zQDOIdBZYSY"
+  },
+  {
+    "id": "cb-179",
+    "title": "A quién le importa",
+    "artist": "Alaska y Dinarama",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "t3P0RC8Gv9M"
+  },
+  {
+    "id": "cb-180",
+    "title": "Bailando",
+    "artist": "Alaska y los Pegamoides",
+    "year": 1982,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "jQyF7IOa0xQ"
+  },
+  {
+    "id": "cb-181",
+    "title": "Enamorado de la moda juvenil",
+    "artist": "Radio Futura",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "-iob5nbQ0Sw"
+  },
+  {
+    "id": "cb-182",
+    "title": "Feo, fuerte y formal",
+    "artist": "Loquillo",
+    "year": 2006,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "g3bX--H6Rms"
+  },
+  {
+    "id": "cb-183",
+    "title": "Escuela de calor",
+    "artist": "Radio Futura",
+    "year": 1984,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "LyCQvyrZzW0"
+  },
+  {
+    "id": "cb-184",
+    "title": "Déjame",
+    "artist": "Los Secretos",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "G8yKzRSpT2s"
+  },
+  {
+    "id": "cb-185",
+    "title": "Cadillac Solitario",
+    "artist": "Loquillo y Trogloditas",
+    "year": 1983,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "R05QpS8XK5g"
+  },
+  {
+    "id": "cb-186",
+    "title": "Veneno en la piel",
+    "artist": "Radio Futura",
+    "year": 1990,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "WbE1QLvYgQs"
+  },
+  {
+    "id": "cb-187",
+    "title": "Pero a tu lado",
+    "artist": "Los Secretos",
+    "year": 1995,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "K5PoEObhv_Y"
+  },
+  {
+    "id": "cb-188",
+    "title": "Cien gaviotas",
+    "artist": "Duncan Dhu",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "HEqbfhGVI-s"
+  },
+  {
+    "id": "cb-189",
+    "title": "Embrujada",
+    "artist": "Tino Casal",
+    "year": 1983,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "kNd-kSzYhtQ"
+  },
+  {
+    "id": "cb-190",
+    "title": "Al calor del amor en un bar",
+    "artist": "Gabinete Caligari",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "6mVo3potenk"
+  },
+  {
+    "id": "cb-191",
+    "title": "Sabor de amor",
+    "artist": "Danza Invisible",
+    "year": 1988,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "G_5GKnYQnHE"
+  },
+  {
+    "id": "cb-192",
+    "title": "Eloise",
+    "artist": "Tino Casal",
+    "year": 1987,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "LVxCCdooXec"
+  },
+  {
+    "id": "cb-193",
+    "title": "Camino Soria",
+    "artist": "Gabinete Caligari",
+    "year": 1987,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "Q_j6iSwXCD4"
+  },
+  {
+    "id": "cb-194",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "year": 1979,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "spotifyId": "2zYzyRzz6pRmhPzyfMEC8s",
+    "youtubeId": "l482T0yNkeo"
+  },
+  {
+    "id": "cb-195",
+    "title": "Mil calles llevan hacia ti",
+    "artist": "La Guardia",
+    "year": 1988,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "iKfmwDC3qF0"
+  },
+  {
+    "id": "cb-196",
+    "title": "En algún lugar",
+    "artist": "Duncan Dhu",
+    "year": 1987,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "H1eAvX-8g08"
+  },
+  {
+    "id": "cb-197",
+    "title": "Cuando brille el sol",
+    "artist": "La Guardia",
+    "year": 1990,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "oPf-BFkWlO0"
+  },
+  {
+    "id": "cb-198",
+    "title": "Dime que me quieres",
+    "artist": "Tequila",
+    "year": 1980,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "UDRkc9cQRn8"
+  },
+  {
+    "id": "cb-199",
+    "title": "Insurrección",
+    "artist": "El Último de la Fila",
+    "year": 1986,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "dT8JrCUHGHk"
+  },
+  {
+    "id": "cb-200",
+    "title": "Como un burro amarrado en la puerta del baile",
+    "artist": "El Último de la Fila",
+    "year": 1993,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "V0T_6bxb73Q"
+  },
+  {
+    "id": "cb-201",
+    "title": "Salta!",
+    "artist": "Tequila",
+    "year": 1981,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "6IPL5C3eaBY"
+  },
+  {
+    "id": "cb-202",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "year": 1990,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "v2AC41dglnM"
+  },
+  {
+    "id": "cb-203",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "year": 1980,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "pAgnJDJN4VA"
+  },
+  {
+    "id": "cb-204",
+    "title": "You Shook Me All Night Long",
+    "artist": "AC/DC",
+    "year": 1980,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "Lo2qQmj0_h4"
+  },
+  {
+    "id": "cb-205",
+    "title": "Livin' On A Prayer",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "rac105"
+    ],
+    "youtubeId": "lDK9QqIzhwk"
+  },
+  {
+    "id": "cb-206",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "tags": [
+      "rock",
+      "clasicos_70_80",
+      "internacional"
+    ],
+    "youtubeId": "1w7OgIMMRc4"
+  },
+  {
+    "id": "cb-207",
+    "title": "You Give Love a Bad Name",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "KrZHPOeOxQQ"
+  },
+  {
+    "id": "cb-208",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "internacional"
+    ],
+    "spotifyId": "5ghIJDpPoe3CfHMGu71E6T",
+    "youtubeId": "hTWKbfoikeg"
+  },
+  {
+    "id": "cb-209",
+    "title": "It's My Life",
+    "artist": "Bon Jovi",
+    "year": 2000,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "vx2u5uUu3DE"
+  },
+  {
+    "id": "cb-210",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "Rbm6GXllBiw"
+  },
+  {
+    "id": "cb-211",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "o1tj2zJ2Wvg"
+  },
+  {
+    "id": "cb-212",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "CD-E-LDc384"
+  },
+  {
+    "id": "cb-213",
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "tAGnKpE4NCI"
+  },
+  {
+    "id": "cb-214",
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "8SbUC-UaAxE"
+  },
+  {
+    "id": "cb-215",
+    "title": "Master of Puppets",
+    "artist": "Metallica",
+    "year": 1986,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "6xjJ2XIbGRk"
+  },
+  {
+    "id": "cb-216",
+    "title": "Lithium",
+    "artist": "Nirvana",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "pkcJEvMcnEg"
+  },
+  {
+    "id": "cb-217",
+    "title": "Alive",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "wGiTPgvKktM"
+  },
+  {
+    "id": "cb-218",
+    "title": "Come As You Are",
+    "artist": "Nirvana",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "vabnZ9-ex7o"
+  },
+  {
+    "id": "cb-219",
+    "title": "Even Flow",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "q90DPCu_-zk"
+  },
+  {
+    "id": "cb-220",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "GLvohMXgcBo"
+  },
+  {
+    "id": "cb-221",
+    "title": "Can't Stop",
+    "artist": "Red Hot Chili Peppers",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "8DyziWtkfBw"
+  },
+  {
+    "id": "cb-222",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1999,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "YlUKcNNmywk"
+  },
+  {
+    "id": "cb-223",
+    "title": "By the Way",
+    "artist": "Red Hot Chili Peppers",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "JDHoc9qzC5I"
+  },
+  {
+    "id": "cb-224",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "year": 1995,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "spotifyId": "1qPbGZqppFwLwcBC1JQ6Vr",
+    "youtubeId": "bx1Bh8ZvH84"
+  },
+  {
+    "id": "cb-225",
+    "title": "American Idiot",
+    "artist": "Green Day",
+    "year": 2004,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "Ee_uujKuJMI"
+  },
+  {
+    "id": "cb-226",
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "year": 1994,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "NUTGr5t3MoY"
+  },
+  {
+    "id": "cb-227",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "year": 1994,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "spotifyId": "2IZZqH4K02UIYg5EohpNHF",
+    "youtubeId": "6Ejga4kJUts"
+  },
+  {
+    "id": "cb-228",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "year": 2004,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "hBvJyi3fbtA"
+  },
+  {
+    "id": "cb-229",
+    "title": "Wake Me Up When September Ends",
+    "artist": "Green Day",
+    "year": 2004,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "pGhwBFYtn1s"
+  },
+  {
+    "id": "cb-230",
+    "title": "Everlong",
+    "artist": "Foo Fighters",
+    "year": 1997,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "hq0rZ3IiyWw"
+  },
+  {
+    "id": "cb-231",
+    "title": "The Pretender",
+    "artist": "Foo Fighters",
+    "year": 2007,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "SBjQ9tuuTJQ"
+  },
+  {
+    "id": "cb-232",
+    "title": "Best of You",
+    "artist": "Foo Fighters",
+    "year": 2005,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "h_L4Rixya64"
+  },
+  {
+    "id": "cb-233",
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "year": 2000,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "internacional"
+    ],
+    "spotifyId": "60a0Rd6pjrkxjPbaKzXjfq",
+    "youtubeId": "eVTXPUF4Oz4"
+  },
+  {
+    "id": "cb-234",
+    "title": "Linger",
+    "artist": "The Cranberries",
+    "year": 1993,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "G6Kspj3OO0s"
+  },
+  {
+    "id": "cb-235",
+    "title": "Don't Look Back in Anger",
+    "artist": "Oasis",
+    "year": 1995,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "oplra1FJxWI"
+  },
+  {
+    "id": "cb-236",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "year": 1991,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "xwtdhWltSIg"
+  },
+  {
+    "id": "cb-237",
+    "title": "Song 2",
+    "artist": "Blur",
+    "year": 1997,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "SSbBvKaM6sk"
+  },
+  {
+    "id": "cb-238",
+    "title": "Bitter Sweet Symphony",
+    "artist": "The Verve",
+    "year": 1997,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "JnRw8bXVbPI"
+  },
+  {
+    "id": "cb-239",
+    "title": "Karma Police",
+    "artist": "Radiohead",
+    "year": 1997,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "nbCOAPR33ME"
+  },
+  {
+    "id": "cb-240",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "spotifyId": "3dPQuX8Gs42Y7b454ybpMR",
+    "youtubeId": "0J2QdDbelmY"
+  },
+  {
+    "id": "cb-241",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "year": 1992,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "XFkzRNyygfk"
+  },
+  {
+    "id": "cb-242",
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "kXYiU_JCYtU"
+  },
+  {
+    "id": "cb-243",
+    "title": "Faint",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "LYU-8IFcDPw"
+  },
+  {
+    "id": "cb-244",
+    "title": "Chop Suey!",
+    "artist": "System of a Down",
+    "year": 2001,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "CSvFpBOe8eY"
+  },
+  {
+    "id": "cb-245",
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "3YxaaGgTQYM"
+  },
+  {
+    "id": "cb-246",
+    "title": "Toxicity",
+    "artist": "System of a Down",
+    "year": 2001,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "IBPB0LP_Ulo"
+  },
+  {
+    "id": "cb-247",
+    "title": "Killing in the Name",
+    "artist": "Rage Against the Machine",
+    "year": 1992,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "JYJ6QJqy92s"
+  },
+  {
+    "id": "cb-248",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "gGdGFtwCNBE"
+  },
+  {
+    "id": "cb-249",
+    "title": "Somebody Told Me",
+    "artist": "The Killers",
+    "year": 2004,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "Y5fBdpreJiU"
+  },
+  {
+    "id": "cb-250",
+    "title": "Human",
+    "artist": "The Killers",
+    "year": 2008,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "RIZdjT1472Y"
+  },
+  {
+    "id": "cb-251",
+    "title": "R U Mine?",
+    "artist": "Arctic Monkeys",
+    "year": 2012,
+    "tags": [
+      "rock",
+      "moderna"
+    ],
+    "youtubeId": "voH0S0e01vs"
+  },
+  {
+    "id": "cb-252",
+    "title": "Do I Wanna Know?",
+    "artist": "Arctic Monkeys",
+    "year": 2013,
+    "tags": [
+      "rock",
+      "moderna",
+      "rac105"
+    ],
+    "youtubeId": "bpOSxM0rNPM"
+  },
+  {
+    "id": "cb-253",
+    "title": "Fluorescent Adolescent",
+    "artist": "Arctic Monkeys",
+    "year": 2007,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "ma9I9VBKPiw"
+  },
+  {
+    "id": "cb-254",
+    "title": "Supermassive Black Hole",
+    "artist": "Muse",
+    "year": 2006,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "rinkviEmeXk"
+  },
+  {
+    "id": "cb-255",
+    "title": "Starlight",
+    "artist": "Muse",
+    "year": 2006,
+    "tags": [
+      "rock",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "Pgum6OT_VH8"
+  },
+  {
+    "id": "cb-256",
+    "title": "Uprising",
+    "artist": "Muse",
+    "year": 2009,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "w8KQmps-Sog"
+  },
+  {
+    "id": "cb-257",
+    "title": "Take Me Out",
+    "artist": "Franz Ferdinand",
+    "year": 2004,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "7dfBmjrN5W0"
+  },
+  {
+    "id": "cb-258",
+    "title": "Last Nite",
+    "artist": "The Strokes",
+    "year": 2001,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "TOypSnKFHrE"
+  },
+  {
+    "id": "cb-259",
+    "title": "Reptilia",
+    "artist": "The Strokes",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "b8-tXG8KrWs"
+  },
+  {
+    "id": "cb-260",
+    "title": "The Kids Aren't Alright",
+    "artist": "The Offspring",
+    "year": 1998,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "7iNbnineUCI"
+  },
+  {
+    "id": "cb-261",
+    "title": "All the Small Things",
+    "artist": "blink-182",
+    "year": 1999,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "9Ht5RZpzPqw"
+  },
+  {
+    "id": "cb-262",
+    "title": "Pretty Fly (For a White Guy)",
+    "artist": "The Offspring",
+    "year": 1998,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "QtTR-_Klcq8"
+  },
+  {
+    "id": "cb-263",
+    "title": "Self Esteem",
+    "artist": "The Offspring",
+    "year": 1994,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "EtNZnhxWLHo"
+  },
+  {
+    "id": "cb-264",
+    "title": "I Don't Want to Miss a Thing",
+    "artist": "Aerosmith",
+    "year": 1998,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "WC6lEMYmxR8"
+  },
+  {
+    "id": "cb-265",
+    "title": "Dream On",
+    "artist": "Aerosmith",
+    "year": 1973,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "89dGC8de0CA"
+  },
+  {
+    "id": "cb-266",
+    "title": "Crazy",
+    "artist": "Aerosmith",
+    "year": 1993,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "NMNgbISmF4I"
+  },
+  {
+    "id": "cb-267",
+    "title": "Still Loving You",
+    "artist": "Scorpions",
+    "year": 1984,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "7pOr3dBFAeY"
+  },
+  {
+    "id": "cb-268",
+    "title": "So Payaso",
+    "artist": "Extremoduro",
+    "year": 1996,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "spotifyId": "3H5g7vK8L4q6W1x6k6J5d5",
+    "youtubeId": "1D3tSv9LQlE"
+  },
+  {
+    "id": "cb-269",
+    "title": "The Trooper",
+    "artist": "Iron Maiden",
+    "year": 1983,
+    "tags": [
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "t24ij5kI2cg"
+  },
+  {
+    "id": "cb-270",
+    "title": "Wind of Change",
+    "artist": "Scorpions",
+    "year": 1990,
+    "tags": [
+      "rock",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "F_-ZuVy76yg"
+  },
+  {
+    "id": "cb-271",
+    "title": "Fear of the Dark",
+    "artist": "Iron Maiden",
+    "year": 1992,
+    "tags": [
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "p32b5nNq1zw"
+  },
+  {
+    "id": "cb-272",
+    "title": "Paranoid",
+    "artist": "Black Sabbath",
+    "year": 1970,
+    "tags": [
+      "rock",
+      "hippies",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "BOTIIw76qiE"
+  },
+  {
+    "id": "cb-273",
+    "title": "Entre dos tierras",
+    "artist": "Héroes del Silencio",
+    "year": 1990,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "SzimletXB7M"
+  },
+  {
+    "id": "cb-274",
+    "title": "Soldadito Marinero",
+    "artist": "Fito & Fitipaldis",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "melendi",
+      "pop_90_00",
+      "rac105"
+    ],
+    "spotifyId": "8k8h7vK8L4q6W1x6k6J5e1",
+    "youtubeId": "GxQjx7FkmNA"
+  },
+  {
+    "id": "cb-275",
+    "title": "Maldito duende",
+    "artist": "Héroes del Silencio",
+    "year": 1990,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "SqB4FSettTI"
+  },
+  {
+    "id": "cb-276",
+    "title": "La chispa adecuada",
+    "artist": "Héroes del Silencio",
+    "year": 1995,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "jnDjEHyhFpU"
+  },
+  {
+    "id": "cb-277",
+    "title": "Standby",
+    "artist": "Extremoduro",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "K2WPRoqvQH8"
+  },
+  {
+    "id": "cb-278",
+    "title": "Jesucristo García",
+    "artist": "Extremoduro",
+    "year": 1989,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "2DpqV3joVOE"
+  },
+  {
+    "id": "cb-279",
+    "title": "El roce de tu cuerpo",
+    "artist": "Platero y Tú",
+    "year": 1992,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "V3KVOlNrco0"
+  },
+  {
+    "id": "cb-280",
+    "title": "Hay poco rock & roll",
+    "artist": "Platero y Tú",
+    "year": 1994,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "yCOPiRQx8AQ"
+  },
+  {
+    "id": "cb-281",
+    "title": "La vereda de la puerta de atrás",
+    "artist": "Extremoduro",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "pM3JPhWApvY"
+  },
+  {
+    "id": "cb-282",
+    "title": "La casa por el tejado",
+    "artist": "Fito & Fitipaldis",
+    "year": 2003,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "8qz8FqmTsJY"
+  },
+  {
+    "id": "cb-283",
+    "title": "Por la boca vive el pez",
+    "artist": "Fito & Fitipaldis",
+    "year": 2006,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "iUXs4Nt3Y7Y"
+  },
+  {
+    "id": "cb-284",
+    "title": "Antes de que cuente diez",
+    "artist": "Fito & Fitipaldis",
+    "year": 2009,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "275IksF2fQM"
+  },
+  {
+    "id": "cb-285",
+    "title": "Corazón de mimbre",
+    "artist": "Marea",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "8A1fK85QQrw"
+  },
+  {
+    "id": "cb-286",
+    "title": "Cannabis",
+    "artist": "Ska-P",
+    "year": 1996,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Wdtj0y-PARA"
+  },
+  {
+    "id": "cb-287",
+    "title": "La luna me sabe a poco",
+    "artist": "Marea",
+    "year": 2002,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "4CJwzwOIPAY"
+  },
+  {
+    "id": "cb-288",
+    "title": "Fiesta pagana",
+    "artist": "Mägo de Oz",
+    "year": 2000,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "zZPvME8H2Oo"
+  },
+  {
+    "id": "cb-289",
+    "title": "Molinos de viento",
+    "artist": "Mägo de Oz",
+    "year": 1998,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "kwZu8vsJHBI"
+  },
+  {
+    "id": "cb-290",
+    "title": "El vals del obrero",
+    "artist": "Ska-P",
+    "year": 1996,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "65qjU0gEXX4"
+  },
+  {
+    "id": "cb-291",
+    "title": "Valiente",
+    "artist": "Vetusta Morla",
+    "year": 2008,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "rPoJtrDrIsk"
+  },
+  {
+    "id": "cb-292",
+    "title": "Copacabana",
+    "artist": "Izal",
+    "year": 2015,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "eFN5TSKCuCs"
+  },
+  {
+    "id": "cb-293",
+    "title": "Copenhague",
+    "artist": "Vetusta Morla",
+    "year": 2008,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Mw2cy_7rWF0"
+  },
+  {
+    "id": "cb-294",
+    "title": "Caminando por la vida",
+    "artist": "Melendi",
+    "year": 2005,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "spotifyId": "4g8h7vK8L4q6W1x6k6J5d7",
+    "youtubeId": "eznXJEjvHbk"
+  },
+  {
+    "id": "cb-295",
+    "title": "Lágrimas desordenadas",
+    "artist": "Melendi",
+    "year": 2012,
+    "tags": [
+      "melendi",
+      "espanolitos"
+    ],
+    "spotifyId": "5h8h7vK8L4q6W1x6k6J5d8",
+    "youtubeId": "YbADVar8tjY"
+  },
+  {
+    "id": "cb-296",
+    "title": "Con la luna llena",
+    "artist": "Melendi",
+    "year": 2003,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "spotifyId": "6i8h7vK8L4q6W1x6k6J5d9",
+    "youtubeId": "QLAnZTNGsYE"
+  },
+  {
+    "id": "cb-297",
+    "title": "La mujer de verde",
+    "artist": "Izal",
+    "year": 2012,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "guzh1l71iAE"
+  },
+  {
+    "id": "cb-298",
+    "title": "Supersubmarina",
+    "artist": "Supersubmarina",
+    "year": 2010,
+    "tags": [
+      "rock",
+      "espanolitos"
+    ],
+    "youtubeId": "2lcZABcVpok"
+  },
+  {
+    "id": "cb-299",
+    "title": "Club de fans de John Boy",
+    "artist": "Love of Lesbian",
+    "year": 2009,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "kJjznN0qM9s"
+  },
+  {
+    "id": "cb-300",
+    "title": "Allí donde solíamos gritar",
+    "artist": "Love of Lesbian",
+    "year": 2009,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "tZapJzlivGY"
+  },
+  {
+    "id": "cb-301",
+    "title": "Turnedo",
+    "artist": "Iván Ferreiro",
+    "year": 2005,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "52LcAQAbkQU"
+  },
+  {
+    "id": "cb-302",
+    "title": "Carolina",
+    "artist": "M-Clan",
+    "year": 2001,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "hEKJnaHwihw"
+  },
+  {
+    "id": "cb-303",
+    "title": "Un violinista en tu tejado",
+    "artist": "Melendi",
+    "year": 2008,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "eJbIMODHIdw"
+  },
+  {
+    "id": "cb-304",
+    "title": "La Raja de Tu Falda",
+    "artist": "Estopa",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00",
+      "rac105"
+    ],
+    "spotifyId": "0f9g7vK8L4q6W1x6k6J5d6",
+    "youtubeId": "wECwsE4yNSQ"
+  },
+  {
+    "id": "cb-305",
+    "title": "Destino o casualidad",
+    "artist": "Melendi ft. Ha*Ash",
+    "year": 2017,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "D9W4DLjmoOM"
+  },
+  {
+    "id": "cb-306",
+    "title": "Barbie de extrarradio",
+    "artist": "Melendi",
+    "year": 2010,
+    "tags": [
+      "melendi",
+      "espanolitos"
+    ],
+    "youtubeId": "f41rIgQF-Mw"
+  },
+  {
+    "id": "cb-307",
+    "title": "Tu jardín con enanitos",
+    "artist": "Melendi",
+    "year": 2012,
+    "tags": [
+      "melendi",
+      "espanolitos"
+    ],
+    "youtubeId": "v3-9eDFDAFw"
+  },
+  {
+    "id": "cb-308",
+    "title": "Llamando a la Tierra",
+    "artist": "M-Clan",
+    "year": 1999,
+    "tags": [
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "o40AF3uOLiY"
+  },
+  {
+    "id": "cb-309",
+    "title": "La promesa",
+    "artist": "Melendi",
+    "year": 2014,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "7XPmRUp_Yf4"
+  },
+  {
+    "id": "cb-310",
+    "title": "Zapatillas",
+    "artist": "El Canto del Loco",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "rock",
+      "pop_90_00"
+    ],
+    "spotifyId": "7j8h7vK8L4q6W1x6k6J5e0",
+    "youtubeId": "nHxam-MQg-o"
+  },
+  {
+    "id": "cb-311",
+    "title": "Cheque al portamor",
+    "artist": "Melendi",
+    "year": 2012,
+    "tags": [
+      "melendi",
+      "espanolitos"
+    ],
+    "youtubeId": "qdySinddDHw"
+  },
+  {
+    "id": "cb-312",
+    "title": "Fuente de energía",
+    "artist": "Estopa",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "EdtwwL-uI8g"
+  },
+  {
+    "id": "cb-313",
+    "title": "Como Camarón",
+    "artist": "Estopa",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "JmP89cIGJZM"
+  },
+  {
+    "id": "cb-314",
+    "title": "Hablando en plata",
+    "artist": "Melendi",
+    "year": 2003,
+    "tags": [
+      "melendi",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "8ygnOcPt3hQ"
+  },
+  {
+    "id": "cb-315",
+    "title": "Partiendo la pana",
+    "artist": "Estopa",
+    "year": 2001,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "KJ2sDvWoQR0"
+  },
+  {
+    "id": "cb-316",
+    "title": "Volverá",
+    "artist": "El Canto del Loco",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "uvEWuVrm1FU"
+  },
+  {
+    "id": "cb-317",
+    "title": "Rosas",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "spotifyId": "4wa5v7vK8L4q6W1x6k6J5e2",
+    "youtubeId": "nYnLVWXmRm8"
+  },
+  {
+    "id": "cb-318",
+    "title": "Por la raja de tu falda - Vino Tinto",
+    "artist": "Estopa",
+    "year": 2001,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "wECwsE4yNSQ"
+  },
+  {
+    "id": "cb-319",
+    "title": "Tu calorro",
+    "artist": "Estopa",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "KV_t_4910OI"
+  },
+  {
+    "id": "cb-320",
+    "title": "Besos",
+    "artist": "El Canto del Loco",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "mzSI1oUXYxs"
+  },
+  {
+    "id": "cb-321",
+    "title": "Son sueños",
+    "artist": "El Canto del Loco",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "DWoRpJ_MVZk"
+  },
+  {
+    "id": "cb-322",
+    "title": "La madre de José",
+    "artist": "El Canto del Loco",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "GBw8-_INgrU"
+  },
+  {
+    "id": "cb-323",
+    "title": "La Flaca",
+    "artist": "Jarabe de Palo",
+    "year": 1996,
+    "tags": [
+      "espanolitos",
+      "rac105",
+      "pop_90_00",
+      "melendi"
+    ],
+    "spotifyId": "2Vv3p9mS3W1x6k6J5d4",
+    "youtubeId": "r2g0pM3PMNQ"
+  },
+  {
+    "id": "cb-324",
+    "title": "Puedes contar conmigo",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "4MB0CmrADaU"
+  },
+  {
+    "id": "cb-325",
+    "title": "Cero",
+    "artist": "Dani Martín",
+    "year": 2013,
+    "tags": [
+      "espanolitos",
+      "melendi"
+    ],
+    "youtubeId": "pjPZ1NPzKEA"
+  },
+  {
+    "id": "cb-326",
+    "title": "La playa",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2000,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "cx5qVmtfayA"
+  },
+  {
+    "id": "cb-327",
+    "title": "Corazón Partío",
+    "artist": "Alejandro Sanz",
+    "year": 1997,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "spotifyId": "0wQCKR9OFjYu5Kzrk7WivJ",
+    "youtubeId": "ZMUqIoDtSwc"
+  },
+  {
+    "id": "cb-328",
+    "title": "20 de enero",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "QmhcdlvUIUY"
+  },
+  {
+    "id": "cb-329",
+    "title": "Peter Pan",
+    "artist": "El Canto del Loco",
+    "year": 2008,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "rCxLx_3T5GE"
+  },
+  {
+    "id": "cb-330",
+    "title": "Cuídate",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2000,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "4n8JJOD1h04"
+  },
+  {
+    "id": "cb-331",
+    "title": "Depende",
+    "artist": "Jarabe de Palo",
+    "year": 1998,
+    "tags": [
+      "espanolitos",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "dgf5QlcyTFY"
+  },
+  {
+    "id": "cb-332",
+    "title": "Eso que tú me das",
+    "artist": "Jarabe de Palo",
+    "year": 2020,
+    "tags": [
+      "espanolitos",
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "hE6CsyWv8Zs"
+  },
+  {
+    "id": "cb-333",
+    "title": "Bonito",
+    "artist": "Jarabe de Palo",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "xxhET61yB1A"
+  },
+  {
+    "id": "cb-334",
+    "title": "Jueves",
+    "artist": "La Oreja de Van Gogh",
+    "year": 2008,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "cQHkDCaa5Ac"
+  },
+  {
+    "id": "cb-335",
+    "title": "No es lo mismo",
+    "artist": "Alejandro Sanz",
+    "year": 2003,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "xNgTMDRoa60"
+  },
+  {
+    "id": "cb-336",
+    "title": "Amiga mía",
+    "artist": "Alejandro Sanz",
+    "year": 1997,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "44Qh0p9xE6o"
+  },
+  {
+    "id": "cb-337",
+    "title": "Y, ¿si fuera ella?",
+    "artist": "Alejandro Sanz",
+    "year": 1997,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "taVlIW3G1VQ"
+  },
+  {
+    "id": "cb-338",
+    "title": "Sin ti no soy nada",
+    "artist": "Amaral",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "qcC92ZnhGQY"
+  },
+  {
+    "id": "cb-339",
+    "title": "Cómo hablar",
+    "artist": "Amaral",
+    "year": 2000,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "DjkLlTLMNDs"
+  },
+  {
+    "id": "cb-340",
+    "title": "Princesas",
+    "artist": "Pereza",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "A9UdCLGvjXg"
+  },
+  {
+    "id": "cb-341",
+    "title": "Terriblemente cruel",
+    "artist": "Leiva",
+    "year": 2014,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "melendi"
+    ],
+    "youtubeId": "5f5eiLOLIpg"
+  },
+  {
+    "id": "cb-342",
+    "title": "Lady Madrid",
+    "artist": "Pereza",
+    "year": 2009,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "melendi"
+    ],
+    "youtubeId": "yR_9e1yo9uU"
+  },
+  {
+    "id": "cb-343",
+    "title": "Marta, Sebas, Guille y los demás",
+    "artist": "Amaral",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "HPX-b6ZQD0s"
+  },
+  {
+    "id": "cb-344",
+    "title": "Como si fueras a morir mañana",
+    "artist": "Leiva",
+    "year": 2019,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "moderna"
+    ],
+    "youtubeId": "DMSTr9JOhBE"
+  },
+  {
+    "id": "cb-345",
+    "title": "El universo sobre mí",
+    "artist": "Amaral",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "NFary9e9jo0"
+  },
+  {
+    "id": "cb-346",
+    "title": "Ave María",
+    "artist": "David Bisbal",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "gra-sIV1n4U"
+  },
+  {
+    "id": "cb-347",
+    "title": "Corazón latino",
+    "artist": "David Bisbal",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Tedex70s6L4"
+  },
+  {
+    "id": "cb-348",
+    "title": "Mi princesa",
+    "artist": "David Bisbal",
+    "year": 2009,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "AS5DOyyoXJI"
+  },
+  {
+    "id": "cb-349",
+    "title": "Bulería",
+    "artist": "David Bisbal",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "vUqYEh5gJ_c"
+  },
+  {
+    "id": "cb-350",
+    "title": "Hips Don't Lie",
+    "artist": "Shakira ft. Wyclef Jean",
+    "year": 2006,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "DUT5rEU6pqM"
+  },
+  {
+    "id": "cb-351",
+    "title": "Ciega, sordomuda",
+    "artist": "Shakira",
+    "year": 1998,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "B3gbisdtJnA"
+  },
+  {
+    "id": "cb-352",
+    "title": "Suerte (Whenever, Wherever)",
+    "artist": "Shakira",
+    "year": 2001,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "a8Rwz6zBJSE"
+  },
+  {
+    "id": "cb-353",
+    "title": "Waka Waka (Esto es África)",
+    "artist": "Shakira",
+    "year": 2010,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "dzsuE5ugxf4"
+  },
+  {
+    "id": "cb-354",
+    "title": "La Tortura",
+    "artist": "Shakira ft. Alejandro Sanz",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Dsp_8Lm1eSk"
+  },
+  {
+    "id": "cb-355",
+    "title": "Clavado en un bar",
+    "artist": "Maná",
+    "year": 1997,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "8oKp6xqcinU"
+  },
+  {
+    "id": "cb-356",
+    "title": "La Camisa Negra",
+    "artist": "Juanes",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "pEMD-V32PZA"
+  },
+  {
+    "id": "cb-357",
+    "title": "Rayando el sol",
+    "artist": "Maná",
+    "year": 1990,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "8lbsQyMhMT8"
+  },
+  {
+    "id": "cb-358",
+    "title": "A Dios le pido",
+    "artist": "Juanes",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "kMIaYXxLnUA"
+  },
+  {
+    "id": "cb-359",
+    "title": "Labios compartidos",
+    "artist": "Maná",
+    "year": 2006,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "BSRKbUnCX-w"
+  },
+  {
+    "id": "cb-360",
+    "title": "Oye mi amor",
+    "artist": "Maná",
+    "year": 1992,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "h0p8yTqj8i4"
+  },
+  {
+    "id": "cb-361",
+    "title": "La mordidita",
+    "artist": "Ricky Martin",
+    "year": 2015,
+    "tags": [
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "lBztnahrOFw"
+  },
+  {
+    "id": "cb-362",
+    "title": "Livin' la Vida Loca",
+    "artist": "Ricky Martin",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "p47fEXGabaY"
+  },
+  {
+    "id": "cb-363",
+    "title": "Torero",
+    "artist": "Chayanne",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "_FGg5ocABDM"
+  },
+  {
+    "id": "cb-364",
+    "title": "Salomé",
+    "artist": "Chayanne",
+    "year": 1998,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "Z2BMBrCKMcY"
+  },
+  {
+    "id": "cb-365",
+    "title": "Sueños inalcanzables",
+    "artist": "Camela",
+    "year": 1996,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "rgoncqoPy7Y"
+  },
+  {
+    "id": "cb-366",
+    "title": "Madre Tierra (Oye)",
+    "artist": "Chayanne",
+    "year": 2014,
+    "tags": [
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "VkuRIZ7QyDM"
+  },
+  {
+    "id": "cb-367",
+    "title": "Cuando zarpa el amor",
+    "artist": "Camela",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "m_TJFsoBb-I"
+  },
+  {
+    "id": "cb-368",
+    "title": "No estamos lokos",
+    "artist": "Ketama",
+    "year": 1995,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "3Yc9LYt69Ls"
+  },
+  {
+    "id": "cb-369",
+    "title": "Problema",
+    "artist": "Ketama",
+    "year": 1995,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "U4_Ar5VCiVs"
+  },
+  {
+    "id": "cb-370",
+    "title": "Lágrimas de amor",
+    "artist": "Camela",
+    "year": 1994,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "kYnsdmcaPDk"
+  },
+  {
+    "id": "cb-371",
+    "title": "Qué bonito",
+    "artist": "Rosario",
+    "year": 1996,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "F1lf6kJzQWM"
+  },
+  {
+    "id": "cb-372",
+    "title": "Mi gato",
+    "artist": "Rosario",
+    "year": 1992,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "WqgtuvPRf4Y"
+  },
+  {
+    "id": "cb-373",
+    "title": "Retorciendo palabras",
+    "artist": "Fangoria",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "h-Gkxd3OQX8"
+  },
+  {
+    "id": "cb-374",
+    "title": "Dramas y comedias",
+    "artist": "Fangoria",
+    "year": 2013,
+    "tags": [
+      "espanolitos",
+      "moderna"
+    ],
+    "youtubeId": "2mVZvFZSCy4"
+  },
+  {
+    "id": "cb-375",
+    "title": "Chiquilla",
+    "artist": "Seguridad Social",
+    "year": 1991,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "-d3mZmP_me4"
+  },
+  {
+    "id": "cb-376",
+    "title": "La Lola",
+    "artist": "Café Quijano",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "ccsUjRhpo_U"
+  },
+  {
+    "id": "cb-377",
+    "title": "Quiero tener tu presencia",
+    "artist": "Seguridad Social",
+    "year": 1993,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "7OalQIJtx_o"
+  },
+  {
+    "id": "cb-378",
+    "title": "Sin documentos",
+    "artist": "Los Rodríguez",
+    "year": 1993,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "BUKHMGiW_rY"
+  },
+  {
+    "id": "cb-379",
+    "title": "Flaca",
+    "artist": "Andrés Calamaro",
+    "year": 1997,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "UCF9oHXhDMU"
+  },
+  {
+    "id": "cb-380",
+    "title": "Mucho mejor",
+    "artist": "Los Rodríguez",
+    "year": 1995,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "AmZSxUboCzE"
+  },
+  {
+    "id": "cb-381",
+    "title": "19 días y 500 noches",
+    "artist": "Joaquín Sabina",
+    "year": 1999,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "qahBeZB1g54"
+  },
+  {
+    "id": "cb-382",
+    "title": "Mil horas",
+    "artist": "Andrés Calamaro",
+    "year": 1983,
+    "tags": [
+      "espanolitos",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "nMGMuQGsdzI"
+  },
+  {
+    "id": "cb-383",
+    "title": "Pan y mantequilla",
+    "artist": "Efecto Pasillo",
+    "year": 2012,
+    "tags": [
+      "espanolitos",
+      "melendi"
+    ],
+    "youtubeId": "a5Hp4K0PwRQ"
+  },
+  {
+    "id": "cb-384",
+    "title": "El secreto de las tortugas",
+    "artist": "Maldita Nerea",
+    "year": 2007,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "S725EmUhbmk"
+  },
+  {
+    "id": "cb-385",
+    "title": "Princesa",
+    "artist": "Joaquín Sabina",
+    "year": 1985,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "_AEK1fCJYUQ"
+  },
+  {
+    "id": "cb-386",
+    "title": "Y nos dieron las diez",
+    "artist": "Joaquín Sabina",
+    "year": 1992,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "J3OtzDWBwOo"
+  },
+  {
+    "id": "cb-387",
+    "title": "Cómo te atreves",
+    "artist": "Morat",
+    "year": 2015,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "moderna"
+    ],
+    "youtubeId": "_gm5piKnrS4"
+  },
+  {
+    "id": "cb-388",
+    "title": "Sirenas",
+    "artist": "Taburete",
+    "year": 2016,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "moderna"
+    ],
+    "youtubeId": "j8aQseeJMtA"
+  },
+  {
+    "id": "cb-389",
+    "title": "No se va",
+    "artist": "Morat",
+    "year": 2018,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "moderna"
+    ],
+    "youtubeId": "RICmS7t_lIw"
+  },
+  {
+    "id": "cb-390",
+    "title": "Tenía tanto que darte",
+    "artist": "Nena Daconte",
+    "year": 2008,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "rd8ZFtD5rM8"
+  },
+  {
+    "id": "cb-391",
+    "title": "Antes que ver el sol",
+    "artist": "Coti",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "QoipQYZn2W8"
+  },
+  {
+    "id": "cb-392",
+    "title": "Nada fue un error",
+    "artist": "Coti",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "melendi"
+    ],
+    "youtubeId": "udBLU0Y_G2s"
+  },
+  {
+    "id": "cb-393",
+    "title": "Besos en guerra",
+    "artist": "Morat & Juanes",
+    "year": 2017,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "moderna"
+    ],
+    "youtubeId": "1oeD2m2UQAI"
+  },
+  {
+    "id": "cb-394",
+    "title": "Boig per tu",
+    "artist": "Sau",
+    "year": 1990,
+    "tags": [
+      "rac105",
+      "rock",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "spotifyId": "3J5a5vH6L4q6W1x6k6J5d2",
+    "youtubeId": "XtbAhey3c88"
+  },
+  {
+    "id": "cb-395",
+    "title": "Física o Química",
+    "artist": "Despistaos",
+    "year": 2008,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "6ikznQPMSv0"
+  },
+  {
+    "id": "cb-396",
+    "title": "Cada dos minutos",
+    "artist": "Despistaos",
+    "year": 2007,
+    "tags": [
+      "espanolitos",
+      "melendi",
+      "pop_90_00"
+    ],
+    "youtubeId": "Pt8jeZ1VlaE"
+  },
+  {
+    "id": "cb-397",
+    "title": "Camins",
+    "artist": "Sopa de Cabra",
+    "year": 2001,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "spotifyId": "9l8h7vK8L4q6W1x6k6J5e3",
+    "youtubeId": "79foFSDoOxY"
+  },
+  {
+    "id": "cb-398",
+    "title": "Me colé en una fiesta",
+    "artist": "Mecano",
+    "year": 1982,
+    "tags": [
+      "espanolitos",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "FvVoBFxtHC8"
+  },
+  {
+    "id": "cb-399",
+    "title": "Aserejé",
+    "artist": "Las Ketchup",
+    "year": 2002,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "arZZw8NyPq8"
+  },
+  {
+    "id": "cb-400",
+    "title": "El tren de mitjanit",
+    "artist": "Sau",
+    "year": 1991,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "HQcd2dSyIjE"
+  },
+  {
+    "id": "cb-401",
+    "title": "Bomba",
+    "artist": "King África",
+    "year": 2000,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "kRslNQgxKR4"
+  },
+  {
+    "id": "cb-402",
+    "title": "Paquito el Chocolatero",
+    "artist": "King África",
+    "year": 2005,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "uDJ0F_TBUtg"
+  },
+  {
+    "id": "cb-403",
+    "title": "L'Empordà",
+    "artist": "Sopa de Cabra",
+    "year": 1989,
+    "tags": [
+      "rac105",
+      "rock",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "lQiBqJN50M4"
+  },
+  {
+    "id": "cb-404",
+    "title": "Macarena",
+    "artist": "Los del Río",
+    "year": 1993,
+    "tags": [
+      "espanolitos",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "zWaymcVmJ-A"
+  },
+  {
+    "id": "cb-405",
+    "title": "Bon dia",
+    "artist": "Els Pets",
+    "year": 1997,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "XgwnYXOfIkk"
+  },
+  {
+    "id": "cb-406",
+    "title": "El far del sud",
+    "artist": "Sopa de Cabra",
+    "year": 1998,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "0aWUe4U3dEw"
+  },
+  {
+    "id": "cb-407",
+    "title": "Llença't",
+    "artist": "Lax'n'Busto",
+    "year": 2000,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "C4efn50oaVM"
+  },
+  {
+    "id": "cb-408",
+    "title": "Trepitja fort",
+    "artist": "Lax'n'Busto",
+    "year": 1993,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "kg4RjXT6cTs"
+  },
+  {
+    "id": "cb-409",
+    "title": "Corren",
+    "artist": "Gossos",
+    "year": 2007,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "StPgukvLi44"
+  },
+  {
+    "id": "cb-410",
+    "title": "S'ha acabat",
+    "artist": "Els Pets",
+    "year": 1991,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "ttwvujCqeGo"
+  },
+  {
+    "id": "cb-411",
+    "title": "La flama",
+    "artist": "Obrint Pas",
+    "year": 2004,
+    "tags": [
+      "rac105",
+      "rock",
+      "pop_90_00"
+    ],
+    "youtubeId": "gr1CUFsj-vs"
+  },
+  {
+    "id": "cb-412",
+    "title": "Jenifer",
+    "artist": "Els Catarres",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "espanolitos"
+    ],
+    "spotifyId": "1m8h7vK8L4q6W1x6k6J5e4",
+    "youtubeId": "FhJR6OO1X8Y"
+  },
+  {
+    "id": "cb-413",
+    "title": "Mari Carmen",
+    "artist": "La Pegatina",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "espanolitos"
+    ],
+    "youtubeId": "NFSyl3pwa-A"
+  },
+  {
+    "id": "cb-414",
+    "title": "Lloverá y yo veré",
+    "artist": "La Pegatina",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "espanolitos"
+    ],
+    "youtubeId": "EoD4zkM24tU"
+  },
+  {
+    "id": "cb-415",
+    "title": "Benvolgut",
+    "artist": "Manel",
+    "year": 2011,
+    "tags": [
+      "rac105"
+    ],
+    "youtubeId": "irrPUyetKoA"
+  },
+  {
+    "id": "cb-416",
+    "title": "Una lluna a l'aigua",
+    "artist": "Txarango",
+    "year": 2017,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "BeH2eH9iPw4"
+  },
+  {
+    "id": "cb-417",
+    "title": "Músic de carrer",
+    "artist": "Txarango",
+    "year": 2014,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "gDaU6T6txVQ"
+  },
+  {
+    "id": "cb-418",
+    "title": "Al mar!",
+    "artist": "Manel",
+    "year": 2008,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "IKtzww4RFDc"
+  },
+  {
+    "id": "cb-419",
+    "title": "Jean-Luc",
+    "artist": "Els Amics de les Arts",
+    "year": 2009,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "7FfYsRuwEaE"
+  },
+  {
+    "id": "cb-420",
+    "title": "Volcans",
+    "artist": "Buhos",
+    "year": 2018,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "uKQlPO3wY0E"
+  },
+  {
+    "id": "cb-421",
+    "title": "Vull estar amb tu",
+    "artist": "Els Catarres",
+    "year": 2013,
+    "tags": [
+      "rac105"
+    ],
+    "youtubeId": "y0bx_PVZA8Y"
+  },
+  {
+    "id": "cb-422",
+    "title": "Coti x Coti",
+    "artist": "The Tyets",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105"
+    ],
+    "spotifyId": "5j7k8l9m0n1o2p3q4r5s6t",
+    "youtubeId": "Kx73OzRj7qE"
+  },
+  {
+    "id": "cb-423",
+    "title": "Barcelona s'il·lumina",
+    "artist": "Buhos",
+    "year": 2016,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "pQn4GfnQPrE"
+  },
+  {
+    "id": "cb-424",
+    "title": "Tu fas",
+    "artist": "Doctor Prats",
+    "year": 2018,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "5xv3jCmuqtU"
+  },
+  {
+    "id": "cb-425",
+    "title": "Caminem lluny",
+    "artist": "Doctor Prats",
+    "year": 2018,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "T0GdzgDq5Z4"
+  },
+  {
+    "id": "cb-426",
+    "title": "In The Night",
+    "artist": "Oques Grasses",
+    "year": 2019,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "mj1ycQOY77o"
+  },
+  {
+    "id": "cb-427",
+    "title": "Elefants",
+    "artist": "Oques Grasses",
+    "year": 2021,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "ksLd3Tm_uLs"
+  },
+  {
+    "id": "cb-428",
+    "title": "Olívia",
+    "artist": "The Tyets",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105"
+    ],
+    "youtubeId": "G3rql0y9Sv8"
+  },
+  {
+    "id": "cb-429",
+    "title": "Viva La Vida",
+    "artist": "Coldplay",
+    "year": 2008,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "rock",
+      "internacional"
+    ],
+    "spotifyId": "1mea3bSkSGXuIRvnydlB5b",
+    "youtubeId": "dvgZkm1xWPE"
+  },
+  {
+    "id": "cb-430",
+    "title": "La gent que estimo",
+    "artist": "Oques Grasses & Rita Payés",
+    "year": 2021,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "yGO3UPPuVKs"
+  },
+  {
+    "id": "cb-431",
+    "title": "Petar-ho",
+    "artist": "Oques Grasses",
+    "year": 2021,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "Nh-Socoh4zI"
+  },
+  {
+    "id": "cb-432",
+    "title": "La Marina sta morena",
+    "artist": "Figa Flawas",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105"
+    ],
+    "youtubeId": "WakP10DXiD0"
+  },
+  {
+    "id": "cb-433",
+    "title": "Mussegu",
+    "artist": "Figa Flawas",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105"
+    ],
+    "youtubeId": "9m4aZGHFBik"
+  },
+  {
+    "id": "cb-434",
+    "title": "Bicicletes",
+    "artist": "Blaumut",
+    "year": 2012,
+    "tags": [
+      "rac105"
+    ],
+    "youtubeId": "2Dv4bBSQ_7A"
+  },
+  {
+    "id": "cb-435",
+    "title": "Pa amb oli i sal",
+    "artist": "Blaumut",
+    "year": 2012,
+    "tags": [
+      "rac105"
+    ],
+    "youtubeId": "Hkc5piclElg"
+  },
+  {
+    "id": "cb-436",
+    "title": "Alegria",
+    "artist": "Antònia Font",
+    "year": 2002,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "9E5ah27Ipvw"
+  },
+  {
+    "id": "cb-437",
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "year": 2002,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "rock"
+    ],
+    "youtubeId": "d020hcWA_Wg"
+  },
+  {
+    "id": "cb-438",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "year": 2005,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "rock"
+    ],
+    "youtubeId": "k4V3Mo61fJM"
+  },
+  {
+    "id": "cb-439",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "rock"
+    ],
+    "youtubeId": "yKNxeF4KMsY"
+  },
+  {
+    "id": "cb-440",
+    "title": "Paradise",
+    "artist": "Coldplay",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "1G4isv_Fylg"
+  },
+  {
+    "id": "cb-441",
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "year": 2014,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "VPRjCeoBqrI"
+  },
+  {
+    "id": "cb-442",
+    "title": "Angels",
+    "artist": "Robbie Williams",
+    "year": 1997,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "luwAMFcc2f8"
+  },
+  {
+    "id": "cb-443",
+    "title": "Rock DJ",
+    "artist": "Robbie Williams",
+    "year": 2000,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "BnO3nijfYmU"
+  },
+  {
+    "id": "cb-444",
+    "title": "Feel",
+    "artist": "Robbie Williams",
+    "year": 2002,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "iy4mXZN1Zzk"
+  },
+  {
+    "id": "cb-445",
+    "title": "This Love",
+    "artist": "Maroon 5",
+    "year": 2004,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "XPpTgCho5ZA"
+  },
+  {
+    "id": "cb-446",
+    "title": "She Will Be Loved",
+    "artist": "Maroon 5",
+    "year": 2004,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "nIjVuRTm-dc"
+  },
+  {
+    "id": "cb-447",
+    "title": "Moves Like Jagger",
+    "artist": "Maroon 5 ft. Christina Aguilera",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "iEPTlhBmwRg"
+  },
+  {
+    "id": "cb-448",
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "year": 2015,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "09R8_2nJtjg"
+  },
+  {
+    "id": "cb-449",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "rYEDA3JcQqw"
+  },
+  {
+    "id": "cb-450",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "hLQl3WQQoQ0"
+  },
+  {
+    "id": "cb-451",
+    "title": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "YQHsXMglC9A"
+  },
+  {
+    "id": "cb-452",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "TJAfLE39ZZ8"
+  },
+  {
+    "id": "cb-453",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "tags": [
+      "rac105",
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "KUmZp8pR1uc"
+  },
+  {
+    "id": "cb-454",
+    "title": "Valerie",
+    "artist": "Mark Ronson ft. Amy Winehouse",
+    "year": 2007,
+    "tags": [
+      "rac105",
+      "pop_90_00"
+    ],
+    "youtubeId": "bixuI_GV5I0"
+  },
+  {
+    "id": "cb-455",
+    "title": "Umbrella",
+    "artist": "Rihanna ft. Jay-Z",
+    "year": 2007,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "Ddovf-f_KYo"
+  },
+  {
+    "id": "cb-456",
+    "title": "Diamonds",
+    "artist": "Rihanna",
+    "year": 2012,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "kOGBIbqXwYE"
+  },
+  {
+    "id": "cb-457",
+    "title": "We Found Love",
+    "artist": "Rihanna ft. Calvin Harris",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "tg00YEETFzg"
+  },
+  {
+    "id": "cb-458",
+    "title": "Crazy in Love",
+    "artist": "Beyoncé ft. Jay-Z",
+    "year": 2003,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "w0-Z8YaI-eY"
+  },
+  {
+    "id": "cb-459",
+    "title": "Single Ladies",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "CQpTT64uFcA"
+  },
+  {
+    "id": "cb-460",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "bESGLojNYSo"
+  },
+  {
+    "id": "cb-461",
+    "title": "Halo",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "bnVUHWCynig"
+  },
+  {
+    "id": "cb-462",
+    "title": "Shallow",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "bo_efYhYU2A"
+  },
+  {
+    "id": "cb-463",
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "1Je1IMUlBXcx1Fz0WE7oPT",
+    "youtubeId": "gJLIiF15wjQ"
+  },
+  {
+    "id": "cb-464",
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "year": 2009,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "NlK9u6a69Dg"
+  },
+  {
+    "id": "cb-465",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "QGJuMBdaqIw"
+  },
+  {
+    "id": "cb-466",
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "CevxZvSJLk8"
+  },
+  {
+    "id": "cb-467",
+    "title": "I Kissed a Girl",
+    "artist": "Katy Perry",
+    "year": 2008,
+    "tags": [
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "LbtpaR_1mAQ"
+  },
+  {
+    "id": "cb-468",
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "year": 1998,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "fEfvTTJNeAY"
+  },
+  {
+    "id": "cb-469",
+    "title": "24K Magic",
+    "artist": "Bruno Mars",
+    "year": 2016,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "UqyT8IEBkvY"
+  },
+  {
+    "id": "cb-470",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "E-UJTGXof6Q"
+  },
+  {
+    "id": "cb-471",
+    "title": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "year": 2012,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "e-fA-gBCkj0"
+  },
+  {
+    "id": "cb-472",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "year": 2003,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "LOZuxwVk7TU"
+  },
+  {
+    "id": "cb-473",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "year": 2000,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "OO0aTOIU_3w"
+  },
+  {
+    "id": "cb-474",
+    "title": "Backstreet's Back (Everybody)",
+    "artist": "Backstreet Boys",
+    "year": 1997,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "e-syzbglE6g"
+  },
+  {
+    "id": "cb-475",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "year": 1999,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "z6Wq59qrdB0"
+  },
+  {
+    "id": "cb-476",
+    "title": "Bye Bye Bye",
+    "artist": "NSYNC",
+    "year": 2000,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "Eo-KmOd3i7s"
+  },
+  {
+    "id": "cb-477",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "year": 1997,
+    "tags": [
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "VV1XWJN3nJo"
+  },
+  {
+    "id": "cb-478",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "year": 1992,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "T9Ybsvw_0p4"
+  },
+  {
+    "id": "cb-479",
+    "title": "My Heart Will Go On",
+    "artist": "Celine Dion",
+    "year": 1997,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "mNsm2P0l_7Y"
+  },
+  {
+    "id": "cb-480",
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "year": 1994,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "bXlk2q_kt3I"
+  },
+  {
+    "id": "cb-481",
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "year": 1998,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "68ugkg9RePc"
+  },
+  {
+    "id": "cb-482",
+    "title": "Believe",
+    "artist": "Cher",
+    "year": 1998,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "nZXRV4MezEw"
+  },
+  {
+    "id": "cb-483",
+    "title": "Freed from Desire",
+    "artist": "Gala",
+    "year": 1996,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "p3l7fgvrEKM"
+  },
+  {
+    "id": "cb-484",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "year": 2000,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "A2VpR8HahKc"
+  },
+  {
+    "id": "cb-485",
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "year": 1997,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "ZyhrYis509A"
+  },
+  {
+    "id": "cb-486",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "5y_KJAg8bHI"
+  },
+  {
+    "id": "cb-487",
+    "title": "Levels",
+    "artist": "Avicii",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "_ovdm2yX4MA"
+  },
+  {
+    "id": "cb-488",
+    "title": "Get Lucky",
+    "artist": "Daft Punk ft. Pharrell Williams",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "5NV6Rdv1a3I"
+  },
+  {
+    "id": "cb-489",
+    "title": "Titanium",
+    "artist": "David Guetta ft. Sia",
+    "year": 2011,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "JRfuAukYTKg"
+  },
+  {
+    "id": "cb-490",
+    "title": "Summer",
+    "artist": "Calvin Harris",
+    "year": 2014,
+    "tags": [
+      "rac105",
+      "moderna"
+    ],
+    "youtubeId": "ebXbLfLACGM"
+  },
+  {
+    "id": "cb-491",
+    "title": "Where Is the Love?",
+    "artist": "Black Eyed Peas",
+    "year": 2003,
+    "tags": [
+      "pop_90_00",
+      "rac105"
+    ],
+    "youtubeId": "WpYeekQkAdc"
+  },
+  {
+    "id": "cb-492",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "year": 2014,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "2vjPBrBU-TM"
+  },
+  {
+    "id": "cb-493",
+    "title": "I Gotta Feeling",
+    "artist": "Black Eyed Peas",
+    "year": 2009,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "uSD4vsh1zDA"
+  },
+  {
+    "id": "cb-494",
+    "title": "¡Suéltalo! (Let It Go)",
+    "artist": "Frozen (Gisela)",
+    "year": 2013,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "spotifyId": "0qcr5FMsEO85NAQjrlDRKo",
+    "youtubeId": "2Tl_PNc57dU"
+  },
+  {
+    "id": "cb-495",
+    "title": "Hey Ya!",
+    "artist": "Outkast",
+    "year": 2003,
+    "tags": [
+      "pop_90_00",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "PWgvGjAhvIw"
+  },
+  {
+    "id": "cb-496",
+    "title": "Hakuna Matata",
+    "artist": "El Rey León",
+    "year": 1994,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "spotifyId": "5k3U0OGYBccsnKjJU3ldvL",
+    "youtubeId": "nbY_aP-alkw"
+  },
+  {
+    "id": "cb-497",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "year": 2002,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "xFYQQPAOz7Y"
+  },
+  {
+    "id": "cb-498",
+    "title": "No se habla de Bruno",
+    "artist": "Encanto",
+    "year": 2021,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "spotifyId": "52xJxFP6TqMuO4Yt0eOkMz",
+    "youtubeId": "wTi8yLyHeb8"
+  },
+  {
+    "id": "cb-499",
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "peques",
+      "internacional"
+    ],
+    "youtubeId": "ZbZSe6N_BXs"
+  },
+  {
+    "id": "cb-500",
+    "title": "Recuérdame",
+    "artist": "Coco",
+    "year": 2017,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "spotifyId": "4c2W3VKsOFoIg2SFaO6DY5",
+    "youtubeId": "cfzmjgpx-VE"
+  },
+  {
+    "id": "cb-501",
+    "title": "Without Me",
+    "artist": "Eminem",
+    "year": 2002,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "YVkUvmDQ3HY"
+  },
+  {
+    "id": "cb-502",
+    "title": "Bajo el Mar",
+    "artist": "La Sirenita",
+    "year": 1989,
+    "tags": [
+      "peques",
+      "clasicos_70_80"
+    ],
+    "spotifyId": "08k0L5K4X4w8b9c0d1e2f3",
+    "youtubeId": "GC_mV1IpjWA"
+  },
+  {
+    "id": "cb-503",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
+    "year": 1995,
+    "tags": [
+      "pop_90_00",
+      "internacional"
+    ],
+    "youtubeId": "fPO76Jlnz6c"
+  },
+  {
+    "id": "cb-504",
+    "title": "Hay un amigo en mí",
+    "artist": "Toy Story",
+    "year": 1995,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "spotifyId": "2stkLJ0JNcXkIRDNF3ld6c",
+    "youtubeId": "DNZUKm0ApEM"
+  },
+  {
+    "id": "cb-505",
+    "title": "Baby Shark",
+    "artist": "Pinkfong",
+    "year": 2016,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "spotifyId": "5ygDXis42ncn6kYG14lEVG",
+    "youtubeId": "XqZsoesa55w"
+  },
+  {
+    "id": "cb-506",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "hT_nvWreIhg"
+  },
+  {
+    "id": "cb-507",
+    "title": "Mucho más allá",
+    "artist": "Frozen 2 (Gisela)",
+    "year": 2019,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "fth8i2nL23E"
+  },
+  {
+    "id": "cb-508",
+    "title": "Can't Stop the Feeling!",
+    "artist": "Justin Timberlake",
+    "year": 2016,
+    "tags": [
+      "rac105",
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "ru0K8uYEZWw"
+  },
+  {
+    "id": "cb-509",
+    "title": "Un poco loco",
+    "artist": "Coco",
+    "year": 2017,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "m9MraeUdxnk"
+  },
+  {
+    "id": "cb-510",
+    "title": "El ciclo de la vida",
+    "artist": "El Rey León",
+    "year": 1994,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "UxyjKdVasdA"
+  },
+  {
+    "id": "cb-511",
+    "title": "Dos Oruguitas",
+    "artist": "Encanto",
+    "year": 2021,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "ELsgRAGIgw0"
+  },
+  {
+    "id": "cb-512",
+    "title": "Parte de él",
+    "artist": "La Sirenita",
+    "year": 1989,
+    "tags": [
+      "peques",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "X7FKqy8B8qc"
+  },
+  {
+    "id": "cb-513",
+    "title": "Qué hay más allá (How Far I'll Go)",
+    "artist": "Vaiana (Moana)",
+    "year": 2016,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "Grofyj1_tUI"
+  },
+  {
+    "id": "cb-514",
+    "title": "De nada (You're Welcome)",
+    "artist": "Vaiana (Moana)",
+    "year": 2016,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "UqdLWAW_e_M"
+  },
+  {
+    "id": "cb-515",
+    "title": "Un mundo ideal",
+    "artist": "Aladdín",
+    "year": 1992,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "Q2oWh9tnsdM"
+  },
+  {
+    "id": "cb-516",
+    "title": "No hay un genio tan genial",
+    "artist": "Aladdín",
+    "year": 1992,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "MiDyRDOaFKc"
+  },
+  {
+    "id": "cb-517",
+    "title": "¡Qué festín!",
+    "artist": "La Bella y la Bestia",
+    "year": 1991,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "QpPxWS1zSk4"
+  },
+  {
+    "id": "cb-518",
+    "title": "La Bella y la Bestia",
+    "artist": "La Bella y la Bestia",
+    "year": 1991,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "MZUW5rBcMvw"
+  },
+  {
+    "id": "cb-519",
+    "title": "Voy a hacer todo un hombre de ti",
+    "artist": "Mulán",
+    "year": 1998,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "gJB3mOYl9Pg"
+  },
+  {
+    "id": "cb-520",
+    "title": "Colores en el viento",
+    "artist": "Pocahontas",
+    "year": 1995,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "Tf42lskNSqs"
+  },
+  {
+    "id": "cb-521",
+    "title": "De cero a héroe",
+    "artist": "Hércules",
+    "year": 1997,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "R9fhzN_NMkM"
+  },
+  {
+    "id": "cb-522",
+    "title": "Por fin ya veo la luz",
+    "artist": "Enredados",
+    "year": 2010,
+    "tags": [
+      "peques"
+    ],
+    "youtubeId": "PASK2wiro70"
+  },
+  {
+    "id": "cb-523",
+    "title": "En mi corazón vivirás",
+    "artist": "Tarzán (Phil Collins)",
+    "year": 1999,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "zGGUekR0p6E"
+  },
+  {
+    "id": "cb-524",
+    "title": "Busca lo más vital",
+    "artist": "El Libro de la Selva",
+    "year": 1967,
+    "tags": [
+      "peques",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "C0N43aqZezA"
+  },
+  {
+    "id": "cb-525",
+    "title": "Supercalifragilisticoespialidoso",
+    "artist": "Mary Poppins",
+    "year": 1964,
+    "tags": [
+      "peques",
+      "clasicos_70_80"
+    ],
+    "youtubeId": "2Yq9Ebipbb8"
+  },
+  {
+    "id": "cb-526",
+    "title": "All Star",
+    "artist": "Smash Mouth (Shrek)",
+    "year": 1999,
+    "tags": [
+      "peques",
+      "pop_90_00",
+      "rock"
+    ],
+    "youtubeId": "L_jWHffIx5E"
+  },
+  {
+    "id": "cb-527",
+    "title": "I'm a Believer",
+    "artist": "Smash Mouth (Shrek)",
+    "year": 2001,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "0mYBSayCsH0"
+  },
+  {
+    "id": "cb-528",
+    "title": "Try Everything",
+    "artist": "Shakira (Zootrópolis)",
+    "year": 2016,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "c6rP-YP4c5I"
+  },
+  {
+    "id": "cb-529",
+    "title": "Despacito",
+    "artist": "Luis Fonsi ft. Daddy Yankee",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "internacional"
+    ],
+    "spotifyId": "6habFhsOp2NvshLv26DqMb",
+    "youtubeId": "kJQP7kiw5Fk"
+  },
+  {
+    "id": "cb-530",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "0VjIjW4GlUZAMYd2vXMi3b",
+    "youtubeId": "4NRXx6U8ABQ"
+  },
+  {
+    "id": "cb-531",
+    "title": "Soy una taza",
+    "artist": "Cantajuego",
+    "year": 2008,
+    "tags": [
+      "peques"
+    ],
+    "youtubeId": "fTzTFQbdYEQ"
+  },
+  {
+    "id": "cb-532",
+    "title": "Peaches",
+    "artist": "Jack Black (Super Mario Bros)",
+    "year": 2023,
+    "tags": [
+      "peques",
+      "moderna"
+    ],
+    "youtubeId": "aW7bzd8uwyQ"
+  },
+  {
+    "id": "cb-533",
+    "title": "Malamente",
+    "artist": "Rosalía",
+    "year": 2018,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "spotifyId": "5zOAudKdsqgoIc65qV8k0R",
+    "youtubeId": "Rht7rBHuXW8"
+  },
+  {
+    "id": "cb-534",
+    "title": "Despechá",
+    "artist": "Rosalía",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "spotifyId": "53tfEupEzQRtVFOeZvk7xq",
+    "youtubeId": "5g2hT4GmAGU"
+  },
+  {
+    "id": "cb-535",
+    "title": "Doraemon Opening Español",
+    "artist": "Doraemon",
+    "year": 1994,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "L64EssGSzBU"
+  },
+  {
+    "id": "cb-536",
+    "title": "El baile del gorila",
+    "artist": "Melody",
+    "year": 2001,
+    "tags": [
+      "peques",
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "90avMgG5NAM"
+  },
+  {
+    "id": "cb-537",
+    "title": "Luz, fuego, destrucción (Dragon Ball Z)",
+    "artist": "Dragon Ball Z",
+    "year": 1991,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "3HT60PKvrfM"
+  },
+  {
+    "id": "cb-538",
+    "title": "Bob Esponja Opening",
+    "artist": "Bob Esponja",
+    "year": 1999,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "s2V5dc7xKmY"
+  },
+  {
+    "id": "cb-539",
+    "title": "Quédate (BZRP Music Sessions #52)",
+    "artist": "Bizarrap & Quevedo",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "spotifyId": "2tTmW7RDtMQtBk7m2rYeSw",
+    "youtubeId": "A_g3lMcWVy0"
+  },
+  {
+    "id": "cb-540",
+    "title": "Pokémon Opening Español",
+    "artist": "Pokémon",
+    "year": 1999,
+    "tags": [
+      "peques",
+      "pop_90_00"
+    ],
+    "youtubeId": "Rsv2VkoIpk0"
+  },
+  {
+    "id": "cb-541",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "u6lihZAcy4s"
+  },
+  {
+    "id": "cb-542",
+    "title": "Starboy",
+    "artist": "The Weeknd ft. Daft Punk",
+    "year": 2016,
+    "tags": [
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "Rif-RTvmmss"
+  },
+  {
+    "id": "cb-543",
+    "title": "Con Altura",
+    "artist": "Rosalía & J Balvin",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "p7bfOZek9t4"
+  },
+  {
+    "id": "cb-544",
+    "title": "Saoko",
+    "artist": "Rosalía",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "6o7bCAZSxsg"
+  },
+  {
+    "id": "cb-545",
+    "title": "Tú me dejaste de querer",
+    "artist": "C. Tangana",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "ltmO9XQVdSg"
+  },
+  {
+    "id": "cb-546",
+    "title": "BZRP Music Sessions #53",
+    "artist": "Bizarrap & Shakira",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "CocEMWdc7Ck"
+  },
+  {
+    "id": "cb-547",
+    "title": "Columbia",
+    "artist": "Quevedo",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "QlZNGcVfeF0"
+  },
+  {
+    "id": "cb-548",
+    "title": "Demasiadas mujeres",
+    "artist": "C. Tangana",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "ZlFri4ez_lE"
+  },
+  {
+    "id": "cb-549",
+    "title": "Vas a quedarte",
+    "artist": "Aitana",
+    "year": 2018,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "DUyQqjnsWoI"
+  },
+  {
+    "id": "cb-550",
+    "title": "Mon Amour (Remix)",
+    "artist": "Zzoilo & Aitana",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "o2tdLOK7-PE"
+  },
+  {
+    "id": "cb-551",
+    "title": "Las Babys",
+    "artist": "Aitana",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "02d2P0KZWDk"
+  },
+  {
+    "id": "cb-552",
+    "title": "Formentera",
+    "artist": "Aitana & Nicki Nicole",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "9YqlmvpWLUg"
+  },
+  {
+    "id": "cb-553",
+    "title": "Ya no quiero ná",
+    "artist": "Lola Índigo",
+    "year": 2018,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "-dvftyeRYzM"
+  },
+  {
+    "id": "cb-554",
+    "title": "Ay Mamá",
+    "artist": "Rigoberta Bandini",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "-z9qeALR7j0"
+  },
+  {
+    "id": "cb-555",
+    "title": "El tonto",
+    "artist": "Lola Índigo & Quevedo",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "4G8bm3zz1ck"
+  },
+  {
+    "id": "cb-556",
+    "title": "Perra",
+    "artist": "Rigoberta Bandini",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "IuUagFR-g1Q"
+  },
+  {
+    "id": "cb-557",
+    "title": "TQG",
+    "artist": "KAROL G & Shakira",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "spotifyId": "0DWdj2oZMBFSzRsi2Cvfzf",
+    "youtubeId": "jZGpkLElSu8"
+  },
+  {
+    "id": "cb-558",
+    "title": "La niña de la escuela",
+    "artist": "Lola Índigo, Tini & Belinda",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "0jNg2lG2dQg"
+  },
+  {
+    "id": "cb-559",
+    "title": "Nochentera",
+    "artist": "Vicco",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "1j_dSNUGU-U"
+  },
+  {
+    "id": "cb-560",
+    "title": "SloMo",
+    "artist": "Chanel",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "Dwyefl6itpI"
+  },
+  {
+    "id": "cb-561",
+    "title": "Tití Me Preguntó",
+    "artist": "Bad Bunny",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "qBUKfQRbzuk"
+  },
+  {
+    "id": "cb-562",
+    "title": "Moscow Mule",
+    "artist": "Bad Bunny",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "p38WgakuYDo"
+  },
+  {
+    "id": "cb-563",
+    "title": "Ojitos Lindos",
+    "artist": "Bad Bunny & Bomba Estéreo",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "wAjHQXrIj9o"
+  },
+  {
+    "id": "cb-564",
+    "title": "Dakiti",
+    "artist": "Bad Bunny & Jhay Cortez",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "TmKh7lAwnBI"
+  },
+  {
+    "id": "cb-565",
+    "title": "Si Antes Te Hubiera Conocido",
+    "artist": "KAROL G",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "QCZZwZQ4qNs"
+  },
+  {
+    "id": "cb-566",
+    "title": "Provenza",
+    "artist": "KAROL G",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "ca48oMV59LU"
+  },
+  {
+    "id": "cb-567",
+    "title": "Todo de Ti",
+    "artist": "Rauw Alejandro",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "CFPLIaMpGrY"
+  },
+  {
+    "id": "cb-568",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "4Dvkj6JhhA12EX05fT7y2e",
+    "youtubeId": "H5v3kku4y6Q"
+  },
+  {
+    "id": "cb-569",
+    "title": "Bichota",
+    "artist": "KAROL G",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "QaXhVryxVBk"
+  },
+  {
+    "id": "cb-570",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "0yLdNVWF3Srea0uzk55zFn",
+    "youtubeId": "G7KNmW9a75Y"
+  },
+  {
+    "id": "cb-571",
+    "title": "Tacones Rojos",
+    "artist": "Sebastián Yatra",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "Qz9gmiLBVFA"
+  },
+  {
+    "id": "cb-572",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "7qiZfU4dY1lWllzX7mPBI3",
+    "youtubeId": "JGwWNGJdvx8"
+  },
+  {
+    "id": "cb-573",
+    "title": "Danza Kuduro",
+    "artist": "Don Omar ft. Lucenzo",
+    "year": 2010,
+    "tags": [
+      "espanolitos",
+      "internacional"
+    ],
+    "youtubeId": "JmatCSqYu38"
+  },
+  {
+    "id": "cb-574",
+    "title": "La Bachata",
+    "artist": "Manuel Turizo",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "espanolitos",
+      "rac105"
+    ],
+    "youtubeId": "D6Ju9CyOB-I"
+  },
+  {
+    "id": "cb-575",
+    "title": "El Merengue",
+    "artist": "Marshmello & Manuel Turizo",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "25vNYV0qdgA"
+  },
+  {
+    "id": "cb-576",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "year": 2014,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "32OlwWuMpZ6b0aN2RZOeMS",
+    "youtubeId": "OPf0YbXqDm0"
+  },
+  {
+    "id": "cb-577",
+    "title": "Gasolina",
+    "artist": "Daddy Yankee",
+    "year": 2004,
+    "tags": [
+      "espanolitos",
+      "pop_90_00"
+    ],
+    "youtubeId": "CCF1_jI8Prk"
+  },
+  {
+    "id": "cb-578",
+    "title": "Pepas",
+    "artist": "Farruko",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "espanolitos"
+    ],
+    "youtubeId": "kcYS_cUwr-8"
+  },
+  {
+    "id": "cb-579",
+    "title": "Wrecking Ball",
+    "artist": "Miley Cyrus",
+    "year": 2013,
+    "tags": [
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "My2FRPA3Gf8"
+  },
+  {
+    "id": "cb-580",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "7-x3uD5z1bQ"
+  },
+  {
+    "id": "cb-581",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "2Vv-BfVoq4g"
+  },
+  {
+    "id": "cb-582",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "TUVcZfQe-Kw"
+  },
+  {
+    "id": "cb-583",
+    "title": "Physical",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "9HDEHj2yzew"
+  },
+  {
+    "id": "cb-584",
+    "title": "Bad Habits",
+    "artist": "Ed Sheeran",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "orJSJGHjBLI"
+  },
+  {
+    "id": "cb-585",
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "xjiYBGs0TUA"
+  },
+  {
+    "id": "cb-586",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "tags": [
+      "rac105",
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "lp-EO5I60KA"
+  },
+  {
+    "id": "cb-587",
+    "title": "Houdini",
+    "artist": "Dua Lipa",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "suAR1PYFNYA"
+  },
+  {
+    "id": "cb-588",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "ic8j13piAhQ"
+  },
+  {
+    "id": "cb-589",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "2qSkIjg1o9hYTmuZXdyLWt",
+    "youtubeId": "eVli-tstM5E"
+  },
+  {
+    "id": "cb-590",
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "spotifyId": "2plbrEY59IikOBgBGLjaoe",
+    "youtubeId": "kPa7bsKwL-c"
+  },
+  {
+    "id": "cb-591",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "XqN2qFvY64U"
+  },
+  {
+    "id": "cb-592",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "tags": [
+      "moderna",
+      "rac105",
+      "peques",
+      "internacional"
+    ],
+    "youtubeId": "nfWlot6h_JM"
+  },
+  {
+    "id": "cb-593",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "2mIBS3fHp6A"
+  },
+  {
+    "id": "cb-594",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "internacional"
+    ],
+    "youtubeId": "ZmDBbnmKpqQ"
+  },
+  {
+    "id": "cb-595",
+    "title": "Birds of a Feather",
+    "artist": "Billie Eilish",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "V9PVRfjEBTI"
+  },
+  {
+    "id": "cb-596",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "DyDfgMOUjCI"
+  },
+  {
+    "id": "cb-597",
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "tmIO0eSAXrw"
+  },
+  {
+    "id": "cb-598",
+    "title": "Beautiful Things",
+    "artist": "Benson Boone",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "Oa_RSwwpPaA"
+  },
+  {
+    "id": "cb-599",
+    "title": "Lose Control",
+    "artist": "Teddy Swims",
+    "year": 2023,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "9gWIIIr2Asw"
+  },
+  {
+    "id": "cb-600",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "year": 2012,
+    "tags": [
+      "rock",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "w3viBe2Q0P8"
+  },
+  {
+    "id": "cb-601",
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "fKopy74weus"
+  },
+  {
+    "id": "cb-602",
+    "title": "APT.",
+    "artist": "ROSÉ & Bruno Mars",
+    "year": 2024,
+    "tags": [
+      "moderna",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "ekr2nIex040"
+  },
+  {
+    "id": "cb-603",
+    "title": "Beggin'",
+    "artist": "Måneskin",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "rock",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "Xg72z08aTXY"
+  },
+  {
+    "id": "cb-604",
+    "title": "ZITTI E BUONI",
+    "artist": "Måneskin",
+    "year": 2021,
+    "tags": [
+      "moderna",
+      "rock",
+      "internacional"
+    ],
+    "youtubeId": "QN1odfjtMoo"
+  },
+  {
+    "id": "cb-605",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "tags": [
+      "moderna",
+      "rock",
+      "rac105",
+      "internacional"
+    ],
+    "youtubeId": "7wtfhZwyrcc"
+  }
+]

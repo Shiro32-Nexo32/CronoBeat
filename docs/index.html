@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CronoBeat — Juego musical en familia desde 1 solo móvil (0 €)</title>
+    <meta
+      name="description"
+      content="CronoBeat es una app Android para sesiones familiares de música desde un solo móvil: 605 canciones verificadas, algoritmo 70/30 por edades y gustos, equipos rotativos, sensor boca abajo, apuestas con fichas y tutorial con voz."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/cronobeat-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=1" />
+    <style>
+      :root, html[data-theme="dark"] {
+        --accent: #ff2e93;
+        --accent-soft: rgba(255, 46, 147, 0.14);
+      }
+      html[data-theme="light"] {
+        --accent: #c21867;
+        --accent-soft: #fce7f1;
+      }
+      .shots-grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+      }
+      .shots-grid-3 .shot-card img {
+        max-height: 460px;
+        object-fit: contain;
+        background: #060612;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top">
+          <img src="assets/cronobeat-icon.svg" alt="Icono de CronoBeat" width="30" height="30" />
+          <span>CronoBeat</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#capturas">Capturas</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#actualizaciones">Actualizaciones</a>
+          <a href="#instalar">Instalar APK</a>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema">
+            Modo claro
+          </button>
+          <a class="nav-kofi" href="https://ko-fi.com/shiro32" target="_blank" rel="noopener">
+            Ko-fi
+          </a>
+          <a class="nav-cta" href="https://github.com/Shiro32-Nexo32/CronoBeat" target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero-wrap">
+        <div class="container hero-grid">
+          <div class="hero">
+            <p class="kicker">ANDROID APK · 1 SOLO MÓVIL · 605 TEMAZOS · 0 €</p>
+            <h1>El juego musical definitivo para familia y amigos, adaptado a cada edad.</h1>
+            <p class="hero-lead">
+              <strong>CronoBeat</strong> convierte el móvil del host en un tablero musical neón:
+              algoritmo <strong>70/30</strong> según edades y gustos (desde Peques y Moderna hasta
+              Rock, Españolitos, Melendi, Hippies y RAC105), rotación automática en equipos,
+              sensor <strong>móvil boca abajo</strong> sin spoilers, apuestas con fichas y
+              <strong>tutorial guiado con voz</strong>.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary js-apk-download"
+                href="https://github.com/Shiro32-Nexo32/CronoBeat/releases/latest/download/CronoBeat.apk"
+              >
+                Descargar APK
+              </a>
+              <a class="btn btn-outline" href="#como-funciona">Cómo se juega</a>
+              <a class="btn btn-kofi" href="https://ko-fi.com/shiro32" target="_blank" rel="noopener">
+                Apoyar en Ko-fi
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span>Sin servidores ni suscripciones</span>
+              <span>YouTube oculto por estribillo (~58s)</span>
+              <span>Música Jazz en menús + Tutorial TTS</span>
+            </div>
+          </div>
+
+          <aside class="hero-summary-card" aria-label="Ficha técnica">
+            <h2>Resumen técnico real</h2>
+            <div class="spec-list">
+              <div class="spec-row">
+                <span class="spec-key">Plataforma</span>
+                <span class="spec-val">Android APK (React + Capacitor)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Catálogo base</span>
+                <span class="spec-val">605 canciones verificadas + importador CSV/JSON</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Algoritmo</span>
+                <span class="spec-val">70/30 por perfil + cooldown de equipos</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Audio legal</span>
+                <span class="spec-val">YouTube oculto (estribillo Gauss) o Spotify</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Anti-spoiler</span>
+                <span class="spec-val">Sensor acelerómetro «boca abajo» + Pausar/Reanudar</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Tutorial</span>
+                <span class="spec-val">Manos libres con voz TTS en español</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- CAPTURAS -->
+      <section class="section" id="capturas" style="padding-bottom: 16px">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">INTERFAZ NEÓN MUSICAL</p>
+            <h2>Diseñada para pasarse el móvil en la mesa sin spoilers.</h2>
+            <p>
+              Estética neón oscura con vinilos animados, pantalla oculta al escuchar y apuestas
+              claras turno a turno con fichas personalizadas.
+            </p>
+          </div>
+
+          <div class="shots-grid-3">
+            <figure class="shot-card">
+              <img src="assets/shot-home.jpg" alt="Menú principal de CronoBeat" loading="lazy" />
+              <figcaption class="shot-caption">
+                <strong>Menú Principal + Jazz suave</strong>
+                Acceso directo a Nueva Partida, Perfiles guardados, Catálogo de 605 canciones y
+                Tutorial con voz.
+              </figcaption>
+            </figure>
+
+            <figure class="shot-card">
+              <img src="assets/shot-listening.jpg" alt="Pantalla de escucha oculta de CronoBeat" loading="lazy" />
+              <figcaption class="shot-caption">
+                <strong>Escucha Oculta (Cero spoilers)</strong>
+                Voltea el móvil boca abajo para lanzar la canción por la zona del estribillo.
+                Pausa para comentar sin gastar escuchas.
+              </figcaption>
+            </figure>
+
+            <figure class="shot-card">
+              <img src="assets/shot-betting.png" alt="Línea temporal y apuestas en CronoBeat" loading="lazy" />
+              <figcaption class="shot-caption">
+                <strong>Línea Temporal y Apuestas</strong>
+                Coloca el año si aciertas título/artista y deja que cada equipo decida si apuesta
+                una ficha por otro hueco libre.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMO FUNCIONA -->
+      <section class="section" id="como-funciona">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">DINÁMICA DE PARTIDA</p>
+            <h2>Todo automatizado para que incluso el host juegue.</h2>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <div class="step-num">01</div>
+              <h3>Perfiles y equipos 70/30</h3>
+              <p>
+                Guarda los gustos de cada familiar (Peques, Rock, Españolitos, Melendi, Hippies,
+                RAC105, Moderna...). En equipos, el algoritmo rota estilos para que todos piensen.
+              </p>
+            </div>
+            <div class="card">
+              <div class="step-num">02</div>
+              <h3>Escucha oculta y adivinanza</h3>
+              <p>
+                Gira el móvil boca abajo para escuchar el estribillo. Di en voz alta título o
+                artista: solo si aciertas pasas a colocarla en la línea temporal (y si aciertas ambos,
+                +1 ficha).
+              </p>
+            </div>
+            <div class="card">
+              <div class="step-num">03</div>
+              <h3>Apuestas grupo a grupo</h3>
+              <p>
+                Cada grupo rival responde SÍ o NO para apostar 1 ficha en otro hueco libre. Si el
+                jugador activo falla el año y un rival acierta, ¡le roba la carta!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RELEASES EN VIVO -->
+      <section class="section" id="actualizaciones">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">HISTORIAL DE VERSIONES</p>
+            <h2>Últimas descargas desde GitHub Releases.</h2>
+          </div>
+          <div id="releases-list" class="releases-list">
+            <div class="card release-loading">Cargando versiones desde GitHub...</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTALAR APK -->
+      <section class="section" id="instalar">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">INSTALACIÓN EN ANDROID (0 €)</p>
+            <h2>Listo en 1 minuto en el móvil del host.</h2>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <div class="step-num">01</div>
+              <h3>Descarga CronoBeat.apk</h3>
+              <p>
+                Pulsa en <strong>Descargar APK</strong> arriba o en la última release y abre el
+                archivo en tu Android (acepta «Instalar apps desconocidas»).
+              </p>
+            </div>
+            <div class="card">
+              <div class="step-num">02</div>
+              <h3>No hace falta cuenta</h3>
+              <p>
+                Viene configurado por defecto con <strong>YouTube oculto</strong> y 605 canciones
+                listas. Si tienes Spotify Premium, puedes vincularlo gratis en Ajustes.
+              </p>
+            </div>
+            <div class="card">
+              <div class="step-num">03</div>
+              <h3>Pon el Tutorial con voz</h3>
+              <p>
+                Si alguien en la mesa no conoce las normas, pulsa <strong>Tutorial (Voz)</strong> y
+                la app explicará todas las pantallas automáticamente sin tocar nada.
+              </p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>100 % local y gratis (0 €):</strong> CronoBeat no tiene servidores de pago ni
+            recopila datos. Si os saca unas risas en las cenas familiares, puedes invitarme a una
+            Monster en
+            <a href="https://ko-fi.com/shiro32" target="_blank" rel="noopener" style="color: inherit; font-weight: 700">ko-fi.com/shiro32</a>
+            y ver el resto de mis proyectos en
+            <a href="https://shiro32-nexo32.github.io/Webs./" style="color: inherit; font-weight: 700">Shiro.dev</a>.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>CronoBeat — Proyecto de Shiro32-Nexo32</span>
+        <span>
+          <a href="https://ko-fi.com/shiro32" target="_blank" rel="noopener">Invítame a una Monster ☕</a>
+          · <a href="https://shiro32-nexo32.github.io/Webs./">Portfolio Shiro.dev</a>
+          · <a href="https://github.com/Shiro32-Nexo32/CronoBeat" target="_blank" rel="noopener">GitHub</a>
+        </span>
+      </div>
+    </footer>
+
+    <!-- KO-FI MONSTER DOWNLOAD MODAL -->
+    <div class="dl-modal-backdrop" id="dl-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
+      <div class="dl-modal">
+        <button class="dl-modal-close" id="dl-modal-close" type="button" aria-label="Cerrar y descargar">✕</button>
+        <img class="dl-modal-icon" src="assets/cronobeat-icon.svg" alt="CronoBeat" width="58" height="58" />
+        <h3 id="dl-modal-title">¿Me regalarías una Monster a cambio de este software? 🥤</h3>
+        <p>
+          CronoBeat es 100 % gratuito, sin anuncios propios y sin servidores. Si te monta las
+          sesiones musicales en familia, puedes invitarme a una Monster antes de descargar el APK.
+        </p>
+        <button class="btn dl-modal-kofi-btn" id="dl-modal-kofi" type="button">
+          ⚡ Regalar una Monster en Ko-fi
+        </button>
+      </div>
+    </div>
+
+    <script src="app.js?v=1"></script>
+  </body>
+</html>
