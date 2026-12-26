@@ -7,7 +7,7 @@ import {
 import { loadSpotifyAuth, saveSpotifyAuth } from '../storage/localStore';
 import {
   checkForAppUpdate,
-  triggerAppUpdateDownload,
+  installAppUpdate,
   UpdateInfo,
 } from '../services/updater';
 import { APP_VERSION } from '../version';
@@ -30,6 +30,27 @@ export function SettingsPage({
   const [checkingUpdate, setCheckingUpdate] = useState(false);
   const [updateMsg, setUpdateMsg] = useState<string | null>(null);
   const [foundUpdate, setFoundUpdate] = useState<UpdateInfo | null>(null);
+  const [installProgress, setInstallProgress] = useState<number | null>(null);
+
+  const handleInstallNow = async (url: string) => {
+    setInstallProgress(0);
+    setUpdateMsg('Descargando actualización...');
+    try {
+      await installAppUpdate(url, (pct) => {
+        setInstallProgress(pct);
+        setUpdateMsg(
+          pct >= 100
+            ? 'Abriendo instalador de Android para actualizar encima...'
+            : `Descargando actualización: ${pct}%`
+        );
+      });
+    } catch (err) {
+      setInstallProgress(null);
+      setUpdateMsg(
+        err instanceof Error ? err.message : 'Error al instalar la actualización.'
+      );
+    }
+  };
 
   const handleCheckUpdate = async () => {
     setCheckingUpdate(true);
@@ -160,9 +181,13 @@ export function SettingsPage({
           {foundUpdate?.hasUpdate && (
             <button
               className="btn-primary btn-sm"
-              onClick={() => triggerAppUpdateDownload(foundUpdate.downloadUrl)}
+              disabled={installProgress !== null && installProgress < 100}
+              onClick={() => void handleInstallNow(foundUpdate.downloadUrl)}
             >
-              <Download size={14} /> Actualizar a v{foundUpdate.latestVersion}
+              <Download size={14} />{' '}
+              {installProgress !== null && installProgress < 100
+                ? `${installProgress}%`
+                : `Actualizar a v${foundUpdate.latestVersion}`}
             </button>
           )}
         </div>

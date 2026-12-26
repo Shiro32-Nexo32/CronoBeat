@@ -28,7 +28,7 @@ import {
 } from './audio/jazzAmbient';
 import {
   checkForAppUpdate,
-  triggerAppUpdateDownload,
+  installAppUpdate,
   UpdateInfo,
 } from './services/updater';
 import { TutorialOverlay } from './components/TutorialOverlay';
@@ -50,6 +50,21 @@ export default function App() {
   const [jazzMuted, setJazzMutedState] = useState(() => getJazzMuted());
   const [updateInfo, setUpdateInfo] = useState<UpdateInfo | null>(null);
   const [updateDismissed, setUpdateDismissed] = useState(false);
+  const [updateProgress, setUpdateProgress] = useState<number | null>(null);
+  const [updateError, setUpdateError] = useState<string | null>(null);
+
+  const handleInstallUpdate = async (url: string) => {
+    setUpdateError(null);
+    setUpdateProgress(0);
+    try {
+      await installAppUpdate(url, (pct) => setUpdateProgress(pct));
+    } catch (err) {
+      setUpdateError(
+        err instanceof Error ? err.message : 'No se pudo descargar la actualización.'
+      );
+      setUpdateProgress(null);
+    }
+  };
 
   useEffect(() => {
     checkForAppUpdate().then((info) => {
@@ -171,14 +186,24 @@ export default function App() {
           <div className="col" style={{ gap: 2, flex: 1 }}>
             <strong>🚀 Nueva actualización v{updateInfo.latestVersion}</strong>
             <span className="muted" style={{ fontSize: '0.78rem' }}>
-              ¿Actualizar ahora? (mantiene tus perfiles)
+              {updateError
+                ? updateError
+                : updateProgress !== null
+                  ? updateProgress >= 100
+                    ? 'Abriendo instalador para actualizar encima...'
+                    : `Descargando actualización: ${updateProgress}%`
+                  : 'Se instala encima sin perder tus perfiles'}
             </span>
           </div>
           <button
             className="btn-primary btn-sm"
-            onClick={() => triggerAppUpdateDownload(updateInfo.downloadUrl)}
+            disabled={updateProgress !== null && updateProgress < 100}
+            onClick={() => void handleInstallUpdate(updateInfo.downloadUrl)}
           >
-            <Download size={14} /> Actualizar
+            <Download size={14} />{' '}
+            {updateProgress !== null && updateProgress < 100
+              ? `${updateProgress}%`
+              : 'Actualizar'}
           </button>
           <button
             className="btn-sm"

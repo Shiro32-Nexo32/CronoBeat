@@ -1,4 +1,16 @@
+import { Capacitor, registerPlugin, PluginListenerHandle } from '@capacitor/core';
 import { APP_VERSION, GITHUB_REPO } from '../version';
+
+interface InAppUpdaterNative {
+  getInstalledVersion(): Promise<{ versionName: string }>;
+  installApk(options: { url: string }): Promise<{ started: boolean }>;
+  addListener(
+    eventName: 'progress',
+    listenerFunc: (data: { percent: number }) => void
+  ): Promise<PluginListenerHandle>;
+}
+
+const InAppUpdater = registerPlugin<InAppUpdaterNative>('InAppUpdater');
 
 export interface UpdateInfo {
   currentVersion: string;
@@ -23,8 +35,21 @@ export function isVersionNewer(latest: string, current: string): boolean {
   return lPat > cPat;
 }
 
+async function getCurrentVersion(): Promise<string> {
+  if (Capacitor.isNativePlatform()) {
+    try {
+      const info = await InAppUpdater.getInstalledVersion();
+      if (info?.versionName) return info.versionName;
+    } catch {
+      // fallback a la constante JS
+    }
+  }
+  return APP_VERSION;
+}
+
 export async function checkForAppUpdate(): Promise<UpdateInfo | null> {
   try {
+    const installedVersion = await getCurrentVersion();
     const res = await fetch(
       `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`,
       {
@@ -46,9 +71,9 @@ export async function checkForAppUpdate(): Promise<UpdateInfo | null> {
 
     const latestClean = tag.replace(/^v/i, '');
     return {
-      currentVersion: APP_VERSION,
+      currentVersion: installedVersion,
       latestVersion: latestClean,
-      hasUpdate: isVersionNewer(latestClean, APP_VERSION),
+      hasUpdate: isVersionNewer(latestClean, installedVersion),
       downloadUrl:
         apkAsset?.browser_download_url ??
         `https://github.com/${GITHUB_REPO}/releases/latest/download/CronoBeat.apk`,
@@ -61,7 +86,31 @@ export async function checkForAppUpdate(): Promise<UpdateInfo | null> {
   }
 }
 
-export function triggerAppUpdateDownload(downloadUrl: string): void {
+/**
+ * En Android nativo (APK): descarga en streaming dentro de la app y abre el instalador
+ * de actualización de Android encima de la app actual (igual que SmartDrive).
+ * En navegador web: descarga el archivo normalmente.
+ */
+export async function installAppUpdate(
+  downloadUrl: string,
+  onProgress?: (percent: number) => void
+): Promise<void> {
+  if (Capacitor.isNativePlatform()) {
+    let listener: PluginListenerHandle | null = null;
+    try {
+      if (onProgress) {
+        listener = await InAppUpdater.addListener('progress', ({ percent }) => {
+          onProgress(percent);
+        });
+      }
+      await InAppUpdater.installApk({ url: downloadUrl });
+    } finally {
+      await listener?.remove();
+    }
+    return;
+  }
+
+  // Fallback para navegador web
   const a = document.createElement('a');
   a.href = downloadUrl;
   a.target = '_blank';
