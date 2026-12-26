@@ -32,6 +32,7 @@ import {
   UpdateInfo,
 } from './services/updater';
 import { TutorialOverlay } from './components/TutorialOverlay';
+import { SplashIntro } from './components/SplashIntro';
 import { HomePage } from './pages/HomePage';
 import { ProfilesPage } from './pages/ProfilesPage';
 import { MatchSetupPage } from './pages/MatchSetupPage';
@@ -46,6 +47,7 @@ export default function App() {
   const [profiles, setProfiles] = useState<PlayerProfile[]>(() => loadProfiles());
   const [catalog, setCatalog] = useState<Song[]>(() => loadCatalog());
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
+  const [showSplash, setShowSplash] = useState(true);
   const [showTutorial, setShowTutorial] = useState(false);
   const [jazzMuted, setJazzMutedState] = useState(() => getJazzMuted());
   const [updateInfo, setUpdateInfo] = useState<UpdateInfo | null>(null);
@@ -92,7 +94,7 @@ export default function App() {
   }, [settings.spotifyClientId]);
 
   // Música Jazz tranquila de fondo en Home y Configurar Partida (se pausa al jugar o en Tutorial)
-  const shouldPlayJazz = (route === 'home' || route === 'setup') && !showTutorial;
+  const shouldPlayJazz = (route === 'home' || route === 'setup') && !showTutorial && !showSplash;
 
   useEffect(() => {
     if (!shouldPlayJazz) {
@@ -282,12 +284,17 @@ export default function App() {
         <SettingsPage
           settings={settings}
           onSaveSettings={handleSaveSettings}
+          onReplayIntro={() => setShowSplash(true)}
           onBack={() => setRoute('home')}
         />
       )}
 
       {showTutorial && (
         <TutorialOverlay onClose={() => setShowTutorial(false)} />
+      )}
+
+      {showSplash && (
+        <SplashIntro onFinish={() => setShowSplash(false)} />
       )}
     </main>
   );

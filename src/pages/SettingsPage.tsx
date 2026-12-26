@@ -16,12 +16,14 @@ import { useState } from 'react';
 interface SettingsPageProps {
   settings: AppSettings;
   onSaveSettings: (next: AppSettings) => void;
+  onReplayIntro: () => void;
   onBack: () => void;
 }
 
 export function SettingsPage({
   settings,
   onSaveSettings,
+  onReplayIntro,
   onBack,
 }: SettingsPageProps) {
   const [spotifyConnected, setSpotifyConnected] = useState(
@@ -177,6 +179,12 @@ export function SettingsPage({
           >
             <RefreshCw size={14} />{' '}
             {checkingUpdate ? 'Comprobando...' : 'Buscar actualizaciones'}
+          </button>
+          <button
+            className="btn-sm"
+            onClick={onReplayIntro}
+          >
+            Ver animación de inicio
           </button>
           {foundUpdate?.hasUpdate && (
             <button
