@@ -44,25 +44,31 @@ export async function preloadSongWithSettings(
 export async function playSongWithSettings(
   song: Song,
   settings: AppSettings,
-  options?: { restart?: boolean; onError?: (msg: string) => void }
+  options?: {
+    restart?: boolean;
+    onPlaying?: () => void;
+    onError?: (msg: string) => void;
+  }
 ): Promise<void> {
   if (settings.audioEngine === 'spotify') {
     if (!song.spotifyId) {
-      throw new Error('Esta canción no tiene Spotify ID asignado.');
+      throw new Error('Esta canción no tiene enlace de Spotify.');
     }
     await playSpotifyTrack(song.spotifyId, settings.spotifyClientId);
+    options?.onPlaying?.();
     return;
   }
 
   if (settings.audioEngine === 'youtube') {
     if (!song.youtubeId) {
-      throw new Error('Esta canción no tiene YouTube ID asignado.');
+      throw new Error('Esta canción no tiene enlace de YouTube.');
     }
     await playYouTubeAudio(song.youtubeId, options);
     return;
   }
 
   playDemoBeep();
+  options?.onPlaying?.();
 }
 
 export async function stopPlaybackWithSettings(

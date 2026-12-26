@@ -31,6 +31,8 @@ export function createInitialGameState(params: CreateMatchParams): GameState {
       timeline: [],
       tokens: config.initialTokens,
       recentTags: [],
+      memberCursor: 0,
+      lossStreak: 0,
     };
 
     for (let i = 0; i < config.initialCards; i++) {
@@ -84,6 +86,12 @@ export type GameAction =
   | { type: 'INCREMENT_LISTEN' }
   | {
       type: 'SKIP_SONG_WITH_TOKEN';
+      catalog: Song[];
+      audioEngine?: AudioEngineType;
+      rng?: () => number;
+    }
+  | {
+      type: 'SKIP_SONG_FREE';
       catalog: Song[];
       audioEngine?: AudioEngineType;
       rng?: () => number;
@@ -271,10 +279,37 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       };
     }
 
-    case 'FAIL_SONG_GUESS': {
-      if (state.phase !== 'GUESS_CHECK' || !state.currentSong) return state;
+    case 'SKIP_SONG_FREE': {
+      if (state.phase !== 'LISTENING') return state;
+      const replacement = selectNextSong({
+        catalog: action.catalog,
+        usedSongIds: state.usedSongIds,
+        participant: active,
+        mode: state.config.selectionMode,
+        affinityRatio: state.config.affinityRatio,
+        audioEngine: action.audioEngine,
+        rng: action.rng,
+      });
+      if (!replacement) return state;
+
       return {
         ...state,
+        usedSongIds: [...state.usedSongIds, replacement.id],
+        currentSong: replacement,
+        listensUsed: 0,
+      };
+    }
+
+    case 'FAIL_SONG_GUESS': {
+      if (state.phase !== 'GUESS_CHECK' || !state.currentSong) return state;
+      const updatedParticipants = state.participants.map((p, idx) =>
+        idx === state.activeIndex
+          ? { ...p, lossStreak: (p.lossStreak ?? 0) + 1 }
+          : p
+      );
+      return {
+        ...state,
+        participants: updatedParticipants,
         resolution: {
           activeCorrect: false,
           winnerId: null,
@@ -374,10 +409,20 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         song: state.currentSong,
       });
 
-      const updatedParticipants = state.participants.map((p) => {
-        if (p.id !== resolution.winnerId) return p;
+      const updatedParticipants = state.participants.map((p, idx) => {
+        const isActive = idx === state.activeIndex;
+        const nextLossStreak = isActive
+          ? resolution.activeCorrect
+            ? 0
+            : (p.lossStreak ?? 0) + 1
+          : p.lossStreak ?? 0;
+
+        if (p.id !== resolution.winnerId) {
+          return isActive ? { ...p, lossStreak: nextLossStreak } : p;
+        }
         return {
           ...p,
+          lossStreak: isActive ? 0 : p.lossStreak ?? 0,
           timeline: insertIntoTimeline(
             p.timeline,
             resolution.song,

@@ -54,6 +54,8 @@ export interface Participant {
   recentTags: MusicTag[];
   /** Índice del próximo miembro del equipo que recibe protagonismo en el turno (rotación justa). */
   memberCursor?: number;
+  /** Rondas seguidas falladas (si >= 2, la siguiente canción será 100% de los gustos del equipo). */
+  lossStreak?: number;
 }
 
 export type SelectionMode = 'fair' | 'mix' | 'troll';
@@ -70,7 +72,7 @@ export interface AppSettings {
 export const DEFAULT_SETTINGS: AppSettings = {
   audioEngine: 'youtube',
   spotifyClientId: '',
-  useFaceDownSensor: true,
+  useFaceDownSensor: false,
   maxListens: 2,
   clipDurationSec: 45,
 };
@@ -96,7 +98,7 @@ export const DEFAULT_MATCH_CONFIG: MatchConfig = {
   affinityRatio: 0.7,
   maxListens: 2,
   clipDurationSec: 45,
-  useFaceDownSensor: true,
+  useFaceDownSensor: false,
 };
 
 export interface Bet {

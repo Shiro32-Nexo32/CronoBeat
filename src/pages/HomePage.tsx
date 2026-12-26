@@ -1,11 +1,13 @@
-import { GraduationCap, Library, Play, Settings, Users } from 'lucide-react';
-import { AppSettings } from '../types/game';
+import { GraduationCap, Library, Play, RotateCcw, Settings, Users } from 'lucide-react';
+import { AppSettings, GameState } from '../types/game';
 import { CronoBeatLogo, HomeHeroVinyl } from '../components/NeonArtwork';
 
 interface HomePageProps {
   profilesCount: number;
   catalogCount: number;
   settings: AppSettings;
+  savedGame: GameState | null;
+  onContinueGame: () => void;
   onNavigate: (page: 'setup' | 'profiles' | 'catalog' | 'settings') => void;
   onStartTutorial: () => void;
 }
@@ -14,6 +16,8 @@ export function HomePage({
   profilesCount,
   catalogCount,
   settings,
+  savedGame,
+  onContinueGame,
   onNavigate,
   onStartTutorial,
 }: HomePageProps) {
@@ -22,7 +26,10 @@ export function HomePage({
       ? 'Spotify (2º plano)'
       : settings.audioEngine === 'youtube'
         ? 'YouTube (Audio oculto)'
-        : 'Modo Demo';
+        : 'Sin música';
+
+  const savedActiveName =
+    savedGame?.participants[savedGame.activeIndex]?.name ?? '';
 
   return (
     <div className="home-screen">
@@ -39,15 +46,23 @@ export function HomePage({
         </span>
         <span className="home-status-pill">
           <span className="status-dot status-dot-violet" />
-          Sensor: {settings.useFaceDownSensor ? 'Boca abajo ON' : 'Manual'}
+          {settings.useFaceDownSensor ? 'Giro mesa ON' : 'Botón Reproducir'}
         </span>
       </div>
 
+      {savedGame && (
+        <button
+          className="btn-success btn-pill btn-lg"
+          onClick={onContinueGame}
+        >
+          <RotateCcw size={20} />
+          CONTINUAR PARTIDA (Turno #{savedGame.turnNumber} · {savedActiveName})
+        </button>
+      )}
+
       <button
         className="home-cta-btn"
-        onClick={() =>
-          onNavigate(profilesCount === 0 ? 'profiles' : 'setup')
-        }
+        onClick={() => onNavigate(profilesCount === 0 ? 'profiles' : 'setup')}
       >
         <Play size={22} fill="currentColor" />{' '}
         {profilesCount === 0 ? 'CREAR PERFILES PARA JUGAR' : 'NUEVA PARTIDA'}

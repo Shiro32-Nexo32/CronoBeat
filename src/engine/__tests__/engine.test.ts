@@ -438,4 +438,102 @@ describe('catálogo 600+ canciones y campana de Gauss de estribillo', () => {
     expect(isVersionNewer('v1.0.2', '1.0.2')).toBe(false);
     expect(isVersionNewer('1.0.1', '1.0.2')).toBe(false);
   });
+
+  it('fuerza 100% afinidad cuando un grupo acumula 2 rondas seguidas falladas', () => {
+    const team: Participant = {
+      id: 't-loss',
+      name: 'Equipo Rescate',
+      members: [
+        { id: 'm1', name: 'Leo', favoriteTags: ['peques'], favoriteDecades: [] },
+        { id: 'm2', name: 'Juan', favoriteTags: ['melendi'], favoriteDecades: [] },
+      ],
+      timeline: [],
+      tokens: 3,
+      recentTags: [],
+      memberCursor: 0,
+      lossStreak: 2,
+    };
+
+    // Incluso con rng = 0.99 (que normalmente caería en el 30% aleatorio), sale de sus gustos
+    for (let i = 0; i < 50; i++) {
+      const r = i / 50;
+      const pick = selectNextSong({
+        catalog: STARTER_CATALOG,
+        usedSongIds: [],
+        participant: { ...team, memberCursor: i % 2 },
+        mode: 'fair',
+        affinityRatio: 0.7,
+        rng: () => r,
+      });
+      expect(pick).not.toBeNull();
+      const expectedTag = i % 2 === 0 ? 'peques' : 'melendi';
+      expect(pick!.tags).toContain(expectedTag);
+    }
+  });
+
+  it('mantiene equilibrio real entre los 3 miembros de un equipo sobre el catálogo de 605 canciones', () => {
+    const teamMembers: PlayerProfile[] = [
+      { id: 'a', name: 'Peque', favoriteTags: ['peques'], favoriteDecades: [] },
+      { id: 'b', name: 'Melendi', favoriteTags: ['melendi'], favoriteDecades: [] },
+      { id: 'c', name: 'Rock', favoriteTags: ['rock'], favoriteDecades: [] },
+    ];
+    const counts = { peques: 0, melendi: 0, rock: 0 };
+    const used: string[] = [];
+
+    for (let turn = 0; turn < 60; turn++) {
+      const cursor = turn % 3;
+      const song = selectNextSong({
+        catalog: STARTER_CATALOG,
+        usedSongIds: used,
+        participant: {
+          id: 'team3',
+          name: 'Familia',
+          members: teamMembers,
+          timeline: [],
+          tokens: 3,
+          recentTags: [],
+          memberCursor: cursor,
+        },
+        mode: 'fair',
+        affinityRatio: 0.7,
+        rng: () => 0.2, // siempre dentro del 70% de afinidad
+      });
+      expect(song).not.toBeNull();
+      used.push(song!.id);
+      if (cursor === 0 && song!.tags.includes('peques')) counts.peques++;
+      if (cursor === 1 && song!.tags.includes('melendi')) counts.melendi++;
+      if (cursor === 2 && song!.tags.includes('rock')) counts.rock++;
+    }
+
+    // Cada miembro tuvo exactamente 20/20 turnos garantizados pese a la enorme diferencia de tamaño entre estilos
+    expect(counts.peques).toBe(20);
+    expect(counts.melendi).toBe(20);
+    expect(counts.rock).toBe(20);
+  });
+
+  it('incrementa lossStreak al fallar y permite cambiar canción gratis sin gastar fichas', () => {
+    let state = createInitialGameState({
+      config: DEFAULT_MATCH_CONFIG,
+      participants: [{ id: 'p1', name: 'Equipo 1', members: [manolo] }],
+      catalog: mockCatalog,
+    });
+
+    state = gameReducer(state, { type: 'START_LISTENING', catalog: mockCatalog });
+    const firstSongId = state.currentSong!.id;
+    state = gameReducer(state, { type: 'SKIP_SONG_FREE', catalog: mockCatalog });
+    expect(state.currentSong!.id).not.toBe(firstSongId);
+    expect(state.participants[0].tokens).toBe(3); // no gastó ficha
+    expect(state.listensUsed).toBe(0);
+
+    // Fallar 2 veces seguidas
+    state = gameReducer(state, { type: 'GO_TO_GUESS_CHECK' });
+    state = gameReducer(state, { type: 'FAIL_SONG_GUESS' });
+    expect(state.participants[0].lossStreak).toBe(1);
+
+    state = gameReducer(state, { type: 'NEXT_TURN' });
+    state = gameReducer(state, { type: 'START_LISTENING', catalog: mockCatalog });
+    state = gameReducer(state, { type: 'GO_TO_GUESS_CHECK' });
+    state = gameReducer(state, { type: 'FAIL_SONG_GUESS' });
+    expect(state.participants[0].lossStreak).toBe(2);
+  });
 });

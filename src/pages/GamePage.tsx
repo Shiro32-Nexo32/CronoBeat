@@ -16,7 +16,7 @@ import {
   Trophy,
   XCircle,
 } from 'lucide-react';
-import { AppSettings, MatchConfig, Participant, Song } from '../types/game';
+import { AppSettings, GameState, MatchConfig, Participant, Song } from '../types/game';
 import { createInitialGameState, gameReducer } from '../engine/gameReducer';
 import { canPlaceBet } from '../engine/rules';
 import {
@@ -27,6 +27,7 @@ import {
 import { getSpotifyExternalUrl } from '../audio/spotifyProvider';
 import { getYouTubeExternalUrl } from '../audio/youtubeProvider';
 import { useFaceDownSensor } from '../hooks/useFaceDownSensor';
+import { clearActiveGame, saveActiveGame } from '../storage/localStore';
 import {
   CronoBeatLogo,
   FlipPhoneIcon,
@@ -39,7 +40,8 @@ interface GamePageProps {
   config: MatchConfig;
   catalog: Song[];
   settings: AppSettings;
-  onExitGame: () => void;
+  resumedState?: GameState | null;
+  onExitGame: (cancelled: boolean) => void;
 }
 
 const ACCENTS = ['cyan', 'violet', 'pink'] as const;
@@ -60,24 +62,29 @@ export function GamePage({
   config,
   catalog,
   settings,
+  resumedState,
   onExitGame,
 }: GamePageProps) {
   const [state, dispatch] = useReducer(
     gameReducer,
-    {
-      config,
-      participants,
-      catalog,
-      audioEngine: settings.audioEngine,
-    },
-    createInitialGameState
+    undefined,
+    () =>
+      resumedState ??
+      createInitialGameState({
+        config,
+        participants,
+        catalog,
+        audioEngine: settings.audioEngine,
+      })
   );
 
   const [isPlaying, setIsPlaying] = useState(false);
+  const [isLoadingAudio, setIsLoadingAudio] = useState(false);
   const [isPausedMidClip, setIsPausedMidClip] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
   const [audioError, setAudioError] = useState<string | null>(null);
   const clipTimerRef = useRef<number | null>(null);
+  const listenCountedRef = useRef(false);
 
   const active = state.participants[state.activeIndex];
   const currentBettingParticipant =
@@ -87,83 +94,107 @@ export function GamePage({
         ) ?? null
       : null;
 
-  // Precargar YouTube en cuanto se elige la canción para reproducción instantánea
+  // Guardar la partida automáticamente en cada cambio para no perderla si sales de la app
+  useEffect(() => {
+    if (state.phase === 'VICTORY') {
+      clearActiveGame();
+    } else {
+      saveActiveGame(state);
+    }
+  }, [state]);
+
+  // Precargar canción en cuanto se elige
   useEffect(() => {
     if (state.phase === 'LISTENING' && state.currentSong) {
       void preloadSongWithSettings(state.currentSong, settings);
     }
   }, [state.phase, state.currentSong, settings]);
 
-  const pauseAudioOnly = useCallback(async () => {
-    if (clipTimerRef.current) {
+  const clearTimer = useCallback(() => {
+    if (clipTimerRef.current !== null) {
       window.clearInterval(clipTimerRef.current);
       clipTimerRef.current = null;
     }
+  }, []);
+
+  const pauseAudioOnly = useCallback(async () => {
+    clearTimer();
     setIsPlaying(false);
+    setIsLoadingAudio(false);
     setIsPausedMidClip(true);
     await stopPlaybackWithSettings(settings, false);
-  }, [settings]);
+  }, [settings, clearTimer]);
 
   const stopAudio = useCallback(
     async (clearBuffer = false) => {
-      if (clipTimerRef.current) {
-        window.clearInterval(clipTimerRef.current);
-        clipTimerRef.current = null;
-      }
+      clearTimer();
       setIsPlaying(false);
+      setIsLoadingAudio(false);
       setIsPausedMidClip(false);
       setSecondsLeft(null);
+      listenCountedRef.current = false;
       await stopPlaybackWithSettings(settings, clearBuffer);
     },
-    [settings]
+    [settings, clearTimer]
   );
 
   useEffect(() => {
     return () => {
       void stopPlaybackWithSettings(settings, true);
-      if (clipTimerRef.current) window.clearInterval(clipTimerRef.current);
+      clearTimer();
     };
-  }, [settings]);
+  }, [settings, clearTimer]);
 
   const startCountdown = useCallback(
     (initialSeconds: number) => {
+      clearTimer();
       if (initialSeconds <= 0) return;
       let remaining = initialSeconds;
       setSecondsLeft(remaining);
       clipTimerRef.current = window.setInterval(() => {
         remaining -= 1;
-        setSecondsLeft(remaining);
         if (remaining <= 0) {
           void stopAudio(false);
+        } else {
+          setSecondsLeft(remaining);
         }
       }, 1000);
     },
-    [stopAudio]
+    [clearTimer, stopAudio]
   );
 
   const triggerPlayCurrentSong = useCallback(async () => {
     if (!state.currentSong || state.phase !== 'LISTENING') return;
-    if (isPlaying) return;
+    if (isPlaying || isLoadingAudio) return;
 
-    // Si estaba en pausa a mitad de escucha, reanudamos SIN gastar escucha extra
+    // Reanudar desde pausa SIN gastar escucha extra
     if (isPausedMidClip) {
       setAudioError(null);
+      setIsLoadingAudio(true);
       try {
         await playSongWithSettings(state.currentSong, settings, {
           restart: false,
+          onPlaying: () => {
+            setIsLoadingAudio(false);
+            setIsPlaying(true);
+            setIsPausedMidClip(false);
+            if (secondsLeft !== null && secondsLeft > 0) {
+              startCountdown(secondsLeft);
+            }
+          },
           onError: (msg) => {
-            setAudioError(msg);
+            clearTimer();
+            setIsLoadingAudio(false);
             setIsPlaying(false);
+            setIsPausedMidClip(false);
+            setSecondsLeft(null);
+            setAudioError(msg);
           },
         });
-        setIsPlaying(true);
-        setIsPausedMidClip(false);
-        if (secondsLeft !== null && secondsLeft > 0) {
-          startCountdown(secondsLeft);
-        }
       } catch (err) {
+        setIsLoadingAudio(false);
         setAudioError(
-          err instanceof Error ? err.message : 'Error al reanudar la canción.'
+          err instanceof Error ? err.message : 'No se pudo reanudar la canción.'
         );
       }
       return;
@@ -172,24 +203,39 @@ export function GamePage({
     if (state.listensUsed >= state.config.maxListens) return;
 
     setAudioError(null);
+    setIsLoadingAudio(true);
+    listenCountedRef.current = false;
+
     try {
       await playSongWithSettings(state.currentSong, settings, {
         restart: true,
+        // Solo contamos la escucha y arrancamos la barra de segundos cuando REALMENTE suena
+        onPlaying: () => {
+          setIsLoadingAudio(false);
+          setIsPlaying(true);
+          setIsPausedMidClip(false);
+          if (!listenCountedRef.current) {
+            listenCountedRef.current = true;
+            dispatch({ type: 'INCREMENT_LISTEN' });
+          }
+          if (state.config.clipDurationSec > 0) {
+            startCountdown(state.config.clipDurationSec);
+          }
+        },
         onError: (msg) => {
-          setAudioError(msg);
+          clearTimer();
+          setIsLoadingAudio(false);
           setIsPlaying(false);
+          setIsPausedMidClip(false);
+          setSecondsLeft(null);
+          listenCountedRef.current = false;
+          setAudioError(msg);
         },
       });
-      dispatch({ type: 'INCREMENT_LISTEN' });
-      setIsPlaying(true);
-      setIsPausedMidClip(false);
-
-      if (state.config.clipDurationSec > 0) {
-        startCountdown(state.config.clipDurationSec);
-      }
     } catch (err) {
+      setIsLoadingAudio(false);
       setAudioError(
-        err instanceof Error ? err.message : 'Error al reproducir la canción.'
+        err instanceof Error ? err.message : 'No se pudo reproducir la canción.'
       );
     }
   }, [
@@ -199,10 +245,12 @@ export function GamePage({
     state.config.maxListens,
     state.config.clipDurationSec,
     isPlaying,
+    isLoadingAudio,
     isPausedMidClip,
     secondsLeft,
     settings,
     startCountdown,
+    clearTimer,
   ]);
 
   const { isFaceDown, sensorSupported } = useFaceDownSensor({
@@ -210,16 +258,54 @@ export function GamePage({
       state.phase === 'LISTENING' &&
       state.config.useFaceDownSensor &&
       !isPlaying &&
+      !isLoadingAudio &&
       state.listensUsed < state.config.maxListens,
     onFaceDownTriggered: () => {
       void triggerPlayCurrentSong();
     },
   });
 
-  const handleExit = async () => {
+  const handleAbandon = async () => {
+    const confirmed = window.confirm(
+      '¿Seguro que quieres abandonar esta partida? Se cancelará el progreso actual.'
+    );
+    if (!confirmed) return;
     await stopAudio(true);
-    onExitGame();
+    clearActiveGame();
+    onExitGame(true);
   };
+
+  const handleFinishToHome = async () => {
+    await stopAudio(true);
+    clearActiveGame();
+    onExitGame(false);
+  };
+
+  const renderHud = () => (
+    <div className="hud-frame">
+      <div className="hud-brand-bar">CRONOBEAT</div>
+      <div className="hud-body">
+        <span className="hud-turn-text">
+          TURNO #{state.turnNumber} · {active.name}
+        </span>
+        <div className="row" style={{ flexWrap: 'nowrap', gap: 6 }}>
+          <span className="badge badge-green">
+            <Music size={12} /> {active.timeline.length}/{state.config.cardsToWin}
+          </span>
+          <span className="badge badge-gold">
+            <NeonTokenBadge size={16} /> {active.tokens}
+          </span>
+          <button
+            className="btn-danger btn-sm"
+            onClick={() => void handleAbandon()}
+            title="Abandonar y cancelar partida"
+          >
+            Abandonar
+          </button>
+        </div>
+      </div>
+    </div>
+  );
 
   const renderTimelineCard = (song: Song, idx: number) => {
     const accent = ACCENTS[idx % ACCENTS.length];
@@ -280,7 +366,7 @@ export function GamePage({
           ))}
         </div>
 
-        <button className="btn-primary btn-pill btn-lg" onClick={handleExit}>
+        <button className="btn-primary btn-pill btn-lg" onClick={handleFinishToHome}>
           <RotateCcw size={18} /> Volver al menú principal
         </button>
       </div>
@@ -291,34 +377,24 @@ export function GamePage({
   if (state.phase === 'LISTENING') {
     return (
       <div className="col" style={{ gap: 12 }}>
-        <div className="hud-frame">
-          <div className="hud-brand-bar">CRONOBEAT</div>
-          <div className="hud-body">
-            <span className="hud-turn-text">
-              TURNO #{state.turnNumber} · {active.name}
-            </span>
-            <div className="row" style={{ flexWrap: 'nowrap', gap: 6 }}>
-              <span className="badge badge-green">
-                <Music size={12} /> {active.timeline.length}/{state.config.cardsToWin}
-              </span>
-              <span className="badge badge-gold">
-                <NeonTokenBadge size={16} /> {active.tokens}
-              </span>
-            </div>
-          </div>
-        </div>
+        {renderHud()}
 
         <div className="listening-screen">
           <ListeningVinylStage isPlaying={isPlaying} />
 
           <h2 className="listen-title">CANCIÓN OCULTA</h2>
 
-          <div className="row" style={{ justifyContent: 'center' }}>
-            <span className="badge badge-cyan">
-              <Headphones size={13} /> ESCUCHAS: {state.listensUsed} /{' '}
-              {state.config.maxListens}
+          {(active.lossStreak ?? 0) >= 2 && (
+            <span className="badge badge-gold">
+              <Sparkles size={12} /> ¡Canción garantizada de vuestros gustos!
             </span>
-            <span className="badge badge-violet">
+          )}
+
+          <div className="row" style={{ justifyContent: 'center', flexWrap: 'nowrap' }}>
+            <span className="badge badge-cyan timer-pill">
+              <Headphones size={13} /> {state.listensUsed} / {state.config.maxListens}
+            </span>
+            <span className="badge badge-violet timer-pill">
               <Timer size={13} />{' '}
               {secondsLeft !== null
                 ? formatTimer(secondsLeft)
@@ -339,7 +415,7 @@ export function GamePage({
                 </strong>
                 {!sensorSupported && (
                   <div className="muted" style={{ fontSize: '0.78rem' }}>
-                    O pulsa el botón de abajo (modo navegador / PC)
+                    O pulsa el botón de abajo
                   </div>
                 )}
               </div>
@@ -348,27 +424,46 @@ export function GamePage({
 
           {audioError && (
             <div
-              className="card-subtle"
+              className="card-subtle col"
               style={{ borderColor: '#ff3b6b', color: '#fecdd3', width: '100%' }}
             >
-              {audioError}
+              <span>{audioError}</span>
+              <button
+                className="btn-warning btn-pill btn-sm"
+                onClick={async () => {
+                  setAudioError(null);
+                  await stopAudio(true);
+                  dispatch({
+                    type: 'SKIP_SONG_FREE',
+                    catalog,
+                    audioEngine: settings.audioEngine,
+                  });
+                }}
+              >
+                <RefreshCw size={14} /> Cambiar canción (gratis)
+              </button>
             </div>
           )}
 
           {!isPlaying ? (
             <button
               className="btn-cyan-pink btn-lg"
-              disabled={!isPausedMidClip && state.listensUsed >= state.config.maxListens}
+              disabled={
+                isLoadingAudio ||
+                (!isPausedMidClip && state.listensUsed >= state.config.maxListens)
+              }
               onClick={() => void triggerPlayCurrentSong()}
             >
               <Play size={20} fill="currentColor" />
-              {isPausedMidClip
-                ? 'REANUDAR MÚSICA'
-                : state.listensUsed === 0
-                  ? 'REPRODUCIR (1ª ESCUCHA)'
-                  : state.listensUsed < state.config.maxListens
-                    ? `REPRODUCIR (${state.listensUsed + 1}ª ESCUCHA)`
-                    : 'SIN ESCUCHAS RESTANTES'}
+              {isLoadingAudio
+                ? 'CARGANDO AUDIO...'
+                : isPausedMidClip
+                  ? 'REANUDAR MÚSICA'
+                  : state.listensUsed === 0
+                    ? 'REPRODUCIR (1ª ESCUCHA)'
+                    : state.listensUsed < state.config.maxListens
+                      ? `REPRODUCIR (${state.listensUsed + 1}ª ESCUCHA)`
+                      : 'SIN ESCUCHAS RESTANTES'}
             </button>
           ) : (
             <button
@@ -384,6 +479,7 @@ export function GamePage({
               className="btn-warning btn-pill"
               disabled={active.tokens < 1}
               onClick={async () => {
+                setAudioError(null);
                 await stopAudio(true);
                 dispatch({
                   type: 'SKIP_SONG_WITH_TOKEN',
@@ -406,38 +502,15 @@ export function GamePage({
             </button>
           </div>
         </div>
-
-        <button
-          className="btn-sm"
-          onClick={handleExit}
-          style={{ alignSelf: 'center', marginTop: 4 }}
-        >
-          Salir de la partida
-        </button>
       </div>
     );
   }
 
-  // --- FASE 2.5: GUESS_CHECK (ADIVINAR TÍTULO / ARTISTA ANTES DE COLOCAR) ---
+  // --- FASE 2.5: GUESS_CHECK ---
   if (state.phase === 'GUESS_CHECK' && state.currentSong) {
     return (
       <div className="col" style={{ gap: 14 }}>
-        <div className="hud-frame">
-          <div className="hud-brand-bar">CRONOBEAT</div>
-          <div className="hud-body">
-            <span className="hud-turn-text">
-              TURNO #{state.turnNumber} · {active.name}
-            </span>
-            <div className="row" style={{ flexWrap: 'nowrap', gap: 6 }}>
-              <span className="badge badge-green">
-                <Music size={12} /> {active.timeline.length}/{state.config.cardsToWin}
-              </span>
-              <span className="badge badge-gold">
-                <NeonTokenBadge size={16} /> {active.tokens}
-              </span>
-            </div>
-          </div>
-        </div>
+        {renderHud()}
 
         <div className="card card-hero" style={{ textAlign: 'center', padding: '24px 18px' }}>
           <span className="badge badge-violet" style={{ alignSelf: 'center' }}>
@@ -450,8 +523,7 @@ export function GamePage({
             {state.currentSong.artist}
           </p>
           <p className="muted" style={{ marginTop: 4 }}>
-            ¿{active.name} ha acertado en voz alta el título o el artista? Solo si
-            la sabes podrás colocarla en tu línea temporal.
+            ¿{active.name} ha acertado en voz alta el título o el artista?
           </p>
         </div>
 
@@ -483,12 +555,21 @@ export function GamePage({
     );
   }
 
-  // --- FASE 4: BETTING (TURNO POR TURNO PARA CADA GRUPO) ---
+  // --- FASE 4: BETTING ---
   if (state.phase === 'BETTING' && state.activeGapIndex !== null) {
     return (
       <div className="col" style={{ gap: 14 }}>
-        <div className="betting-header">
+        <div className="row-between">
           <CronoBeatLogo size="compact" />
+          <button
+            className="btn-danger btn-sm"
+            onClick={() => void handleAbandon()}
+          >
+            Abandonar
+          </button>
+        </div>
+
+        <div className="betting-header">
           <h2 className="betting-title">¡APUESTAS CRONOBEAT!</h2>
           <div className="betting-hud-bar">
             <span className="badge badge-cyan">
@@ -637,34 +718,20 @@ export function GamePage({
   // --- RESTANTES FASES (TURN_INTRO, TIMELINE_PLACEMENT, REVEAL) ---
   return (
     <div className="col" style={{ gap: 14 }}>
-      <div className="hud-frame">
-        <div className="hud-brand-bar">CRONOBEAT</div>
-        <div className="hud-body">
-          <span className="hud-turn-text">
-            TURNO #{state.turnNumber} · {active.name}
-          </span>
-          <div className="row" style={{ flexWrap: 'nowrap', gap: 6 }}>
-            <span className="badge badge-green">
-              <Music size={12} /> {active.timeline.length}/{state.config.cardsToWin}
-            </span>
-            <span className="badge badge-gold">
-              <NeonTokenBadge size={16} /> {active.tokens}
-            </span>
-            <button className="btn-sm" onClick={handleExit}>
-              Salir
-            </button>
-          </div>
-        </div>
-      </div>
+      {renderHud()}
 
-      {/* --- FASE 1: TURN_INTRO --- */}
       {state.phase === 'TURN_INTRO' && (
         <div className="col" style={{ gap: 14 }}>
           <div className="card card-hero" style={{ textAlign: 'center' }}>
             <h2>Turno de {active.name}</h2>
+            {(active.lossStreak ?? 0) >= 2 && (
+              <span className="badge badge-gold" style={{ alignSelf: 'center' }}>
+                <Sparkles size={12} /> 2 fallos seguidos → próxima canción de sus gustos
+              </span>
+            )}
             <p className="muted">
-              Deja el móvil en el centro. Cuando estés listo, sacamos la
-              siguiente canción adaptada a este perfil/equipo (70/30).
+              Cuando estéis listos, sacamos la siguiente canción adaptada a este
+              perfil/equipo (70/30).
             </p>
             <button
               className="btn-primary btn-pill btn-lg"
@@ -704,7 +771,6 @@ export function GamePage({
         </div>
       )}
 
-      {/* --- FASE 3: TIMELINE_PLACEMENT --- */}
       {state.phase === 'TIMELINE_PLACEMENT' && (
         <div className="col" style={{ gap: 14 }}>
           <div style={{ textAlign: 'center' }}>
@@ -780,7 +846,6 @@ export function GamePage({
         </div>
       )}
 
-      {/* --- FASE 5: REVEAL --- */}
       {state.phase === 'REVEAL' && state.resolution && (
         <div className="col" style={{ gap: 12 }}>
           <div className="card card-hero" style={{ textAlign: 'center' }}>

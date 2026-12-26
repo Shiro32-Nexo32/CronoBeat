@@ -133,10 +133,6 @@ export function selectNextSong(options: SelectSongOptions): Song | null {
 
   if (available.length === 0) return null;
 
-  if (mode === 'mix') {
-    return pickWeighted(available, participant, rng);
-  }
-
   const teamPrefs = getParticipantPreferences(participant);
   const allAffinityPool: Song[] = [];
   const outsidePool: Song[] = [];
@@ -152,8 +148,10 @@ export function selectNextSong(options: SelectSongOptions): Song | null {
   // En equipos de varias personas, rotamos el protagonismo por miembro (round-robin)
   // para que un género pequeño (ej. Peques, 38 canciones) tenga exactamente las mismas
   // oportunidades que uno grande (ej. Españolas, 227 canciones).
+  const forceAffinity = (participant.lossStreak ?? 0) >= 2;
+
   let spotlightAffinityPool = allAffinityPool;
-  if (participant.members.length > 1 && mode === 'fair') {
+  if (participant.members.length > 1 && (mode === 'fair' || forceAffinity)) {
     const memberIdx = (participant.memberCursor ?? 0) % participant.members.length;
     const spotlightMember = participant.members[memberIdx];
     const memberPrefs = getMemberPreferences([spotlightMember]);
@@ -161,6 +159,15 @@ export function selectNextSong(options: SelectSongOptions): Song | null {
     if (memberPool.length > 0) {
       spotlightAffinityPool = memberPool;
     }
+  }
+
+  // Racha de 2+ derrotas seguidas: garantizamos 100% una canción de sus gustos
+  if (forceAffinity && spotlightAffinityPool.length > 0) {
+    return pickWeighted(spotlightAffinityPool, participant, rng);
+  }
+
+  if (mode === 'mix') {
+    return pickWeighted(available, participant, rng);
   }
 
   const roll = rng();

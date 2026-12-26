@@ -1,10 +1,11 @@
-import { AppSettings, DEFAULT_SETTINGS, PlayerProfile, Song } from '../types/game';
+import { AppSettings, DEFAULT_SETTINGS, GameState, PlayerProfile, Song } from '../types/game';
 import { STARTER_CATALOG } from '../data/starterCatalog';
 
 const KEYS = {
   PROFILES: 'cronobeat_profiles_v2',
   CATALOG: 'cronobeat_catalog_v3',
-  SETTINGS: 'cronobeat_settings_v1',
+  SETTINGS: 'cronobeat_settings_v2',
+  ACTIVE_GAME: 'cronobeat_active_game_v1',
   SPOTIFY_AUTH: 'cronobeat_spotify_auth_v1',
 };
 
@@ -62,6 +63,26 @@ export function loadSettings(): AppSettings {
 
 export function saveSettings(settings: AppSettings): void {
   safeWrite(KEYS.SETTINGS, settings);
+}
+
+export function loadActiveGame(): GameState | null {
+  const saved = safeRead<GameState | null>(KEYS.ACTIVE_GAME, null);
+  if (!saved || saved.phase === 'VICTORY' || !Array.isArray(saved.participants) || saved.participants.length === 0) {
+    return null;
+  }
+  return saved;
+}
+
+export function saveActiveGame(state: GameState | null): void {
+  if (!state || state.phase === 'VICTORY') {
+    localStorage.removeItem(KEYS.ACTIVE_GAME);
+  } else {
+    safeWrite(KEYS.ACTIVE_GAME, state);
+  }
+}
+
+export function clearActiveGame(): void {
+  localStorage.removeItem(KEYS.ACTIVE_GAME);
 }
 
 export interface SpotifyAuthData {

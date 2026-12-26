@@ -1,3 +1,5 @@
+import { Capacitor } from '@capacitor/core';
+
 interface YTPlayer {
   cueVideoById(arg: string | { videoId: string; startSeconds?: number }): void;
   loadVideoById(arg: string | { videoId: string; startSeconds?: number }): void;
@@ -36,6 +38,11 @@ let cuedVideoId: string | null = null;
 let cuedStartSec = 58;
 let pendingChorusSeek = false;
 let lastErrorHandler: ((msg: string) => void) | null = null;
+let lastPlayingHandler: (() => void) | null = null;
+
+function isValidYouTubeId(id?: string): id is string {
+  return typeof id === 'string' && /^[a-zA-Z0-9_-]{11}$/.test(id.trim());
+}
 
 /**
  * Genera un segundo de inicio con campana de Gauss centrado en ~58s (desviación 10s,
@@ -69,59 +76,79 @@ export function loadYouTubePlayer(): Promise<YTPlayer> {
 
     const mountPlayer = () => {
       if (!window.YT?.Player) {
-        reject(new Error('No se pudo inicializar YouTube IFrame API.'));
+        readyPromise = null;
+        reject(new Error('No se pudo cargar el reproductor de YouTube.'));
         return;
       }
+
+      // En Android APK (Capacitor WebView) no pasamos `origin` porque `https://localhost`
+      // provoca el error código 2 de YouTube en muchos dispositivos.
+      const playerVars: Record<string, number | string> = {
+        autoplay: 0,
+        controls: 0,
+        modestbranding: 1,
+        rel: 0,
+        playsinline: 1,
+        iv_load_policy: 3,
+        fs: 0,
+        disablekb: 1,
+      };
+      if (!Capacitor.isNativePlatform() && window.location.hostname !== 'localhost') {
+        playerVars.origin = window.location.origin;
+      }
+
       const player = new window.YT.Player(containerId, {
-        height: '1',
-        width: '1',
-        playerVars: {
-          autoplay: 0,
-          controls: 0,
-          modestbranding: 1,
-          rel: 0,
-          playsinline: 1,
-          origin: window.location.origin,
-        },
+        height: '200',
+        width: '200',
+        playerVars,
         events: {
           onReady: () => {
             playerInstance = player;
             resolve(player);
           },
           onStateChange: (e) => {
-            // 1 = PLAYING. Forzamos el salto al estribillo y verificamos 650ms después
-            // por si YouTube resetea el vídeo a 0:00 tras el buffer inicial.
-            if (e.data === 1 && pendingChorusSeek) {
-              pendingChorusSeek = false;
-              const enforceSeek = () => {
-                try {
-                  const dur = player.getDuration?.() ?? 0;
-                  const target =
-                    dur > 20 && cuedStartSec > dur * 0.65
-                      ? Math.round(dur * 0.35)
-                      : cuedStartSec;
-                  const current = player.getCurrentTime?.() ?? 0;
-                  if (current < Math.max(18, target - 6)) {
-                    player.seekTo(target, true);
+            // 1 = PLAYING
+            if (e.data === 1) {
+              if (pendingChorusSeek) {
+                pendingChorusSeek = false;
+                const enforceSeek = () => {
+                  try {
+                    const dur = player.getDuration?.() ?? 0;
+                    const target =
+                      dur > 20 && cuedStartSec > dur * 0.65
+                        ? Math.round(dur * 0.35)
+                        : cuedStartSec;
+                    const current = player.getCurrentTime?.() ?? 0;
+                    if (current < Math.max(18, target - 6)) {
+                      player.seekTo(target, true);
+                    }
+                  } catch {
+                    // ignorar
                   }
-                } catch {
-                  // ignorar
-                }
-              };
-              enforceSeek();
-              window.setTimeout(enforceSeek, 650);
+                };
+                enforceSeek();
+                window.setTimeout(enforceSeek, 650);
+              }
+              const cb = lastPlayingHandler;
+              lastPlayingHandler = null;
+              cb?.();
             }
           },
           onError: (e) => {
             cuedVideoId = null;
             pendingChorusSeek = false;
+            lastPlayingHandler = null;
             if (e.data === 101 || e.data === 150) {
               lastErrorHandler?.(
-                'Este vídeo de YouTube tiene bloqueada la reproducción embebida. Usa "Cambiar" o prueba otra canción.'
+                'Esta canción no deja reproducirse aquí. Cámbiala gratis para probar otra.'
+              );
+            } else if (e.data === 2) {
+              lastErrorHandler?.(
+                'El enlace de esta canción ha fallado. Cámbiala gratis y no pierdes escucha.'
               );
             } else {
               lastErrorHandler?.(
-                `No se pudo cargar este audio de YouTube (código ${e.data}).`
+                'No se pudo reproducir esta canción ahora mismo. Cámbiala gratis y no pierdes escucha.'
               );
             }
           },
@@ -146,7 +173,7 @@ export function loadYouTubePlayer(): Promise<YTPlayer> {
       script.async = true;
       script.onerror = () => {
         readyPromise = null;
-        reject(new Error('Sin conexión para cargar el reproductor de YouTube.'));
+        reject(new Error('Sin conexión para cargar la música de YouTube.'));
       };
       document.head.appendChild(script);
     }
@@ -155,16 +182,13 @@ export function loadYouTubePlayer(): Promise<YTPlayer> {
   return readyPromise;
 }
 
-/**
- * Precarga ("cue") el vídeo en la zona del estribillo (campana de Gauss)
- * en cuanto se elige la canción para que arranque al instante.
- */
 export async function preloadYouTubeAudio(youtubeId: string): Promise<void> {
+  if (!isValidYouTubeId(youtubeId)) return;
   try {
     const player = await loadYouTubePlayer();
     if (cuedVideoId !== youtubeId) {
       cuedStartSec = sampleChorusStartSecond();
-      player.cueVideoById({ videoId: youtubeId, startSeconds: cuedStartSec });
+      player.cueVideoById(youtubeId.trim());
       cuedVideoId = youtubeId;
     }
   } catch {
@@ -174,39 +198,46 @@ export async function preloadYouTubeAudio(youtubeId: string): Promise<void> {
 
 export async function playYouTubeAudio(
   youtubeId: string,
-  options?: { restart?: boolean; onError?: (msg: string) => void }
+  options?: {
+    restart?: boolean;
+    onPlaying?: () => void;
+    onError?: (msg: string) => void;
+  }
 ): Promise<void> {
+  if (!isValidYouTubeId(youtubeId)) {
+    throw new Error('El enlace de esta canción no es válido. Cámbiala gratis.');
+  }
+
   lastErrorHandler = options?.onError ?? null;
+  lastPlayingHandler = options?.onPlaying ?? null;
+  const cleanId = youtubeId.trim();
   const player = await loadYouTubePlayer();
 
-  if (cuedVideoId === youtubeId) {
-    if (options?.restart) {
-      pendingChorusSeek = true;
-      player.seekTo(cuedStartSec, true);
-    } else {
-      pendingChorusSeek = false;
-    }
+  if (cuedVideoId === cleanId) {
+    pendingChorusSeek = Boolean(options?.restart);
     player.playVideo();
   } else {
-    cuedVideoId = youtubeId;
+    cuedVideoId = cleanId;
     cuedStartSec = sampleChorusStartSecond();
     pendingChorusSeek = true;
-    player.loadVideoById({ videoId: youtubeId, startSeconds: cuedStartSec });
+    player.loadVideoById(cleanId);
     player.playVideo();
   }
 }
 
 export function pauseYouTubeAudio(): void {
+  lastPlayingHandler = null;
   try {
     playerInstance?.pauseVideo();
   } catch {
-    // ignorar si aún no está montado
+    // ignorar
   }
 }
 
 export function resetYouTubeCue(): void {
   cuedVideoId = null;
   pendingChorusSeek = false;
+  lastPlayingHandler = null;
   try {
     playerInstance?.stopVideo();
   } catch {

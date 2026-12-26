@@ -2,12 +2,15 @@ import { useEffect, useState } from 'react';
 import { Download, Volume2, VolumeX, X } from 'lucide-react';
 import {
   AppSettings,
+  GameState,
   MatchConfig,
   Participant,
   PlayerProfile,
   Song,
 } from './types/game';
 import {
+  clearActiveGame,
+  loadActiveGame,
   loadCatalog,
   loadProfiles,
   loadSettings,
@@ -54,6 +57,10 @@ export default function App() {
     });
   }, []);
 
+  const [savedGame, setSavedGame] = useState<GameState | null>(() =>
+    loadActiveGame()
+  );
+  const [resumedGame, setResumedGame] = useState<GameState | null>(null);
   const [activeMatch, setActiveMatch] = useState<{
     participants: Omit<Participant, 'timeline' | 'tokens' | 'recentTags'>[];
     config: MatchConfig;
@@ -119,8 +126,42 @@ export default function App() {
     config: MatchConfig
   ) => {
     stopJazzAmbient();
+    clearActiveGame();
+    setSavedGame(null);
+    setResumedGame(null);
     setActiveMatch({ participants, config });
     setRoute('game');
+  };
+
+  const handleContinueMatch = () => {
+    const existing = loadActiveGame();
+    if (!existing) {
+      setSavedGame(null);
+      return;
+    }
+    stopJazzAmbient();
+    setResumedGame(existing);
+    setActiveMatch({
+      participants: existing.participants.map(({ id, name, members }) => ({
+        id,
+        name,
+        members,
+      })),
+      config: existing.config,
+    });
+    setRoute('game');
+  };
+
+  const handleExitGame = (cancelled: boolean) => {
+    if (cancelled) {
+      clearActiveGame();
+      setSavedGame(null);
+    } else {
+      setSavedGame(loadActiveGame());
+    }
+    setResumedGame(null);
+    setActiveMatch(null);
+    setRoute('home');
   };
 
   return (
@@ -167,6 +208,8 @@ export default function App() {
           profilesCount={profiles.length}
           catalogCount={catalog.length}
           settings={settings}
+          savedGame={savedGame}
+          onContinueGame={handleContinueMatch}
           onNavigate={(r) => setRoute(r)}
           onStartTutorial={() => setShowTutorial(true)}
         />
@@ -195,7 +238,8 @@ export default function App() {
           config={activeMatch.config}
           catalog={catalog}
           settings={settings}
-          onExitGame={() => setRoute('home')}
+          resumedState={resumedGame}
+          onExitGame={handleExitGame}
         />
       )}
 

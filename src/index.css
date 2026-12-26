@@ -1046,6 +1046,14 @@ label {
   border-radius: 0 10px 10px 0;
 }
 
+.timer-pill {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  min-width: 78px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
 .yt-hidden-host {
   position: fixed;
   width: 1px;
