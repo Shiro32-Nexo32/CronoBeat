@@ -3,7 +3,7 @@ import { Bet, Participant, Song, TurnResolution } from '../types/game';
 /**
  * Comprueba si `songYear` encaja correctamente en el hueco `gapIndex` de `timeline`.
  * `timeline` debe estar ordenada ascendentemente por año.
- * Regla oficial Hitster: si el año coincide exactamente con una carta adyacente, es válido a ambos lados.
+ * Regla oficial CronoBeat: si el año coincide exactamente con una carta adyacente, es válido a ambos lados.
  */
 export function isPlacementValid(
   timeline: Song[],
@@ -89,7 +89,7 @@ export function canPlaceBet(params: {
 }
 
 /**
- * Resuelve el turno según las reglas oficiales de Hitster:
+ * Resuelve el turno según las reglas de CronoBeat:
  * - Si el jugador activo acertó su hueco, se queda la carta (las fichas apostadas se descartan).
  * - Si falló, el primer apostante cuyo hueco sea válido en la timeline del activo roba la carta
  *   y la añade a su propia timeline (ordenada por año).

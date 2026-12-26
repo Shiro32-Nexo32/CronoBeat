@@ -50,7 +50,7 @@ export function sampleChorusStartSecond(rng: () => number = Math.random): number
 }
 
 function ensureHiddenContainer(): string {
-  const id = 'hitster-yt-hidden-player';
+  const id = 'cronobeat-yt-hidden-player';
   if (!document.getElementById(id)) {
     const el = document.createElement('div');
     el.id = id;

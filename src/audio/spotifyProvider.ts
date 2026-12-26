@@ -5,7 +5,7 @@ import {
   SpotifyAuthData,
 } from '../storage/localStore';
 
-const VERIFIER_KEY = 'hitster_spotify_pkce_verifier';
+const VERIFIER_KEY = 'cronobeat_spotify_pkce_verifier';
 const SCOPES = [
   'user-modify-playback-state',
   'user-read-playback-state',

@@ -4,8 +4,8 @@ import { STARTER_CATALOG } from '../data/starterCatalog';
 const KEYS = {
   PROFILES: 'cronobeat_profiles_v2',
   CATALOG: 'cronobeat_catalog_v3',
-  SETTINGS: 'hitster_familiar_settings_v1',
-  SPOTIFY_AUTH: 'hitster_familiar_spotify_auth_v1',
+  SETTINGS: 'cronobeat_settings_v1',
+  SPOTIFY_AUTH: 'cronobeat_spotify_auth_v1',
 };
 
 const DEFAULT_PROFILES: PlayerProfile[] = [];

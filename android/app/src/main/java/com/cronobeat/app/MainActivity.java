@@ -1,4 +1,4 @@
-package com.hitsterfamiliar.app;
+package com.cronobeat.app;
 
 import com.getcapacitor.BridgeActivity;
 
