@@ -384,12 +384,6 @@ export function GamePage({
 
           <h2 className="listen-title">CANCIÓN OCULTA</h2>
 
-          {(active.lossStreak ?? 0) >= 2 && (
-            <span className="badge badge-gold">
-              <Sparkles size={12} /> ¡Canción garantizada de vuestros gustos!
-            </span>
-          )}
-
           <div className="row" style={{ justifyContent: 'center', flexWrap: 'nowrap' }}>
             <span className="badge badge-cyan timer-pill">
               <Headphones size={13} /> {state.listensUsed} / {state.config.maxListens}
@@ -724,11 +718,6 @@ export function GamePage({
         <div className="col" style={{ gap: 14 }}>
           <div className="card card-hero" style={{ textAlign: 'center' }}>
             <h2>Turno de {active.name}</h2>
-            {(active.lossStreak ?? 0) >= 2 && (
-              <span className="badge badge-gold" style={{ alignSelf: 'center' }}>
-                <Sparkles size={12} /> 2 fallos seguidos → próxima canción de sus gustos
-              </span>
-            )}
             <p className="muted">
               Cuando estéis listos, sacamos la siguiente canción adaptada a este
               perfil/equipo (70/30).
