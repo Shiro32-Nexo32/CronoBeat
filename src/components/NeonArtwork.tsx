@@ -84,32 +84,29 @@ function describeArc(
 }
 
 /**
- * Vinilo orgánico con surcos asimétricos y ondas exteriores animadas expandiéndose hacia afuera.
+ * Vinilo fiel al mockup neón: surcos concéntricos claros de disco real con reflejos
+ * diagonales ligeramente asimétricos y ondas exteriores lentas expandiéndose hacia afuera.
  */
 export function HomeHeroVinyl() {
   const leftBars = [8, 21, 13, 31, 19, 39, 25, 14, 28, 11];
   const rightBars = [14, 29, 17, 36, 22, 12, 33, 24, 15, 9];
 
-  // Surcos internos asimétricos (distintos ángulos, longitudes, colores y grosores)
-  const grooves: {
-    r: number;
-    from: number;
-    to: number;
-    color: string;
-    w: number;
-    op: number;
-  }[] = [
-    { r: 46, from: 218, to: 332, color: '#00f0ff', w: 2.3, op: 0.9 },
-    { r: 46, from: 18, to: 72, color: '#a855f7', w: 1.5, op: 0.55 },
-    { r: 40, from: 248, to: 348, color: '#00f0ff', w: 1.8, op: 0.78 },
-    { r: 40, from: 98, to: 184, color: '#ff2e93', w: 2.2, op: 0.88 },
-    { r: 34, from: 112, to: 205, color: '#ff2e93', w: 1.7, op: 0.72 },
-    { r: 34, from: 280, to: 318, color: '#38bdf8', w: 1.4, op: 0.65 },
-    { r: 28, from: 204, to: 266, color: '#00f0ff', w: 1.6, op: 0.68 },
-    { r: 28, from: 32, to: 128, color: '#f472b6', w: 1.9, op: 0.8 },
+  // Surcos base completos muy sutiles para que siempre se lea como vinilo real
+  const baseRings = [46, 41, 36, 31, 26];
+
+  // Reflejos de luz sobre los surcos (diagonales tipo vinilo, con longitudes ligeramente distintas)
+  const sheenArcs: { r: number; from: number; to: number; color: string; w: number }[] = [
+    { r: 46, from: 258, to: 342, color: '#00f0ff', w: 2.0 },
+    { r: 41, from: 266, to: 336, color: '#00f0ff', w: 1.8 },
+    { r: 36, from: 272, to: 344, color: '#38bdf8', w: 1.6 },
+    { r: 31, from: 280, to: 332, color: '#00f0ff', w: 1.5 },
+
+    { r: 46, from: 82, to: 164, color: '#ff2e93', w: 2.0 },
+    { r: 41, from: 92, to: 170, color: '#ff2e93', w: 1.8 },
+    { r: 36, from: 86, to: 156, color: '#f472b6', w: 1.6 },
+    { r: 31, from: 98, to: 152, color: '#ff2e93', w: 1.5 },
   ];
 
-  // 4 ondas que nacen cerca del disco y se expanden hacia afuera desvaneciéndose
   const ripples = [0, 1, 2, 3];
 
   return (
@@ -120,9 +117,9 @@ export function HomeHeroVinyl() {
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="hv-ring-grad" x1="12%" y1="0%" x2="88%" y2="100%">
+          <linearGradient id="hv-ring-grad" x1="10%" y1="0%" x2="90%" y2="100%">
             <stop offset="0%" stopColor="#00f0ff" />
-            <stop offset="56%" stopColor="#a855f7" />
+            <stop offset="52%" stopColor="#a855f7" />
             <stop offset="100%" stopColor="#ff2e93" />
           </linearGradient>
           <linearGradient id="hv-left-wave" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -134,7 +131,7 @@ export function HomeHeroVinyl() {
             <stop offset="100%" stopColor="#ff2e93" stopOpacity="0.06" />
           </linearGradient>
           <filter id="hv-glow" x="-25%" y="-25%" width="150%" height="150%">
-            <feGaussianBlur stdDeviation="2.8" result="blur" />
+            <feGaussianBlur stdDeviation="2.6" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
               <feMergeNode in="SourceGraphic" />
@@ -142,31 +139,31 @@ export function HomeHeroVinyl() {
           </filter>
         </defs>
 
-        {/* Ondas exteriores que viajan hacia afuera y se desvanecen */}
+        {/* Ondas exteriores lentas viajando suavemente hacia afuera */}
         {ripples.map((idx) => (
           <g
             key={idx}
             className="sound-ripple-out"
-            style={{ animationDelay: `${-idx * 0.85}s` }}
+            style={{ animationDelay: `${-idx * 1.6}s` }}
           >
             <path
-              d={describeArc(180, 78, 60, 224, 316)}
+              d={describeArc(180, 78, 58, 224, 316)}
               fill="none"
               stroke="#00f0ff"
-              strokeWidth="2"
+              strokeWidth="1.8"
               strokeLinecap="round"
             />
             <path
-              d={describeArc(180, 78, 60, 44, 136)}
+              d={describeArc(180, 78, 58, 44, 136)}
               fill="none"
               stroke="#ff2e93"
-              strokeWidth="2"
+              strokeWidth="1.8"
               strokeLinecap="round"
             />
           </g>
         ))}
 
-        {/* Barras laterales asimétricas */}
+        {/* Barras laterales */}
         {leftBars.map((h, i) => {
           const lx = 18 + i * 7.8;
           return (
@@ -198,17 +195,31 @@ export function HomeHeroVinyl() {
           );
         })}
 
-        {/* Vinilo principal con surcos orgánicos asimétricos */}
+        {/* Vinilo principal */}
         <g filter="url(#hv-glow)" className="hero-vinyl-spin">
           <circle
             cx="180"
             cy="78"
             r="53"
-            fill="rgba(7, 9, 24, 0.86)"
+            fill="rgba(7, 9, 24, 0.9)"
             stroke="url(#hv-ring-grad)"
             strokeWidth="2.8"
           />
-          {grooves.map((g, i) => (
+          {/* Surcos completos finos de vinilo */}
+          {baseRings.map((r) => (
+            <circle
+              key={r}
+              cx="180"
+              cy="78"
+              r={r}
+              fill="none"
+              stroke="url(#hv-ring-grad)"
+              strokeWidth="0.9"
+              opacity="0.22"
+            />
+          ))}
+          {/* Reflejos diagonales en los surcos */}
+          {sheenArcs.map((g, i) => (
             <path
               key={i}
               d={describeArc(180, 78, g.r, g.from, g.to)}
@@ -216,25 +227,17 @@ export function HomeHeroVinyl() {
               stroke={g.color}
               strokeWidth={g.w}
               strokeLinecap="round"
-              opacity={g.op}
+              opacity="0.86"
             />
           ))}
-          {/* Etiqueta central con acento dorado asimétrico */}
+          {/* Etiqueta dorada central */}
           <circle
             cx="180"
             cy="78"
             r="18.5"
-            fill="rgba(10, 11, 26, 0.94)"
+            fill="rgba(10, 11, 26, 0.96)"
             stroke="#fbbf24"
             strokeWidth="2.6"
-          />
-          <path
-            d={describeArc(180, 78, 13.5, 290, 42)}
-            fill="none"
-            stroke="#fde68a"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            opacity="0.7"
           />
           <circle
             cx="180"
