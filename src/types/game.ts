@@ -11,13 +11,13 @@ export type MusicTag =
   | 'internacional';
 
 export const MUSIC_TAG_LABELS: Record<MusicTag, string> = {
-  peques: 'Peques / Disney',
-  rock: 'Rockeros',
-  espanolitos: 'Españolitos',
-  melendi: 'Melendi / Pop ES',
-  hippies: 'Hippies 60s-70s',
-  rac105: 'RAC105 Enjoyers',
-  moderna: 'Moderna (2015+)',
+  peques: 'Peques y Disney',
+  rock: 'Rock',
+  espanolitos: 'Españolas',
+  melendi: 'Pop Español / Melendi',
+  hippies: 'Clásicos 60s-70s / Hippies',
+  rac105: 'RAC105 / Català y Radio',
+  moderna: 'Actual (2015+)',
   clasicos_70_80: 'Clásicos 70s-80s',
   pop_90_00: 'Pop 90s-00s',
   internacional: 'Hits Internacionales',
@@ -52,6 +52,8 @@ export interface Participant {
   tokens: number;
   /** Últimas etiquetas jugadas por este participante/equipo (para rotación anti-repetición). */
   recentTags: MusicTag[];
+  /** Índice del próximo miembro del equipo que recibe protagonismo en el turno (rotación justa). */
+  memberCursor?: number;
 }
 
 export type SelectionMode = 'fair' | 'mix' | 'troll';

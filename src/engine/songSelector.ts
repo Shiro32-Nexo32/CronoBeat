@@ -2,6 +2,7 @@ import {
   AudioEngineType,
   MusicTag,
   Participant,
+  PlayerProfile,
   SelectionMode,
   Song,
 } from '../types/game';
@@ -30,19 +31,26 @@ export function isSongCompatibleWithEngine(
   return true;
 }
 
-export function getParticipantPreferences(participant: Participant): {
+export function getMemberPreferences(members: PlayerProfile[]): {
   tags: Set<MusicTag>;
   decades: Set<number>;
 } {
   const tags = new Set<MusicTag>();
   const decades = new Set<number>();
 
-  for (const member of participant.members) {
+  for (const member of members) {
     for (const tag of member.favoriteTags) tags.add(tag);
     for (const dec of member.favoriteDecades) decades.add(dec);
   }
 
   return { tags, decades };
+}
+
+export function getParticipantPreferences(participant: Participant): {
+  tags: Set<MusicTag>;
+  decades: Set<number>;
+} {
+  return getMemberPreferences(participant.members);
 }
 
 export function isSongInAffinity(
@@ -56,9 +64,8 @@ export function isSongInAffinity(
 }
 
 /**
- * Calcula el peso de una canción aplicando:
- * - Cooldown fuerte a las etiquetas recién jugadas por este jugador/equipo (para rotar estilos en grupos).
- * - Bonus si encaja con un miembro del equipo cuyo estilo NO salió en el último turno.
+ * Calcula el peso de una canción aplicando cooldown fuerte a las etiquetas recién jugadas
+ * para que no se encadenen estilos repetidos.
  */
 export function computeSongWeight(song: Song, participant: Participant): number {
   let weight = 1.0;
@@ -69,13 +76,12 @@ export function computeSongWeight(song: Song, participant: Participant): number 
     const prevTag = recent.length > 1 ? recent[recent.length - 2] : null;
 
     if (song.tags.includes(lastTag)) {
-      weight *= 0.15; // Baja drásticamente la probabilidad de repetir el último estilo
+      weight *= 0.15;
     } else if (prevTag && song.tags.includes(prevTag)) {
       weight *= 0.45;
     }
   }
 
-  // Si es un equipo de varias personas, premia canciones que coincidan con miembros "frescos"
   if (participant.members.length > 1 && recent.length > 0) {
     const lastTag = recent[recent.length - 1];
     const matchesFreshMember = participant.members.some(
@@ -91,7 +97,11 @@ export function computeSongWeight(song: Song, participant: Participant): number 
   return Math.max(weight, 0.05);
 }
 
-function pickWeighted(songs: Song[], participant: Participant, rng: () => number): Song {
+function pickWeighted(
+  songs: Song[],
+  participant: Participant,
+  rng: () => number
+): Song {
   const weights = songs.map((s) => computeSongWeight(s, participant));
   const total = weights.reduce((acc, w) => acc + w, 0);
   let target = rng() * total;
@@ -127,15 +137,29 @@ export function selectNextSong(options: SelectSongOptions): Song | null {
     return pickWeighted(available, participant, rng);
   }
 
-  const prefs = getParticipantPreferences(participant);
-  const affinityPool: Song[] = [];
+  const teamPrefs = getParticipantPreferences(participant);
+  const allAffinityPool: Song[] = [];
   const outsidePool: Song[] = [];
 
   for (const song of available) {
-    if (isSongInAffinity(song, prefs)) {
-      affinityPool.push(song);
+    if (isSongInAffinity(song, teamPrefs)) {
+      allAffinityPool.push(song);
     } else {
       outsidePool.push(song);
+    }
+  }
+
+  // En equipos de varias personas, rotamos el protagonismo por miembro (round-robin)
+  // para que un género pequeño (ej. Peques, 38 canciones) tenga exactamente las mismas
+  // oportunidades que uno grande (ej. Españolas, 227 canciones).
+  let spotlightAffinityPool = allAffinityPool;
+  if (participant.members.length > 1 && mode === 'fair') {
+    const memberIdx = (participant.memberCursor ?? 0) % participant.members.length;
+    const spotlightMember = participant.members[memberIdx];
+    const memberPrefs = getMemberPreferences([spotlightMember]);
+    const memberPool = available.filter((s) => isSongInAffinity(s, memberPrefs));
+    if (memberPool.length > 0) {
+      spotlightAffinityPool = memberPool;
     }
   }
 
@@ -143,38 +167,34 @@ export function selectNextSong(options: SelectSongOptions): Song | null {
 
   if (mode === 'fair') {
     const preferAffinity = roll < affinityRatio;
-    if (preferAffinity && affinityPool.length > 0) {
-      return pickWeighted(affinityPool, participant, rng);
+    if (preferAffinity && spotlightAffinityPool.length > 0) {
+      return pickWeighted(spotlightAffinityPool, participant, rng);
     }
     if (!preferAffinity && outsidePool.length > 0) {
       return pickWeighted(outsidePool, participant, rng);
     }
     return pickWeighted(
-      affinityPool.length > 0 ? affinityPool : outsidePool,
+      spotlightAffinityPool.length > 0 ? spotlightAffinityPool : outsidePool,
       participant,
       rng
     );
   }
 
-  // mode === 'troll': invierte la afinidad (80% fuera de su zona de confort)
+  // mode === 'troll': invierte la afinidad (70% fuera de su zona de confort)
   const preferOutside = roll < affinityRatio;
   if (preferOutside && outsidePool.length > 0) {
     return pickWeighted(outsidePool, participant, rng);
   }
-  if (!preferOutside && affinityPool.length > 0) {
-    return pickWeighted(affinityPool, participant, rng);
+  if (!preferOutside && allAffinityPool.length > 0) {
+    return pickWeighted(allAffinityPool, participant, rng);
   }
   return pickWeighted(
-    outsidePool.length > 0 ? outsidePool : affinityPool,
+    outsidePool.length > 0 ? outsidePool : allAffinityPool,
     participant,
     rng
   );
 }
 
-/**
- * Elige la etiqueta principal más representativa de la canción jugada para registrarla
- * en el historial `recentTags` del participante/equipo.
- */
 export function pickPrimaryTagForHistory(
   song: Song,
   participant: Participant

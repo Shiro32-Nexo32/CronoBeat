@@ -181,8 +181,15 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
 
       const tag = pickPrimaryTagForHistory(song, active);
       const updatedParticipants = state.participants.map((p, idx) =>
-        idx === state.activeIndex && tag
-          ? { ...p, recentTags: [...p.recentTags.slice(-3), tag] }
+        idx === state.activeIndex
+          ? {
+              ...p,
+              recentTags: tag ? [...p.recentTags.slice(-3), tag] : p.recentTags,
+              memberCursor:
+                p.members.length > 1
+                  ? ((p.memberCursor ?? 0) + 1) % p.members.length
+                  : 0,
+            }
           : p
       );
 

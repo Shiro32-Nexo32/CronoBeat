@@ -120,6 +120,70 @@ describe('songSelector — 70/30, modo troleo y rotación de equipo', () => {
     expect(modernaWeight).toBeGreaterThan(rockWeight * 5);
   });
 
+  it('rota por miembro del equipo aunque un estilo tenga muchas más canciones que otro', () => {
+    const bigCatalog: Song[] = [
+      { id: 'pq1', title: 'Frozen', artist: 'Disney', year: 2013, tags: ['peques'] },
+      ...Array.from({ length: 40 }, (_, i) => ({
+        id: `mel-${i}`,
+        title: `Melendi ${i}`,
+        artist: 'Melendi',
+        year: 2005,
+        tags: ['melendi', 'espanolitos'] as Song['tags'],
+      })),
+    ];
+
+    const peque: PlayerProfile = {
+      id: 'pq',
+      name: 'Leo',
+      favoriteTags: ['peques'],
+      favoriteDecades: [],
+    };
+    const melendier: PlayerProfile = {
+      id: 'ml',
+      name: 'Juan',
+      favoriteTags: ['melendi', 'espanolitos'],
+      favoriteDecades: [],
+    };
+
+    // Turno con memberCursor = 0 -> toca Leo (peques) pese a que Melendi tiene 40x más canciones
+    const turn1 = selectNextSong({
+      catalog: bigCatalog,
+      usedSongIds: [],
+      participant: {
+        id: 'team1',
+        name: 'Equipo',
+        members: [peque, melendier],
+        timeline: [],
+        tokens: 3,
+        recentTags: [],
+        memberCursor: 0,
+      },
+      mode: 'fair',
+      affinityRatio: 0.7,
+      rng: () => 0.1,
+    });
+    expect(turn1?.tags).toContain('peques');
+
+    // Turno con memberCursor = 1 -> toca Juan (melendi/espanolitos)
+    const turn2 = selectNextSong({
+      catalog: bigCatalog,
+      usedSongIds: ['pq1'],
+      participant: {
+        id: 'team1',
+        name: 'Equipo',
+        members: [peque, melendier],
+        timeline: [],
+        tokens: 3,
+        recentTags: ['peques'],
+        memberCursor: 1,
+      },
+      mode: 'fair',
+      affinityRatio: 0.7,
+      rng: () => 0.1,
+    });
+    expect(turn2?.tags).toContain('melendi');
+  });
+
   it('nunca devuelve una canción ya usada', () => {
     const p: Participant = {
       id: 'p1',

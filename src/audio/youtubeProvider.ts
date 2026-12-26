@@ -89,22 +89,27 @@ export function loadYouTubePlayer(): Promise<YTPlayer> {
             resolve(player);
           },
           onStateChange: (e) => {
-            // 1 = PLAYING. Forzamos el salto al estribillo si YouTube ignoró startSeconds
+            // 1 = PLAYING. Forzamos el salto al estribillo y verificamos 650ms después
+            // por si YouTube resetea el vídeo a 0:00 tras el buffer inicial.
             if (e.data === 1 && pendingChorusSeek) {
               pendingChorusSeek = false;
-              try {
-                const dur = player.getDuration?.() ?? 0;
-                const target =
-                  dur > 20 && cuedStartSec > dur * 0.65
-                    ? Math.round(dur * 0.35)
-                    : cuedStartSec;
-                const current = player.getCurrentTime?.() ?? 0;
-                if (Math.abs(current - target) > 4) {
-                  player.seekTo(target, true);
+              const enforceSeek = () => {
+                try {
+                  const dur = player.getDuration?.() ?? 0;
+                  const target =
+                    dur > 20 && cuedStartSec > dur * 0.65
+                      ? Math.round(dur * 0.35)
+                      : cuedStartSec;
+                  const current = player.getCurrentTime?.() ?? 0;
+                  if (current < Math.max(18, target - 6)) {
+                    player.seekTo(target, true);
+                  }
+                } catch {
+                  // ignorar
                 }
-              } catch {
-                // ignorar
-              }
+              };
+              enforceSeek();
+              window.setTimeout(enforceSeek, 650);
             }
           },
           onError: (e) => {

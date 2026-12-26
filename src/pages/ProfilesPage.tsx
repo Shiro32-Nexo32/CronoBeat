@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowLeft, Plus, Trash2, User } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Plus, Sparkles, Trash2, User } from 'lucide-react';
 import {
   ALL_MUSIC_TAGS,
   DECADES,
@@ -20,8 +20,20 @@ export function ProfilesPage({
   onBack,
 }: ProfilesPageProps) {
   const [name, setName] = useState('');
-  const [favoriteTags, setFavoriteTags] = useState<MusicTag[]>(['rock']);
-  const [favoriteDecades, setFavoriteDecades] = useState<number[]>([1990, 2000]);
+  const [favoriteTags, setFavoriteTags] = useState<MusicTag[]>([]);
+  const [favoriteDecades, setFavoriteDecades] = useState<number[]>([]);
+  const [savedToast, setSavedToast] = useState<string | null>(null);
+
+  const allTagsSelected = favoriteTags.length === ALL_MUSIC_TAGS.length;
+  const allDecadesSelected = favoriteDecades.length === DECADES.length;
+
+  const toggleAllTags = () => {
+    setFavoriteTags(allTagsSelected ? [] : [...ALL_MUSIC_TAGS]);
+  };
+
+  const toggleAllDecades = () => {
+    setFavoriteDecades(allDecadesSelected ? [] : [...DECADES]);
+  };
 
   const toggleTag = (tag: MusicTag) => {
     setFavoriteTags((prev) =>
@@ -37,14 +49,21 @@ export function ProfilesPage({
 
   const handleAdd = () => {
     if (!name.trim()) return;
+    const savedName = name.trim();
     const newProfile: PlayerProfile = {
       id: `prof-${Date.now()}`,
-      name: name.trim(),
-      favoriteTags: favoriteTags.length > 0 ? favoriteTags : ['internacional'],
+      name: savedName,
+      favoriteTags: favoriteTags.length > 0 ? favoriteTags : [...ALL_MUSIC_TAGS],
       favoriteDecades,
     };
     onSaveProfiles([...profiles, newProfile]);
+
+    // Reseteo limpio para el siguiente jugador al que se le pase el móvil
     setName('');
+    setFavoriteTags([]);
+    setFavoriteDecades([]);
+    setSavedToast(`¡Perfil "${savedName}" guardado! Listo para el siguiente.`);
+    window.setTimeout(() => setSavedToast(null), 3000);
   };
 
   const handleDelete = (id: string) => {
@@ -77,6 +96,16 @@ export function ProfilesPage({
         </div>
       )}
 
+      {savedToast && (
+        <div
+          className="card-subtle row"
+          style={{ borderColor: '#22c55e', color: '#bbf7d0' }}
+        >
+          <CheckCircle2 size={18} />
+          <strong>{savedToast}</strong>
+        </div>
+      )}
+
       <div className="card">
         <h3>Crear nuevo perfil</h3>
         <label>
@@ -92,6 +121,14 @@ export function ProfilesPage({
         <div className="col">
           <span className="muted">Estilos musicales favoritos:</span>
           <div className="row">
+            <button
+              type="button"
+              className={`chip ${allTagsSelected ? 'active' : ''}`}
+              style={{ borderColor: '#fbbf24' }}
+              onClick={toggleAllTags}
+            >
+              <Sparkles size={13} /> TODOS
+            </button>
             {ALL_MUSIC_TAGS.map((tag) => (
               <button
                 key={tag}
@@ -106,8 +143,16 @@ export function ProfilesPage({
         </div>
 
         <div className="col">
-          <span className="muted">Décadas favoritas:</span>
+          <span className="muted">Décadas favoritas (opcional):</span>
           <div className="row">
+            <button
+              type="button"
+              className={`chip ${allDecadesSelected ? 'active' : ''}`}
+              style={{ borderColor: '#fbbf24' }}
+              onClick={toggleAllDecades}
+            >
+              <Sparkles size={13} /> TODAS
+            </button>
             {DECADES.map((dec) => (
               <button
                 key={dec}
@@ -149,11 +194,15 @@ export function ProfilesPage({
                 </button>
               </div>
               <div className="row">
-                {p.favoriteTags.map((t) => (
-                  <span key={t} className="badge">
-                    {MUSIC_TAG_LABELS[t]}
-                  </span>
-                ))}
+                {p.favoriteTags.length === ALL_MUSIC_TAGS.length ? (
+                  <span className="badge badge-cyan">✨ TODOS los estilos</span>
+                ) : (
+                  p.favoriteTags.map((t) => (
+                    <span key={t} className="badge">
+                      {MUSIC_TAG_LABELS[t]}
+                    </span>
+                  ))
+                )}
                 {p.favoriteDecades.map((d) => (
                   <span key={d} className="badge badge-gold">
                     {d}s
