@@ -1,10 +1,16 @@
-import { ArrowLeft, CheckCircle2, LogIn, LogOut } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Download, LogIn, LogOut, RefreshCw } from 'lucide-react';
 import { AppSettings, AudioEngineType } from '../types/game';
 import {
   getSpotifyRedirectUri,
   startSpotifyLogin,
 } from '../audio/spotifyProvider';
 import { loadSpotifyAuth, saveSpotifyAuth } from '../storage/localStore';
+import {
+  checkForAppUpdate,
+  triggerAppUpdateDownload,
+  UpdateInfo,
+} from '../services/updater';
+import { APP_VERSION } from '../version';
 import { useState } from 'react';
 
 interface SettingsPageProps {
@@ -21,6 +27,26 @@ export function SettingsPage({
   const [spotifyConnected, setSpotifyConnected] = useState(
     () => Boolean(loadSpotifyAuth()?.accessToken)
   );
+  const [checkingUpdate, setCheckingUpdate] = useState(false);
+  const [updateMsg, setUpdateMsg] = useState<string | null>(null);
+  const [foundUpdate, setFoundUpdate] = useState<UpdateInfo | null>(null);
+
+  const handleCheckUpdate = async () => {
+    setCheckingUpdate(true);
+    setUpdateMsg(null);
+    const info = await checkForAppUpdate();
+    setCheckingUpdate(false);
+    if (!info) {
+      setUpdateMsg('No se pudo comprobar ahora mismo (revisa tu conexión).');
+      return;
+    }
+    setFoundUpdate(info);
+    setUpdateMsg(
+      info.hasUpdate
+        ? `¡Nueva versión v${info.latestVersion} disponible!`
+        : `Ya tienes la última versión (v${APP_VERSION}).`
+    );
+  };
 
   const update = (patch: Partial<AppSettings>) => {
     onSaveSettings({ ...settings, ...patch });
@@ -150,6 +176,35 @@ export function SettingsPage({
             </select>
           </label>
         </div>
+      </div>
+      <div className="card">
+        <div className="row-between">
+          <h3>Actualizaciones</h3>
+          <span className="badge badge-cyan">v{APP_VERSION}</span>
+        </div>
+        <p className="muted">
+          CronoBeat comprueba automáticamente al abrirse si has publicado una
+          nueva versión en GitHub.
+        </p>
+        <div className="row">
+          <button
+            className="btn-sm"
+            disabled={checkingUpdate}
+            onClick={() => void handleCheckUpdate()}
+          >
+            <RefreshCw size={14} />{' '}
+            {checkingUpdate ? 'Comprobando...' : 'Buscar actualizaciones'}
+          </button>
+          {foundUpdate?.hasUpdate && (
+            <button
+              className="btn-primary btn-sm"
+              onClick={() => triggerAppUpdateDownload(foundUpdate.downloadUrl)}
+            >
+              <Download size={14} /> Actualizar a v{foundUpdate.latestVersion}
+            </button>
+          )}
+        </div>
+        {updateMsg && <span className="muted">{updateMsg}</span>}
       </div>
     </div>
   );

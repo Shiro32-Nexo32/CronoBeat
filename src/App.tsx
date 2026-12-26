@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Volume2, VolumeX } from 'lucide-react';
+import { Download, Volume2, VolumeX, X } from 'lucide-react';
 import {
   AppSettings,
   MatchConfig,
@@ -23,6 +23,11 @@ import {
   startJazzAmbient,
   stopJazzAmbient,
 } from './audio/jazzAmbient';
+import {
+  checkForAppUpdate,
+  triggerAppUpdateDownload,
+  UpdateInfo,
+} from './services/updater';
 import { TutorialOverlay } from './components/TutorialOverlay';
 import { HomePage } from './pages/HomePage';
 import { ProfilesPage } from './pages/ProfilesPage';
@@ -40,6 +45,14 @@ export default function App() {
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
   const [showTutorial, setShowTutorial] = useState(false);
   const [jazzMuted, setJazzMutedState] = useState(() => getJazzMuted());
+  const [updateInfo, setUpdateInfo] = useState<UpdateInfo | null>(null);
+  const [updateDismissed, setUpdateDismissed] = useState(false);
+
+  useEffect(() => {
+    checkForAppUpdate().then((info) => {
+      if (info?.hasUpdate) setUpdateInfo(info);
+    });
+  }, []);
 
   const [activeMatch, setActiveMatch] = useState<{
     participants: Omit<Participant, 'timeline' | 'tokens' | 'recentTags'>[];
@@ -112,6 +125,30 @@ export default function App() {
 
   return (
     <main className="app-shell">
+      {updateInfo?.hasUpdate && !updateDismissed && (
+        <div className="update-banner" role="status">
+          <div className="col" style={{ gap: 2, flex: 1 }}>
+            <strong>🚀 Nueva actualización v{updateInfo.latestVersion}</strong>
+            <span className="muted" style={{ fontSize: '0.78rem' }}>
+              ¿Actualizar ahora? (mantiene tus perfiles)
+            </span>
+          </div>
+          <button
+            className="btn-primary btn-sm"
+            onClick={() => triggerAppUpdateDownload(updateInfo.downloadUrl)}
+          >
+            <Download size={14} /> Actualizar
+          </button>
+          <button
+            className="btn-sm"
+            onClick={() => setUpdateDismissed(true)}
+            aria-label="Cerrar aviso"
+          >
+            <X size={14} />
+          </button>
+        </div>
+      )}
+
       {shouldPlayJazz && (
         <div className="jazz-bar">
           <button

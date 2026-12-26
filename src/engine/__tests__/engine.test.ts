@@ -17,6 +17,7 @@ import { createInitialGameState, gameReducer } from '../gameReducer';
 import { parseImportedSongs } from '../catalogImport';
 import { STARTER_CATALOG } from '../../data/starterCatalog';
 import { sampleChorusStartSecond } from '../../audio/youtubeProvider';
+import { isVersionNewer } from '../../services/updater';
 
 const mockCatalog: Song[] = [
   { id: '1', title: 'Rock 1', artist: 'A', year: 1985, tags: ['rock'], spotifyId: 'sp1', youtubeId: 'yt1' },
@@ -429,5 +430,12 @@ describe('catálogo 600+ canciones y campana de Gauss de estribillo', () => {
     const mean = sum / N;
     expect(mean).toBeGreaterThan(52);
     expect(mean).toBeLessThan(64);
+  });
+
+  it('detecta correctamente versiones nuevas de GitHub Releases', () => {
+    expect(isVersionNewer('1.0.3', '1.0.2')).toBe(true);
+    expect(isVersionNewer('v1.1.0', '1.0.9')).toBe(true);
+    expect(isVersionNewer('v1.0.2', '1.0.2')).toBe(false);
+    expect(isVersionNewer('1.0.1', '1.0.2')).toBe(false);
   });
 });
